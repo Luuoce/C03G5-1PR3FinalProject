@@ -128,12 +128,24 @@
     <ClCompile Include="Employee.cpp" />
     <ClCompile Include="Manager.cpp" />
     <ClCompile Include="Owner.cpp" />
+    <ClCompile Include="MoveingTruck.cpp" />
+    <ClCompile Include="Rentals.cpp" />
+    <ClCompile Include="Sedan.cpp" />
+    <ClCompile Include="Pickup.cpp" />
+    <ClCompile Include="SUV.cpp" />
+    <ClCompile Include="Vehicle.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="customer.h" />
     <ClInclude Include="Employee.h" />
     <ClInclude Include="Manager.h" />
     <ClInclude Include="Owner.h" />
+    <ClInclude Include="MoveingTruck.h" />
+    <ClInclude Include="Rentals.h" />
+    <ClInclude Include="Sedan.h" />
+    <ClInclude Include="Pickup.h" />
+    <ClInclude Include="SUV.h" />
+    <ClInclude Include="Vehicle.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
