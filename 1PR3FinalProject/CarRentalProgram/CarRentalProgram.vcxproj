@@ -125,9 +125,15 @@
   <ItemGroup>
     <ClCompile Include="CarRentalProgram.cpp" />
     <ClCompile Include="customer.cpp" />
+    <ClCompile Include="Employee.cpp" />
+    <ClCompile Include="Manager.cpp" />
+    <ClCompile Include="Owner.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="customer.h" />
+    <ClInclude Include="Employee.h" />
+    <ClInclude Include="Manager.h" />
+    <ClInclude Include="Owner.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
