@@ -125,12 +125,18 @@
   <ItemGroup>
     <ClCompile Include="CarRentalProgram.cpp" />
     <ClCompile Include="customer.cpp" />
+    <ClCompile Include="MoveingTruck.cpp" />
+    <ClCompile Include="Rentals.cpp" />
+    <ClCompile Include="Sedan.cpp" />
     <ClCompile Include="Pickup.cpp" />
     <ClCompile Include="SUV.cpp" />
     <ClCompile Include="Vehicle.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="customer.h" />
+    <ClInclude Include="MoveingTruck.h" />
+    <ClInclude Include="Rentals.h" />
+    <ClInclude Include="Sedan.h" />
     <ClInclude Include="Pickup.h" />
     <ClInclude Include="SUV.h" />
     <ClInclude Include="Vehicle.h" />
