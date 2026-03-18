@@ -3,6 +3,7 @@
 #include "Vehicle.h"
 #include "customer.h"
 #include <iostream>
+#include <fstream>
 using namespace std;
 
 class Rentals 
@@ -17,8 +18,7 @@ public:
 	void setCustomer(customer*);
 	Vehicle* getvehicle() const;
 	customer* getCustomer() const;
-
-	
+	~Rentals();
 };
 
 #endif
