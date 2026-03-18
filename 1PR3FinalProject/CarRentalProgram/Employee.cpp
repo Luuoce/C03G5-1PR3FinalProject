@@ -9,7 +9,11 @@ Employee::Employee(string employeeName, string socialSecurity, string doB, int e
 }
 
 ostream& operator<<(ostream& out, Employee& temp) {
-	out << "Name: "<<temp.employeeName<<endl
-		<<"SSN: "<<temp.socialSecurity<<endl
-		<<"Date of BirthL "
+	out << "Name: " << temp.employeeName << endl
+		<< "SSN: " << temp.socialSecurity << endl
+		<< "Date of Birth: " << temp.doB << endl
+		<< "Employee ID: " << temp.employeeId << endl
+		<< "Salary: " << temp.salary << endl;
+
+	return out;
 }

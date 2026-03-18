@@ -12,13 +12,10 @@ protected:
 	string doB;//date of birth
 	int employeeId;//number from 
 	double salary;
-	
-
-
 
 public:
 	
-	Employee() { employeename = socialsecurity = doB = ""; employeeid = 0; salary = 0; }
+	Employee() { employeeName = socialSecurity = doB = ""; employeeId = 0; salary = 0; }
 	Employee(string, string, string, int, double);
 
 	//void DisplayPay();
@@ -28,12 +25,6 @@ public:
 	virtual void displayPay() = 0; //overwrite in derived functions because different employees have different pay
 
 	virtual friend ostream& operator<<(ostream&, Employee&);
-
-	//void AccessEmployeeInfo(string, int, double);
-
-	
-
-
 
 };
 
