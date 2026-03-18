@@ -1,4 +1,123 @@
 ﻿  CarRentalProgram.cpp
   customer.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,26): error C2575: 'operator <<': only member functions and bases can be virtual
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
+      see declaration of 'entry::entry'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(12,2): error C2535: 'Owner::Owner(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(10,2):
+      see declaration of 'Owner::Owner'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(13,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(14,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(16,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(17,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+  Employee.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,26): error C2575: 'operator <<': only member functions and bases can be virtual
+  (compiling source file 'Employee.cpp')
+  
+  entry.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,26): error C2575: 'operator <<': only member functions and bases can be virtual
+  (compiling source file 'entry.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'entry.cpp')
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
+      see declaration of 'entry::entry'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'entry.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'entry.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'entry.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'entry.cpp')
+  
+  Manager.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,26): error C2575: 'operator <<': only member functions and bases can be virtual
+  (compiling source file 'Manager.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Manager.h(12,2): error C2535: 'Manager::Manager(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'Manager.cpp')
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Manager.h(10,2):
+      see declaration of 'Manager::Manager'
+  
+  mover.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Manager.h(13,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'Manager.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Manager.h(14,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'Manager.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Manager.h(16,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'Manager.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Manager.h(17,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'Manager.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,26): error C2575: 'operator <<': only member functions and bases can be virtual
+  (compiling source file 'mover.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\mover.h(14,26): error C2575: 'operator <<': only member functions and bases can be virtual
+  (compiling source file 'mover.cpp')
+  
+  Owner.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,26): error C2575: 'operator <<': only member functions and bases can be virtual
+  (compiling source file 'Owner.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(12,2): error C2535: 'Owner::Owner(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'Owner.cpp')
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(10,2):
+      see declaration of 'Owner::Owner'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(13,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'Owner.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(14,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'Owner.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(16,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'Owner.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(17,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'Owner.cpp')
+  
+  MoveingTruck.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\MoveingTruck.h(12,1): error C1020: unexpected #endif
+  (compiling source file 'MoveingTruck.cpp')
+  
+  Rentals.cpp
+  Sedan.cpp
+  Pickup.cpp
+  SUV.cpp
+  Vehicle.cpp
   Generating Code...
-  CarRentalProgram.vcxproj -> C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\x64\Debug\CarRentalProgram.exe

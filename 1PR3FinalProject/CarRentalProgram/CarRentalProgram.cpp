@@ -2,11 +2,36 @@
 //
 
 #include <iostream>
+#include "entry.h"
+#include "Pickup.h"
+#include "Owner.h"
+#include "SUV.h"
+#include "Rentals.h"
+#include <fstream>
 
 using namespace std;
 
 int main()
 {
+    int empID;//employee ID
+    int empNum;//employee index number in the array;
+
+    Employee* allE;
+
+    cout << "MAIN MENU_________________" << endl
+        << "Enter Employee ID: ";
+
+    cin >> empID;
+    
+    //input stream to read from the employees txt and put infomration into allE array.
+    ifstream empCheck;
+    empCheck.open("allEmployees.txt");
+
+    int x = 0;//temporary counter for file input;
+    while (!empCheck.eof()) {
+
+    }
+
 
     return 0;
 }

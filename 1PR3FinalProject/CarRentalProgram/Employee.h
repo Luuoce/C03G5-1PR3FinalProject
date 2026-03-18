@@ -18,11 +18,8 @@ public:
 	Employee() { employeeName = socialSecurity = doB = ""; employeeId = 0; salary = 0; }
 	Employee(string, string, string, int, double);
 
-	//void DisplayPay();
-	//void DisplayPay(string, int, double);
-
 	virtual void menu() = 0; //to display the correct menu and functions for the program
-	virtual void displayPay() = 0; //overwrite in derived functions because different employees have different pay
+	virtual void displayPay() = 0; //restrict what information employees can see of employees under them
 
 	virtual friend ostream& operator<<(ostream&, Employee&);
 
