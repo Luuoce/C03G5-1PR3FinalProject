@@ -4,9 +4,57 @@
 #include <iostream>
 using namespace std;
 
+int optionChoose();
 int main()
 {
+
+    int option;
+    option = optionChoose();
+    while(option != 5){
+        if (option == 1) {
+
+        }
+        else if (option == 2) {
+
+        }
+        else if (option == 3) {
+
+        }
+        else if (option == 4) {
+           
+        }
+        else {
+
+        }
+        option = optionChoose();
+    }
+    cout << "Thank you for using the Car Rental Program" << endl;
     return 0;
+}
+
+
+int optionChoose(){
+    int oc;
+    cout << "Select an option" << endl;
+    cout << "1. Access Employee Information" << endl;
+    cout << "2. Access Customer Information" << endl;
+    cout << "3. Access Car Inventory Information" << endl;
+    cout << "4. Access ongoing Rental Information" << endl;
+    cout << "5. Close the program" << endl;
+    cin >> oc;
+    cout << endl;
+    while (oc < 1 || oc > 5) {
+        cout << "ERROR, Choose a valid option" << endl;
+        
+        cout << "1. Access Employee Information" << endl;
+        cout << "2. Access Customer Information" << endl;
+        cout << "3. Access Car Inventory Information" << endl;
+        cout << "4. Access ongoing Rental Information" << endl;
+        cout << "5. Close the program" << endl;
+        cin >> oc;
+        cout << endl;
+    }
+    return oc;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
