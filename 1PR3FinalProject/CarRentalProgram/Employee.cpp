@@ -1,3 +1,15 @@
 #include "Employee.h"
+ 
+Employee::Employee(string employeeName, string socialSecurity, string doB, int employeeId, double salary) {
+	this->employeeName = employeeName;
+	this->socialSecurity = socialSecurity;
+	this->doB = doB;
+	this->employeeId = employeeId;
+	this->salary = salary;
+}
 
-void Employee::Employee()
+ostream& operator<<(ostream& out, Employee& temp) {
+	out << "Name: "<<temp.employeeName<<endl
+		<<"SSN: "<<temp.socialSecurity<<endl
+		<<"Date of BirthL "
+}
