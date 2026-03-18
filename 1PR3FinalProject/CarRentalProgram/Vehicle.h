@@ -9,25 +9,29 @@ protected:
 
 	string make, model;
 
-	int year, kilos, dayrate, renttime;
+	int year, kilo;
+		
+	double dayrate, renttime, charge; //days
 
 	bool rent;
 
 public:
 
-	Vehicle(string, string, int, int, int, int, bool);
+	Vehicle(string, string, int, int, double, double, double, bool);
 
 	Vehicle() {
 
 		make = model = "";
 
-		year = kilos = dayrate = renttime = 0;
+		year = kilo = 0;
+		
+		dayrate = renttime = charge = 0;
 
 		rent = false;
 
 	}
 
-
+	virtual double getcharge();
 
 };
 
