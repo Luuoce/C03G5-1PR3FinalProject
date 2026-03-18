@@ -126,7 +126,9 @@
     <ClCompile Include="CarRentalProgram.cpp" />
     <ClCompile Include="customer.cpp" />
     <ClCompile Include="Employee.cpp" />
+    <ClCompile Include="entry.cpp" />
     <ClCompile Include="Manager.cpp" />
+    <ClCompile Include="mover.cpp" />
     <ClCompile Include="Owner.cpp" />
     <ClCompile Include="MoveingTruck.cpp" />
     <ClCompile Include="Rentals.cpp" />
@@ -138,7 +140,9 @@
   <ItemGroup>
     <ClInclude Include="customer.h" />
     <ClInclude Include="Employee.h" />
+    <ClInclude Include="entry.h" />
     <ClInclude Include="Manager.h" />
+    <ClInclude Include="mover.h" />
     <ClInclude Include="Owner.h" />
     <ClInclude Include="MoveingTruck.h" />
     <ClInclude Include="Rentals.h" />
