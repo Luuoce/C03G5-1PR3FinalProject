@@ -1,21 +1,27 @@
 #pragma once
 #include "Employee.h"
 
-class Owner: public Employee
+class Owner : public Employee
 {
 protected:
 
 public:
 
-	Owner(string, int, double, string, string);
+	Owner(string, string, string, int, double);
 
-	Owner(string a, int b, double c, string d, string e) {
-		a = employeename;
-		b = employeeid;
-		c = salary;
-		d = socialsecurity;
-		e = dateofbirth;
+	Owner(string a, string b, string c, int d, double e) {
+		a = employeeName;
+		b = socialSecurity;
+		c = doB;
+		d = employeeId;
+		e = salary;
 	}
 
+	void displayEmployeeMenu();
 
+
+
+	~Owner() {};
 };
+
+	//function that displays menu, change what consists within the virtual function per different class level
