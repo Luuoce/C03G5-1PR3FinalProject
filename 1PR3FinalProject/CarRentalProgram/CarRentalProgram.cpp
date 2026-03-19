@@ -37,7 +37,7 @@ int main()
 
     int option;
     option = optionChoose();
-    while(option != 5){
+    while(option != 5){// while loop to keep user in the program infinitly untill they choose to exit
         if (option == 1) {
 
         }
@@ -60,7 +60,7 @@ int main()
 }
 
 
-int optionChoose(){
+int optionChoose(){// function for when the user is prompted to choose an action 
     int oc;
     cout << "Select an option" << endl;
     cout << "1. Access Employee Information" << endl;

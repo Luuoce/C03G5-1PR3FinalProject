@@ -3,7 +3,6 @@
 #include "Vehicle.h"
 #include "customer.h"
 #include <iostream>
-#include <fstream>
 using namespace std;
 
 class Rentals 
@@ -11,13 +10,14 @@ class Rentals
 private:
 	Vehicle* vehicle;
 	customer* Customer;
-	int renttime;
+	int numRentals;
 public:
 	Rentals(Vehicle*, customer*);
 	void setvehicle(Vehicle*);
 	void setCustomer(customer*);
 	Vehicle* getvehicle() const;
 	customer* getCustomer() const;
+	Rentals& operator+=(Vehicle*&);
 	~Rentals();
 };
 
