@@ -18,6 +18,7 @@ public:
 	Vehicle* getvehicle() const;
 	customer* getCustomer() const;
 	Rentals& operator+=(Vehicle*&);
+	friend ostream& operator<<(ostream&, const Rentals&);
 	~Rentals();
 };
 

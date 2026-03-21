@@ -27,3 +27,12 @@ Rentals& Rentals::operator+=(Vehicle*& rent) {
 	vehicle[(numRentals - 1)] = rent;
 	delete[] temp;
 }
+ostream& operator<<(ostream& out, const Rentals& rental) {
+	out << "-------Rental Info-------" << endl;
+	out << "Customer Name: " << rental.Customer->gName() << endl;
+	out << "Customer Address: " << rental.Customer->gAdd() << endl;
+	out << "Customer Phone Number: " << rental.Customer->gPhone() << endl;
+	out << "Customer ID: " << rental.Customer->gID() << endl;
+	out << "Customer SIN: " << rental.Customer->gSIN() << endl;
+	return out;
+}
