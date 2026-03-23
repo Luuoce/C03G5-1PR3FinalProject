@@ -7,6 +7,8 @@
 #include "Owner.h"
 #include "SUV.h"
 #include "Rentals.h"
+#include "mover.h"
+#include "Manager.h"
 #include <fstream>
 
 using namespace std;
@@ -19,9 +21,9 @@ int main()
 
     vehicleSync();
     int empID;//employee ID
-    int empNum;//employee index number in the array;
+    //int empNum;//employee index number in the array;
 
-    Employee* allE;
+    Employee* allE = NULL;
 
     cout << "MAIN MENU_________________" << endl
         << "Enter Employee ID: ";
@@ -32,12 +34,37 @@ int main()
     ifstream empCheck;
     empCheck.open("allEmployees.txt");
 
+    //input from employee file and put into array (allE)
+    string type, name, bd, ss, mov;
+    int id; double salary; bool move;
     int x = 0;//temporary counter for file input;
     while (!empCheck.eof()) {
+        getline(cin, type);
+        getline(cin, name);
+        getline(cin, ss);
+        getline(cin, bd);
+        empCheck >> id >> salary;
+       
+        if (type == "M") {
+            empCheck >> mov;
+            move = (mov[0] == 't' ? 1 : 0);
+            *(allE + x) = mover(move, name, ss, bd, id, salary);
+        }//if end
+        else {
+            switch (type[0]) {
+            case 'M':
+                *(allE + x) = Manager();
 
+            case 'O':
+                *(allE + x) = Owner();
+
+            case 'E':
+                *(allE + x) = entry();
+
+            }//switch end
+        }//else end
+        x++;
     }
-
-
 
     int option;
     option = optionChoose();
