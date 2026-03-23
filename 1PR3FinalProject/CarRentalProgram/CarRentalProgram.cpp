@@ -20,8 +20,11 @@ void vehicleSync(Pickup*, Sedan*, SUV*, MoveingTruck*);
 int optionChoose();
 int main()
 {
-    
-    pickups[] = vehicleSync();
+    Pickup* pickup;
+    Sedan* sedan;
+    SUV* suv;
+    MoveingTruck* moTruck;
+    vehicleSync(pickup, sedan, suv, moTruck);
     int empID;//employee ID
     //int empNum;//employee index number in the array;
 
@@ -120,13 +123,15 @@ int optionChoose(){// function for when the user is prompted to choose an action
 void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) {
     string type, make, model;
     int year, mile, price, weightcap, cablen, cabwid, cabheight;
-    int count = 1;
+    int count = 0;
     ifstream inFile;
     inFile.open("Vehicles.txt");
     inFile >> type;
     while (type == "Pickups") {
         inFile >> make >> model >> year >> mile >> price;
-        Pickup pickup[count];
+        Pickup temp(make, model, year, mile, price);
+        *(pickup + count) = temp;
+        count++;
     }
 
 }
