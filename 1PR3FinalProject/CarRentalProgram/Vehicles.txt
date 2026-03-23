@@ -1,0 +1,9 @@
+Pickups
+Ford Ranger 2020 85000 30
+Sedans
+Nissan Altima 2018 105000 20
+Volkswagon Golf 2022 40300 25
+SUVs
+Nissan Rogue 2024 25000 35
+MovingTrucks
+Ford Transit 2020 89200 40 5000 10 4 4 
