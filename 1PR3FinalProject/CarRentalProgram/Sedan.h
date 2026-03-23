@@ -7,6 +7,7 @@ class Sedan:Vehicle
 private:
 	bool hatchback;
 public:
+	Sedan();
 	Sedan(bool, string, string, int, int, double);
 
 	friend ostream& operator<<(ostream&, Sedan&);

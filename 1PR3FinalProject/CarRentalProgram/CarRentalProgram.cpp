@@ -9,17 +9,19 @@
 #include "Rentals.h"
 #include "mover.h"
 #include "Manager.h"
+#include "MoveingTruck.h"
+#include "Sedan.h"
 #include <fstream>
 
 using namespace std;
 
 
-void vehicleSync();
+void vehicleSync(Pickup*, Sedan*, SUV*, MoveingTruck*);
 int optionChoose();
 int main()
 {
-
-    vehicleSync();
+    
+    pickups[] = vehicleSync();
     int empID;//employee ID
     //int empNum;//employee index number in the array;
 
@@ -115,15 +117,16 @@ int optionChoose(){// function for when the user is prompted to choose an action
     return oc;
 }
 
-void vehicleSync() {
+void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) {
     string type, make, model;
     int year, mile, price, weightcap, cablen, cabwid, cabheight;
+    int count = 1;
     ifstream inFile;
     inFile.open("Vehicles.txt");
     inFile >> type;
     while (type == "Pickups") {
         inFile >> make >> model >> year >> mile >> price;
-        Pickup 
+        Pickup pickup[count];
     }
 
 }

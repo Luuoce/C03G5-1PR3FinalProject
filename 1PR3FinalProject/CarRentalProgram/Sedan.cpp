@@ -1,5 +1,7 @@
 #include "Sedan.h"
-
+Sedan::Sedan():Vehicle(" ", " ", 0, 0, 0) {
+	hatchback = false;
+}
 Sedan::Sedan(bool hb, string ma, string mo, int y, int k, double d) : Vehicle(ma, mo, y, k, d) {
 	hatchback = hb;
 }

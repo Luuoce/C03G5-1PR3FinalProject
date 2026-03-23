@@ -1,4 +1,11 @@
 #include "MoveingTruck.h"
+MoveingTruck::MoveingTruck() :Vehicle(" ", " ", 0, 0, 0) {
+	weightCap = 0;
+	cargoLength = 0;
+	cargoWidth = 0;
+	cargoHeight = 0;
+	cargoArea = 0;
+}
 MoveingTruck::MoveingTruck(double w, double cl, double cw, double ch,string ma, string mo, int y, int k, double d):Vehicle(ma, mo, y, k, d) {
 	weightCap = w;
 	cargoLength = cl;
