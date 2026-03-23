@@ -8,7 +8,7 @@ private:
 
 public:
 
-	SUV(string, string, int, int, double, double, double, bool);
+	SUV(string, string, int, int, double);
 
 };
 

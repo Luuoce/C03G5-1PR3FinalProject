@@ -8,6 +8,6 @@ private:
 
 public:
 
-	Pickup(string, string, int, int, double, double, double, bool);
+	Pickup(string, string, int, int, double);
 
 };

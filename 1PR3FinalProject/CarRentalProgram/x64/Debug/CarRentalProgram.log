@@ -1,21 +1,121 @@
-﻿  entry.cpp
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\Employee.h(24,26): error C2575: 'operator <<': only member functions and bases can be virtual
-  (compiling source file 'entry.cpp')
-  
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
-  (compiling source file 'entry.cpp')
-      C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
+﻿  CarRentalProgram.cpp
+  customer.cpp
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
       see declaration of 'entry::entry'
   
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Owner.h(13,2): error C2535: 'Owner::Owner(std::string,std::string,std::string,int,double)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Owner.h(11,2):
+      see declaration of 'Owner::Owner'
+  
+  Employee.cpp
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.cpp(12,25): error C2248: 'Employee::employeeName': cannot access protected member declared in class 'Employee'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(10,9):
+      see declaration of 'Employee::employeeName'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(7,7):
+      see declaration of 'Employee'
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.cpp(13,21): error C2248: 'Employee::socialSecurity': cannot access protected member declared in class 'Employee'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(11,9):
+      see declaration of 'Employee::socialSecurity'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(7,7):
+      see declaration of 'Employee'
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.cpp(14,31): error C2248: 'Employee::doB': cannot access protected member declared in class 'Employee'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(12,9):
+      see declaration of 'Employee::doB'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(7,7):
+      see declaration of 'Employee'
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.cpp(15,29): error C2248: 'Employee::employeeId': cannot access protected member declared in class 'Employee'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(13,6):
+      see declaration of 'Employee::employeeId'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(7,7):
+      see declaration of 'Employee'
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.cpp(16,24): error C2248: 'Employee::salary': cannot access protected member declared in class 'Employee'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(14,9):
+      see declaration of 'Employee::salary'
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Employee.h(7,7):
+      see declaration of 'Employee'
+  
+  entry.cpp
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'entry.cpp')
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
+      see declaration of 'entry::entry'
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
   (compiling source file 'entry.cpp')
   
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
   (compiling source file 'entry.cpp')
   
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
   (compiling source file 'entry.cpp')
   
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
   (compiling source file 'entry.cpp')
   
+  Manager.cpp
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Manager.h(12,2): error C2535: 'Manager::Manager(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'Manager.cpp')
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Manager.h(10,2):
+      see declaration of 'Manager::Manager'
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Manager.h(13,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'Manager.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Manager.h(14,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'Manager.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Manager.h(16,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'Manager.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Manager.h(17,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'Manager.cpp')
+  
+  mover.cpp
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\mover.h(15,26): error C2575: 'operator <<': only member functions and bases can be virtual
+  (compiling source file 'mover.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\mover.h(17,39): error C2061: syntax error: identifier 'Owner'
+  (compiling source file 'mover.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\mover.h(17,18): error C2805: binary operator '<<' has too few parameters
+  (compiling source file 'mover.cpp')
+  
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\mover.cpp(36,2): error C2059: syntax error: '}'
+  Owner.cpp
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Owner.h(13,2): error C2535: 'Owner::Owner(std::string,std::string,std::string,int,double)': member function already defined or declared
+  (compiling source file 'Owner.cpp')
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Owner.h(11,2):
+      see declaration of 'Owner::Owner'
+  
+  MoveingTruck.cpp
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\MoveingTruck.cpp(42,1): error C2059: syntax error: '}'
+  Rentals.cpp
+  Sedan.cpp
+  Pickup.cpp
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Pickup.cpp(3,99): error C2661: 'Vehicle::Vehicle': no overloaded function takes 8 arguments
+      C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Pickup.cpp(3,99):
+      while trying to match the argument list '(std::string, std::string, int, int, double, double, double, bool)'
+  
+  SUV.cpp
+  Vehicle.cpp
+  Generating Code...
+C:\Users\hannesj\Documents\Visual Studio 2022\Code Snippets\Visual C++\My Code Snippets\1PR3FinalProject\CarRentalProgram\Rentals.cpp(29,1): error C4716: 'Rentals::operator+=': must return a value
