@@ -10,6 +10,7 @@ private:
 
 public:
 
+//<<<<<<< HEAD
 	SUV(string, string, int, int, int, double, double);
 
 	SUV() {
@@ -24,10 +25,11 @@ public:
 
 	}
 
-	SUV& operator+=(Vehicle&);
+	void setbed(double b) { bed = b; }
+
+	double getbed() { return bed; }
 
 	friend ostream& operator<<(ostream&, const SUV&);
-	SUV(string, string, int, int, double);
 
 };
 
