@@ -7,17 +7,23 @@
 #include "Owner.h"
 #include "SUV.h"
 #include "Rentals.h"
+#include "mover.h"
+#include "Manager.h"
 #include <fstream>
 
 using namespace std;
 
+
+void vehicleSync();
 int optionChoose();
 int main()
 {
-    int empID;//employee ID
-    int empNum;//employee index number in the array;
 
-    Employee* allE;
+    vehicleSync();
+    int empID;//employee ID
+    //int empNum;//employee index number in the array;
+
+    Employee* allE = NULL;
 
     cout << "MAIN MENU_________________" << endl
         << "Enter Employee ID: ";
@@ -28,12 +34,37 @@ int main()
     ifstream empCheck;
     empCheck.open("allEmployees.txt");
 
+    //input from employee file and put into array (allE)
+    string type, name, bd, ss, mov;
+    int id; double salary; bool move;
     int x = 0;//temporary counter for file input;
     while (!empCheck.eof()) {
+        getline(cin, type);
+        getline(cin, name);
+        getline(cin, ss);
+        getline(cin, bd);
+        empCheck >> id >> salary;
+       
+        if (type == "M") {
+            empCheck >> mov;
+            move = (mov[0] == 't' ? 1 : 0);
+            *(allE + x) = mover(move, name, ss, bd, id, salary);
+        }//if end
+        else {
+            switch (type[0]) {
+            case 'M':
+                *(allE + x) = Manager();
 
+            case 'O':
+                *(allE + x) = Owner();
+
+            case 'E':
+                *(allE + x) = entry();
+
+            }//switch end
+        }//else end
+        x++;
     }
-
-
 
     int option;
     option = optionChoose();
@@ -83,6 +114,20 @@ int optionChoose(){// function for when the user is prompted to choose an action
     }
     return oc;
 }
+
+void vehicleSync() {
+    string type, make, model;
+    int year, mile, price, weightcap, cablen, cabwid, cabheight;
+    ifstream inFile;
+    inFile.open("Vehicles.txt");
+    inFile >> type;
+    while (type == "Pickups") {
+        inFile >> make >> model >> year >> mile >> price;
+        Pickup 
+    }
+
+}
+
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
 // Debug program: F5 or Debug > Start Debugging menu

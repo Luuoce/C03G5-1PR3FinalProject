@@ -1,21 +1,85 @@
-﻿  entry.cpp
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\Employee.h(24,26): error C2575: 'operator <<': only member functions and bases can be virtual
-  (compiling source file 'entry.cpp')
-  
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
-  (compiling source file 'entry.cpp')
-      C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
+﻿  CarRentalProgram.cpp
+  Employee.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
       see declaration of 'entry::entry'
   
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(38,13): error C2672: 'getline': no matching overloaded function found
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\string(82,32):
+      could be 'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &)'
+          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(38,13):
+          'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &)': could not deduce template argument for 'std::basic_string<_Elem,_Traits,_Alloc> &' from 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\string(75,32):
+      or       'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem)'
+          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(38,13):
+          'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem)': expects 3 arguments - 2 provided
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\string(68,32):
+      or       'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &&,std::basic_string<_Elem,_Traits,_Alloc> &)'
+          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(38,13):
+          'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &&,std::basic_string<_Elem,_Traits,_Alloc> &)': could not deduce template argument for 'std::basic_string<_Elem,_Traits,_Alloc> &' from 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\string(25,32):
+      or       'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &&,std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem)'
+          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(38,13):
+          'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &&,std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem)': expects 3 arguments - 2 provided
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(40,27): error C2259: 'Employee': cannot instantiate abstract class
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(7,7):
+      see declaration of 'Employee'
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(40,27):
+      due to following members:
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(40,27):
+      'void Employee::menu(void)': is abstract
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(21,15):
+      see declaration of 'Employee::menu'
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(40,27):
+      'void Employee::displayPay(void)': is abstract
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
+      see declaration of 'Employee::displayPay'
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(40,27):
+      'void Employee::print(std::ostream &) const': is abstract
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
+      see declaration of 'Employee::print'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(41,9): error C2143: syntax error: missing ';' before '}'
+  entry.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'entry.cpp')
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
+      see declaration of 'entry::entry'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
   (compiling source file 'entry.cpp')
   
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
   (compiling source file 'entry.cpp')
   
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
   (compiling source file 'entry.cpp')
   
-C:\Users\dylan\Extra C++\OOP FINAL PRJ\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
   (compiling source file 'entry.cpp')
   
+  Manager.cpp
+  mover.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\mover.cpp(36,2): error C2059: syntax error: '}'
+  Owner.cpp
+  MoveingTruck.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\MoveingTruck.cpp(42,1): error C2059: syntax error: '}'
+  Rentals.cpp
+  Pickup.cpp
+  Vehicle.cpp
+  Generating Code...
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(29,1): error C4716: 'Rentals::operator+=': must return a value

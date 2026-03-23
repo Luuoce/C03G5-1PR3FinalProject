@@ -27,6 +27,7 @@ public:
 	SUV& operator+=(Vehicle&);
 
 	friend ostream& operator<<(ostream&, const SUV&);
+	SUV(string, string, int, int, double);
 
 };
 

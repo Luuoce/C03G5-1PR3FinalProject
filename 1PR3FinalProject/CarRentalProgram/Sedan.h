@@ -5,10 +5,11 @@
 class Sedan:Vehicle
 {
 private:
-	Vehicle* vehicle;
+	bool hatchback;
 public:
+	Sedan(bool, string, string, int, int, double);
 
-
+	friend ostream& operator<<(ostream&, Sedan&);
 };
 
 #endif
