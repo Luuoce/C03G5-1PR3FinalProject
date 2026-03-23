@@ -11,3 +11,7 @@ Owner::Owner() {
 void Owner::displayEmployeeInfo() {
 
 }
+
+void Owner::print(ostream& temp) const {
+
+}

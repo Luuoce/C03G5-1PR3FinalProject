@@ -21,7 +21,9 @@ public:
 	virtual void menu() = 0; //to display the correct menu and functions for the program
 	virtual void displayPay() = 0; //restrict what information employees can see of employees under them
 
-	virtual void print(ostream& temp) const;
+	virtual void print(ostream& temp) const = 0;
+
+	friend ostream& operator<<(ostream& out, Employee& temp);
 
 };
 

@@ -17,5 +17,5 @@ public:
 		e = dateofbirth;
 	}
 
-	
+	virtual void print(ostream& temp) const;
 };

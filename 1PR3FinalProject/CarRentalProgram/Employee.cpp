@@ -8,13 +8,10 @@ Employee::Employee(string employeeName, string socialSecurity, string doB, int e
 	this->salary = salary;
 }
 
-ostream& operator<<(ostream& out, Employee& temp) {
-	out << "Name: " << temp.employeeName << endl
-		<< "SSN: " << temp.socialSecurity << endl
-		<< "Date of Birth: " << temp.doB << endl
-		<< "Employee ID: " << temp.employeeId << endl
-		<< "Salary: " << temp.salary << endl;
 
+
+ostream& operator<<(ostream& out, Employee& temp) {
+	temp.print(out);
 	return out;
 }
 
