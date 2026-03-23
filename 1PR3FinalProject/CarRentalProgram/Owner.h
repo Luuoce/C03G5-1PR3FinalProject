@@ -3,20 +3,21 @@
 
 class Owner : public Employee
 {
-protected:
+private:
 
 public:
+	
 	Owner();
 
 	Owner(string, string, string, int, double);
 
-	Owner(string a, string b, string c, int d, double e) {
+	/*Owner(string a, string b, string c, int d, double e) {
 		a = employeeName;
 		b = socialSecurity;
 		c = doB;
 		d = employeeId;
 		e = salary;
-	}
+	}*/
 
 	void displayEmployeeInfo();
 
