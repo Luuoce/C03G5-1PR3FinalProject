@@ -17,8 +17,8 @@ public:
 	void setCustomer(customer*);
 	Vehicle* getvehicle() const;
 	customer* getCustomer() const;
-	Rentals& operator+=(Vehicle*&);
-	friend ostream& operator<<(ostream&, const Rentals&);
+	Vehicle &operator+=(Vehicle*&);
+	friend ostream& operator<<(ostream&, const Vehicle&);
 	~Rentals();
 };
 

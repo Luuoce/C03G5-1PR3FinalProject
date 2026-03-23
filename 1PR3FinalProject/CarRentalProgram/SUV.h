@@ -1,5 +1,6 @@
 #pragma once
 #include "Vehicle.h"
+#include <iostream>
 class SUV : protected Vehicle
 {
 
@@ -22,6 +23,10 @@ public:
 		rent = false;
 
 	}
+
+	SUV& operator+=(Vehicle&);
+
+	friend ostream& operator<<(ostream&, const SUV&);
 
 };
 
