@@ -4,3 +4,4 @@
 /.vs/C03G5-1PR3FinalProject/v17
 /bin/
 **/bin/
+*.obj
