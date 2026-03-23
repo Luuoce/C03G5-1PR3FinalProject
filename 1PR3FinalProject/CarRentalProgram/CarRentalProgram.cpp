@@ -11,9 +11,13 @@
 
 using namespace std;
 
+
+void vehicleSync();
 int optionChoose();
 int main()
 {
+
+    vehicleSync();
     int empID;//employee ID
     int empNum;//employee index number in the array;
 
@@ -83,6 +87,20 @@ int optionChoose(){// function for when the user is prompted to choose an action
     }
     return oc;
 }
+
+void vehicleSync() {
+    string type, make, model;
+    int year, mile, price, weightcap, cablen, cabwid, cabheight;
+    ifstream inFile;
+    inFile.open("Vehicles.txt");
+    inFile >> type;
+    while (type == "Pickups") {
+        inFile >> make >> model >> year >> mile >> price;
+        Pickup 
+    }
+
+}
+
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
 // Debug program: F5 or Debug > Start Debugging menu
