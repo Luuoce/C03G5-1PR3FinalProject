@@ -3,6 +3,7 @@ mover::mover(bool status, string employeeName, string socialSecurity, string doB
 	this->status = status;
 }
 
+//*****PUT UPSTAT IN EMPLOYEE INFO***
 void mover::upStat() {
 	status = !status;
 }
@@ -11,7 +12,8 @@ void mover::displayPay() {
 	cout << "Your salary is " << salary << endl;
 }
 
-void mover::menu() {
+//old menu
+/*void mover::menu() {
 	string choice;
 	int choi;
 
@@ -35,7 +37,8 @@ void mover::menu() {
 
 	}
 	
-}
+}*/
+
 
 void mover::print(ostream& out) const {
 	out << "Name: " << employeeName << endl

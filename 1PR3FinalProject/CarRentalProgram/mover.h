@@ -10,7 +10,7 @@ public:
 	mover(bool, string, string, string, int, double);
 
 	void upStat();
-	virtual void menu();
+	//virtual void menu();
 	virtual void displayPay();
 	//virtual friend ostream& operator<<(ostream&, mover&);
 
