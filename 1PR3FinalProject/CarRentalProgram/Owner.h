@@ -20,6 +20,8 @@ public:
 
 	void displayEmployeeInfo();
 
+	virtual void print(ostream& temp) const;
+
 	~Owner() {};
 };
 
