@@ -1,6 +1,7 @@
 #ifndef MOVEINGTRUCK_H
 #define MOVEINGTRUCK_H
 #include "Vehicle.h"
+#include <iostream>
 
 class MoveingTruck
 {
@@ -24,6 +25,8 @@ public:
 	Vehicle* getvehicle() const;
 	double getcargoArea() const;
 	void CargoAreaCalc();
+
+	friend ostream& operator<<(ostream&, const MoveingTruck&);
 };
 
 #endif

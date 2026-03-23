@@ -1,6 +1,6 @@
 #include "Owner.h"
 
-void Owner::displayEmployeeMenu() {
+Owner::Owner() {
 	employeeName = "";
 	socialSecurity = "";
 	doB = "";
@@ -8,6 +8,6 @@ void Owner::displayEmployeeMenu() {
 	salary = 0.0;
 }
 
-void Owner::displayEmployeeMenu() {
+void Owner::displayEmployeeInfo() {
 
 }
