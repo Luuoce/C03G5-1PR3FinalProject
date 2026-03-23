@@ -8,8 +8,6 @@ Employee::Employee(string employeeName, string socialSecurity, string doB, int e
 	this->salary = salary;
 }
 
-
-
 ostream& operator<<(ostream& out, Employee& temp) {
 	temp.print(out);
 	return out;
