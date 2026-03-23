@@ -38,5 +38,5 @@ void MoveingTruck::CargoAreaCalc() {
 	cargoArea = cargoHeight * cargoWidth * cargoLength;
 }
 ostream& operator<<(ostream& out, const MoveingTruck& moTruck) {
-	out << 
+	
 }
