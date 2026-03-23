@@ -5,9 +5,22 @@ class Pickup : protected Vehicle
 
 private:
 
+	double bed; //cubic inches
 
 public:
 
-	Pickup(string, string, int, int, double, double, double, bool);
+	Pickup(string, string, int, int, int, double, double);
+
+	Pickup() {
+
+		make = model = "";
+
+		year = kilo = seat = 0;
+
+		dayrate = bed = 0;
+
+		rent = false;
+
+	}
 
 };

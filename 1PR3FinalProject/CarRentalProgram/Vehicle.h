@@ -10,7 +10,7 @@ protected:
 
 	string make, model;
 
-	int year, kilo;
+	int year, kilo, seat;
 		
 	double dayrate, renttime, charge; //days
 
@@ -18,13 +18,13 @@ protected:
 
 public:
 
-	Vehicle(string, string, int, int, double);
+	Vehicle(string, string, int, int, int, double);
 
 	Vehicle() {
 
 		make = model = "";
 
-		year = kilo = 0;
+		year = kilo = seat = 0;
 		
 		dayrate = renttime = charge = 0;
 

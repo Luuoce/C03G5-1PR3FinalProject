@@ -1,6 +1,6 @@
 #include "Vehicle.h"
 
-Vehicle::Vehicle(string ma, string mo, int y, int k, double d) {
+Vehicle::Vehicle(string ma, string mo, int y, int k, int s, double d) {
 
 	make = ma;
 
@@ -9,6 +9,8 @@ Vehicle::Vehicle(string ma, string mo, int y, int k, double d) {
 	year = y;
 
 	kilo = k;
+
+	seat = s;
 
 	dayrate = d;
 
