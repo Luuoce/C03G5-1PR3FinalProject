@@ -18,7 +18,7 @@ protected:
 
 public:
 
-	Vehicle(string, string, int, int, double, double, double, bool);
+	Vehicle(string, string, int, int, double);
 
 	Vehicle() {
 

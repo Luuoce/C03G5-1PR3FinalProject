@@ -3,26 +3,23 @@
 #include "Vehicle.h"
 #include <iostream>
 
-class MoveingTruck
+class MoveingTruck : Vehicle
 {
 private:
 	double weightCap;
 	double cargoLength, cargoWidth, cargoHeight;
-	Vehicle* vehicle;
 	double cargoArea;
 public:
-	MoveingTruck(double, double, double, double, Vehicle*);
+	MoveingTruck(double, double, double, double, string, string, int, int, double);
 	void setweightCap(double);
 	void setcargoLength(double);
 	void setcargoWidth(double);
 	void setcargoHeight(double);
-	void setvehicle(Vehicle*);
 
 	double getweightCap() const;
 	double getcargoLength() const;
 	double getcargoWidth() const;
 	double getcargoHeight() const;
-	Vehicle* getvehicle() const;
 	double getcargoArea() const;
 	void CargoAreaCalc();
 
