@@ -2,4 +2,5 @@
 /.vs
 /1PR3FinalProject/.vs/1PR3FinalProject
 /.vs/C03G5-1PR3FinalProject/v17
-
+/bin/
+**/bin/
