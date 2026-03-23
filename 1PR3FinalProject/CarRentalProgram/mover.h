@@ -13,6 +13,8 @@ public:
 	virtual void menu();
 	virtual void displayPay();
 	virtual friend ostream& operator<<(ostream&, mover&);
+	virtual void print(ostream& temp) const;
+	friend ostream& operator<<(ostream&, Owner&);
 
 };
 
