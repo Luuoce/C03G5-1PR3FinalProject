@@ -6,6 +6,7 @@ class Owner : public Employee
 protected:
 
 public:
+	Owner();
 
 	Owner(string, string, string, int, double);
 
@@ -17,9 +18,7 @@ public:
 		e = salary;
 	}
 
-	void displayEmployeeMenu();
-
-
+	void displayEmployeeInfo();
 
 	~Owner() {};
 };
