@@ -11,7 +11,7 @@ protected:
 	string make, model;
 
 	int year, kilo, seat;
-		
+
 	double dayrate, renttime, charge; //days
 
 	bool rent;
@@ -25,7 +25,7 @@ public:
 		make = model = "";
 
 		year = kilo = seat = 0;
-		
+
 		dayrate = renttime = charge = 0;
 
 		rent = false;
@@ -51,13 +51,17 @@ public:
 	void setmake(bool r) { rent = r; }
 
 
-	int getetyear(int y) { return year; }
+	string getmake() { return make; }
 
-	int getkilo(int k) { return kilo; }
+	string getmodel() { return model; }
 
-	int getseat(int s) { return seat; }
+	int getyear() { return year; }
 
-	double getdayr(double d) { return dayrate; }
+	int getkilo() { return kilo; }
+
+	int getseat() { return seat; }
+
+	double getdayr() { return dayrate; }
 
 	double getrtime() { return renttime; }
 

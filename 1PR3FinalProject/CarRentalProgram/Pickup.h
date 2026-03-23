@@ -23,4 +23,8 @@ public:
 
 	}
 
+	void setbed(double b) { bed = b; }
+
+	double getbed() { return bed; }
+
 };
