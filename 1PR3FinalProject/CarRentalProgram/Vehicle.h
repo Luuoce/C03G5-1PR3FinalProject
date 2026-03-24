@@ -50,21 +50,21 @@ public:
 	void setmake(bool r) { rent = r; }
 
 
-	string getmake() { return make; }
+	string getmake() const { return make; }
 
-	string getmodel() { return model; }
+	string getmodel() const { return model; }
 
-	int getyear() { return year; }
+	int getyear() const { return year; }
 
-	int getkilo() { return kilo; }
+	int getkilo() const { return kilo; }
 
-	int getseat() { return seat; }
+	int getseat() const { return seat; }
 
-	double getdayr() { return dayrate; }
+	double getdayr() const { return dayrate; }
 
-	double getrtime() { return renttime; }
+	double getrtime() const { return renttime; }
 
-	bool getrent() { return rent; }
+	bool getrent() const { return rent; }
 
 	virtual double getcharge();
 

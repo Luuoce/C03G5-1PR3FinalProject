@@ -1,7 +1,7 @@
 #pragma once
 #include "Vehicle.h"
 #include <iostream>
-class SUV : protected Vehicle
+class SUV : public Vehicle
 {
 
 private:
