@@ -72,8 +72,8 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 	out << "Customer Phone Number: " << rental.Customer->gPhone() << endl;
 	out << "Customer ID: " << rental.Customer->gID() << endl;
 	out << "Customer SIN: " << rental.Customer->gSIN() << endl;
-	if (rental.pickup.getmodel() != " ") {
+	if (rental.pickup->getmodel() != " ") {
 
 	}
 	return out;
-}
+}	

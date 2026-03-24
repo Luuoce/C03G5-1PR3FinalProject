@@ -5,8 +5,7 @@ using namespace std;
 
 class Vehicle
 {
-
-protected:
+private:
 
 	string make, model;
 

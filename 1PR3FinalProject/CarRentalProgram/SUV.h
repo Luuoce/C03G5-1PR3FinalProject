@@ -6,7 +6,7 @@ class SUV : protected Vehicle
 
 private:
 
-	double bed; //cubic inches
+	double towCap; //cubic inches
 
 public:
 
@@ -14,20 +14,13 @@ public:
 	SUV(string, string, int, int, int, double, double);
 
 	SUV() {
-
-		make = model = "";
-
-		year = kilo = seat = 0;
-
-		dayrate = bed = 0;
-
-		rent = false;
-
+		Vehicle();
+		towCap = 0;
 	}
 
-	void setbed(double b) { bed = b; }
+	void settowCap(double t) { towCap = t; }
 
-	double getbed() { return bed; }
+	double gettowCap() { return towCap; }
 
 	friend ostream& operator<<(ostream&, const SUV&);
 

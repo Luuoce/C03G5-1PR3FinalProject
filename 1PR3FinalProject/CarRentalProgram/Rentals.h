@@ -10,7 +10,7 @@ using namespace std;
 
 class Rentals 
 {
-private:
+protected:
 	Pickup* pickup;
 	Sedan* sedan;
 	SUV* suv;
