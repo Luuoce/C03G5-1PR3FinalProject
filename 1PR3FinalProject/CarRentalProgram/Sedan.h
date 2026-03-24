@@ -2,7 +2,7 @@
 #define SEDAN_H
 #include "Vehicle.h"
 
-class Sedan:Vehicle
+class Sedan: public Vehicle
 {
 private:
 	bool hatchback;

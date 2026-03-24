@@ -45,5 +45,16 @@ void MoveingTruck::CargoAreaCalc() {
 	cargoArea = cargoHeight * cargoWidth * cargoLength;
 }
 ostream& operator<<(ostream& out, const MoveingTruck& moTruck) {
-	
+	out << "Vehicle Type: Moving Truck" << endl;
+	out << "Make: " << moTruck.getmake() << endl;
+	out << "Model: " << moTruck.getmodel() << endl;
+	out << "Year: " << moTruck.getyear() << endl;
+	out << "Mileage: " << moTruck.getkilo() << "  km" << endl;
+	out << "Day Rate: $" << moTruck.getdayr() << endl;
+	out << "Carrying Capacity: " << moTruck.weightCap << " kg" << endl;
+	out << "Cargo Length: " << moTruck.cargoLength << " m" << endl;
+	out << "Cargo Width: " << moTruck.cargoWidth << " m" << endl;
+	out << "Cargo Height: " << moTruck.cargoHeight << " m" << endl;
+	out << "Cargo Area: " << moTruck.cargoArea << " m" << endl;
+	return out;
 }

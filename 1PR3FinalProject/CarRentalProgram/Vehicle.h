@@ -50,7 +50,7 @@ public:
 	void setmake(bool r) { rent = r; }
 
 
-	string getmake() const{ return make; }
+	string getmake() const { return make; }
 
 	string getmodel() const { return model; }
 

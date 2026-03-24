@@ -6,7 +6,7 @@ Sedan::Sedan(bool hb, string ma, string mo, int y, int k, int s, double d) : Veh
 	hatchback = hb;
 }
 ostream& operator<<(ostream& out, Sedan& sedan) {
-	out << "-------Sedan Info-------" << endl;
+	out << "Vehicle Type: Sedan" << endl;
 	out << "Make: " << sedan.getmake() << endl;
 	out << "Model: " << sedan.getmodel() << endl;
 	out << "Year: " << sedan.getyear() << endl;

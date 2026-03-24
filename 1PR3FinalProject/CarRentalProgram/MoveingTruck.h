@@ -3,7 +3,7 @@
 #include "Vehicle.h"
 #include <iostream>
 
-class MoveingTruck : Vehicle
+class MoveingTruck : public Vehicle
 {
 private:
 	double weightCap;

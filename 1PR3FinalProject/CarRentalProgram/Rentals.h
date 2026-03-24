@@ -19,10 +19,10 @@ protected:
 	int numRentals;
 public:
 	Rentals(customer*);
-	void setpickup(Pickup*);
-	void setsedan(Sedan*);
-	void setsuv(SUV*);
-	void setmoTruck(MoveingTruck*);
+	void setpickup(Pickup*, int);
+	void setsedan(Sedan*, int);
+	void setsuv(SUV*, int);
+	void setmoTruck(MoveingTruck*, int);
 
 	Pickup* getpickup() const;
 	Sedan* getsedan() const;
