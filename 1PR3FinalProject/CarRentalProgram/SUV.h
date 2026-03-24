@@ -1,16 +1,15 @@
 #pragma once
 #include "Vehicle.h"
 #include <iostream>
-class SUV : protected Vehicle
+class SUV : public Vehicle
 {
 
 private:
 
-	double towCap; //cubic inches
+	double towCap; 
 
 public:
 
-//<<<<<<< HEAD
 	SUV(string, string, int, int, int, double, double);
 
 	SUV() {
