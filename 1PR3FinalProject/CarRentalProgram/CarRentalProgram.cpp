@@ -122,16 +122,45 @@ int optionChoose(){// function for when the user is prompted to choose an action
 
 void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) {
     string type, make, model;
-    int year, mile, price, weightcap, cablen, cabwid, cabheight;
+    int year, mile, price, weightcap, cablen, cabwid, cabheight, bed;
     int count = 0;
     ifstream inFile;
     inFile.open("Vehicles.txt");
     inFile >> type;
     while (type == "Pickups") {
-        inFile >> make >> model >> year >> mile >> price;
-        Pickup temp(make, model, year, mile, price);
-        *(pickup + count) = temp;
+        inFile >> make >> model >> year >> mile >> price >> bed;
+        Pickup* temp (make, model, year, mile, price, bed);
+        *(pickup + count) = *temp;
+        delete[] temp;
         count++;
+        inFile >> type;
+    }
+    while (type == "Sedans") {
+        count = 0;
+        inFile >> make >> model >> year >> mile >> price;
+        Sedan *temp(make, model, year, mile, price);
+        *(sedan + count) = *temp;
+        delete[] temp;
+        count++;
+        inFile >> type;
+    }
+    while (type == "SUVs") {
+        count = 0;
+        inFile >> make >> model >> year >> mile >> price;
+        SUV *temp(make, model, year, mile, price);
+        *(suv + count) = *temp;
+        delete[] temp;
+        count++;
+        inFile >> type;
+    }
+    while (type == "MovingTrucks") {
+        count = 0;
+        inFile >> make >> model >> year >> mile >> price;
+        MoveingTruck *temp(make, model, year, mile, price);
+        *(moTruck + count) = *temp;
+        delete[] temp;
+        count++;
+        inFile >> type;
     }
 
 }

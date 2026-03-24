@@ -1,17 +1,31 @@
 #include "Rentals.h"
-Rentals::Rentals(Vehicle* v, customer* c) {
-	vehicle = v;
+Rentals::Rentals(customer* c) {
 	Customer = c;
 	numRentals = 1;
 }
-void Rentals::setvehicle(Vehicle* v) {
-	vehicle = v;
+void Rentals::setpickup(Pickup* p) {
+	pickup = p;
 }
-void Rentals::setCustomer(customer* c) {
-	Customer = c;
+void Rentals::setsedan(Sedan* s) {
+	sedan = s;
 }
-Vehicle* Rentals::getvehicle() const {
-	return vehicle;
+void Rentals::setsuv(SUV* s) {
+	suv = s;
+}
+void Rentals::setmoTruck(MoveingTruck* m) {
+	moTruck = m;
+}
+Pickup* Rentals::getpickup() const {
+	return pickup;
+}
+Sedan* Rentals::getsedan() const {
+	return sedan;
+}
+SUV* Rentals::getsuv() const {
+	return suv;
+}
+MoveingTruck* Rentals::getmoTruck() const {
+	return moTruck;
 }
 customer* Rentals::getCustomer() const {
 	return Customer;
@@ -19,12 +33,36 @@ customer* Rentals::getCustomer() const {
 Rentals::~Rentals() {
 	cout << "The Rental for " << Customer->gName() << " has ended" << endl;
 }
-Rentals& Rentals::operator+=(Vehicle*& rent) {
+Pickup& Rentals::operator+=(Pickup*& rent) {
 	numRentals += 1;
-	Vehicle* temp = vehicle;
-	Vehicle** vehicle = new Vehicle * [numRentals];
-	vehicle[0] = temp;
-	vehicle[(numRentals - 1)] = rent;
+	Pickup* temp = pickup;
+	Pickup** pickup = new Pickup * [numRentals];
+	pickup[0] = temp;
+	pickup[(numRentals - 1)] = rent;
+	delete[] temp;
+}
+Sedan& Rentals::operator+=(Sedan*& rent) {
+	numRentals += 1;
+	Sedan* temp = sedan;
+	Sedan** sedan = new Sedan * [numRentals];
+	sedan[0] = temp;
+	sedan[(numRentals - 1)] = rent;
+	delete[] temp;
+}
+SUV& Rentals::operator+=(SUV*& rent) {
+	numRentals += 1;
+	SUV* temp = suv;
+	SUV** suv = new SUV* [numRentals];
+	suv[0] = temp;
+	suv[(numRentals - 1)] = rent;
+	delete[] temp;
+}
+MoveingTruck& Rentals::operator+=(MoveingTruck*& rent) {
+	numRentals += 1;
+	MoveingTruck* temp = moTruck;
+	MoveingTruck** moTruck = new MoveingTruck * [numRentals];
+	moTruck[0] = temp;
+	moTruck[(numRentals - 1)] = rent;
 	delete[] temp;
 }
 ostream& operator<<(ostream& out, const Rentals& rental) {
@@ -34,5 +72,8 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 	out << "Customer Phone Number: " << rental.Customer->gPhone() << endl;
 	out << "Customer ID: " << rental.Customer->gID() << endl;
 	out << "Customer SIN: " << rental.Customer->gSIN() << endl;
+	if (rental.pickup.getmodel() != " ") {
+
+	}
 	return out;
 }

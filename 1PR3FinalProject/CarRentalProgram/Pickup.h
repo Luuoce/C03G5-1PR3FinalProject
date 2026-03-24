@@ -4,9 +4,7 @@ class Pickup : protected Vehicle
 {
 
 private:
-
 	double bed; //cubic inches
-
 public:
 
 	Pickup(string, string, int, int, int, double, double);

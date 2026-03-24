@@ -11,7 +11,7 @@ private:
 	double cargoArea;
 public:
 	MoveingTruck();
-	MoveingTruck(double, double, double, double, string, string, int, int, double);
+	MoveingTruck(double, double, double, double, string, string, int, int, int, double);
 	void setweightCap(double);
 	void setcargoLength(double);
 	void setcargoWidth(double);

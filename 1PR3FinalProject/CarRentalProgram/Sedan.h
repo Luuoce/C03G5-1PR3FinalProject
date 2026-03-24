@@ -8,7 +8,7 @@ private:
 	bool hatchback;
 public:
 	Sedan();
-	Sedan(bool, string, string, int, int, double);
+	Sedan(bool, string, string, int, int, int, double);
 
 	friend ostream& operator<<(ostream&, Sedan&);
 };
