@@ -1,4 +1,240 @@
 ﻿  CarRentalProgram.cpp
-  customer.cpp
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
+      see declaration of 'entry::entry'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(36,10): error C2535: 'Pickup &Rentals::operator +=(Pickup *&)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(33,10):
+      see declaration of 'Rentals::operator +='
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(37,9): error C2535: 'Sedan &Rentals::operator +=(Sedan *&)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(34,9):
+      see declaration of 'Rentals::operator +='
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(38,7): error C2535: 'SUV &Rentals::operator +=(SUV *&)': member function already defined or declared
+  (compiling source file 'CarRentalProgram.cpp')
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(35,7):
+      see declaration of 'Rentals::operator +='
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(40,39): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file 'CarRentalProgram.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(56,27): error C2259: 'mover': cannot instantiate abstract class
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\mover.h(3,7):
+      see declaration of 'mover'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(56,27):
+      due to following members:
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(56,27):
+      'void Employee::employeeInfo(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
+      see declaration of 'Employee::employeeInfo'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(56,27):
+      'void Employee::customerInfo(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
+      see declaration of 'Employee::customerInfo'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(56,27):
+      'void Employee::carInventory(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
+      see declaration of 'Employee::carInventory'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(56,27):
+      'void Employee::ongoingRental(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
+      see declaration of 'Employee::ongoingRental'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(61,31): error C2259: 'Manager': cannot instantiate abstract class
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Manager.h(4,7):
+      see declaration of 'Manager'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(61,31):
+      due to following members:
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(61,31):
+      'void Employee::employeeInfo(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
+      see declaration of 'Employee::employeeInfo'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(61,31):
+      'void Employee::customerInfo(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
+      see declaration of 'Employee::customerInfo'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(61,31):
+      'void Employee::carInventory(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
+      see declaration of 'Employee::carInventory'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(61,31):
+      'void Employee::ongoingRental(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
+      see declaration of 'Employee::ongoingRental'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(61,31):
+      'void Employee::displayPay(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(26,15):
+      see declaration of 'Employee::displayPay'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(64,31): error C2259: 'Owner': cannot instantiate abstract class
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Owner.h(4,7):
+      see declaration of 'Owner'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(64,31):
+      due to following members:
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(64,31):
+      'void Employee::employeeInfo(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
+      see declaration of 'Employee::employeeInfo'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(64,31):
+      'void Employee::customerInfo(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
+      see declaration of 'Employee::customerInfo'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(64,31):
+      'void Employee::carInventory(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
+      see declaration of 'Employee::carInventory'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(64,31):
+      'void Employee::ongoingRental(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
+      see declaration of 'Employee::ongoingRental'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(64,31):
+      'void Employee::displayPay(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(26,15):
+      see declaration of 'Employee::displayPay'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(67,31): error C2259: 'entry': cannot instantiate abstract class
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(3,7):
+      see declaration of 'entry'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(67,31):
+      due to following members:
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(67,31):
+      'void Employee::employeeInfo(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
+      see declaration of 'Employee::employeeInfo'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(67,31):
+      'void Employee::customerInfo(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
+      see declaration of 'Employee::customerInfo'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(67,31):
+      'void Employee::carInventory(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
+      see declaration of 'Employee::carInventory'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(67,31):
+      'void Employee::ongoingRental(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
+      see declaration of 'Employee::ongoingRental'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(67,31):
+      'void Employee::displayPay(void)': is abstract
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(26,15):
+      see declaration of 'Employee::displayPay'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(132,22): error C2440: 'initializing': cannot convert from 'initializer list' to 'Pickup *'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(132,22):
+      The initializer contains too many elements
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(141,20): error C2440: 'initializing': cannot convert from 'initializer list' to 'Sedan *'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(141,20):
+      The initializer contains too many elements
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(150,18): error C2440: 'initializing': cannot convert from 'initializer list' to 'SUV *'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(150,18):
+      The initializer contains too many elements
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(159,27): error C2440: 'initializing': cannot convert from 'initializer list' to 'MoveingTruck *'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(159,27):
+      The initializer contains too many elements
+  
+  entry.cpp
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  (compiling source file 'entry.cpp')
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
+      see declaration of 'entry::entry'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
+  (compiling source file 'entry.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
+  (compiling source file 'entry.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
+  (compiling source file 'entry.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
+  (compiling source file 'entry.cpp')
+  
+  Manager.cpp
+  MoveingTruck.cpp
+  Rentals.cpp
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(36,10): error C2535: 'Pickup &Rentals::operator +=(Pickup *&)': member function already defined or declared
+  (compiling source file 'Rentals.cpp')
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(33,10):
+      see declaration of 'Rentals::operator +='
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(37,9): error C2535: 'Sedan &Rentals::operator +=(Sedan *&)': member function already defined or declared
+  (compiling source file 'Rentals.cpp')
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(34,9):
+      see declaration of 'Rentals::operator +='
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(38,7): error C2535: 'SUV &Rentals::operator +=(SUV *&)': member function already defined or declared
+  (compiling source file 'Rentals.cpp')
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(35,7):
+      see declaration of 'Rentals::operator +='
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(40,39): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file 'Rentals.cpp')
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(36,19): error C2511: 'Rentals &Rentals::operator +=(Vehicle *&)': overloaded member function not found in 'Rentals'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(11,7):
+      see declaration of 'Rentals'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(37,2): error C2597: illegal reference to non-static member 'Rentals::numRentals'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(19,6):
+      see declaration of 'Rentals::numRentals'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(38,18): error C2065: 'vehicle': undeclared identifier
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(39,37): error C2597: illegal reference to non-static member 'Rentals::numRentals'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(19,6):
+      see declaration of 'Rentals::numRentals'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,11): error C2597: illegal reference to non-static member 'Rentals::numRentals'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,11):
+      see declaration of 'Rentals::numRentals'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,11): error C3867: 'Rentals::numRentals': non-standard syntax; use '&' to create a pointer to member
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,11): error C2568: '-': unable to resolve function overload
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,26): error C7732: expected an expression before ']'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(44,19): error C2511: 'Rentals &Rentals::operator +=(Vehicle *&)': overloaded member function not found in 'Rentals'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(11,7):
+      see declaration of 'Rentals'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(45,2): error C2597: illegal reference to non-static member 'Rentals::numRentals'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(19,6):
+      see declaration of 'Rentals::numRentals'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(46,18): error C2065: 'vehicle': undeclared identifier
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(47,37): error C2597: illegal reference to non-static member 'Rentals::numRentals'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(19,6):
+      see declaration of 'Rentals::numRentals'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,11): error C2597: illegal reference to non-static member 'Rentals::numRentals'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,11):
+      see declaration of 'Rentals::numRentals'
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,11): error C3867: 'Rentals::numRentals': non-standard syntax; use '&' to create a pointer to member
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,11): error C2568: '-': unable to resolve function overload
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,26): error C7732: expected an expression before ']'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(52,10): error C2601: 'operator <<': local function definitions are illegal
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(44,46):
+      this line contains a '{' which has not yet been matched
+  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(44,46): error C1075: '{': no matching token found
+  Sedan.cpp
+  Vehicle.cpp
   Generating Code...
-  CarRentalProgram.vcxproj -> C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\x64\Debug\CarRentalProgram.exe
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\MoveingTruck.cpp(49,1): error C4716: 'operator<<': must return a value
