@@ -19,7 +19,7 @@ public:
 
 	void settowCap(double t) { towCap = t; }
 
-	double gettowCap() { return towCap; }
+	double gettowCap() const { return towCap; }
 
 	friend ostream& operator<<(ostream&, const SUV&);
 
