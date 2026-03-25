@@ -16,6 +16,7 @@ void entry::customerInfo() {
 	cout << endl;
 	cout << "Entry Profile: Customer Info" << endl;
 	cout << "No access." << endl;
+
 }
 
 void entry::carInventory() {
@@ -27,7 +28,7 @@ void entry::carInventory() {
 void entry::ongoingRental() {
 	cout << endl;
 	cout << "Entry Profile: Rentals" << endl;
-	cout << "Limited access" << endl;
+	// shows rental vehicles
 }
 void entry::displayPay() {
 	cout << endl;
@@ -36,10 +37,10 @@ void entry::displayPay() {
 	cout << "Entry employees can only view their own salary"<< endl;
 }
 
-void entry::print(ostream& temp) const { //temp? temp is a ostream& variable
-	temp << "Role: Entry-Level Employee" << endl
-		<< "Employee Name: " << employeeName << endl
-		<< "Employee ID: " << employeeId << endl
-		<< "Salary: $" << salary << endl
-		<< "Rentals Processed: " << rentalsProcessed << endl;
+void entry::print(ostream& temp) const { 
+	temp << "Role: Entry-Level Employee" << endl;
+	temp << "Employee Name: " << employeeName << endl;
+	temp << "Employee ID: " << employeeId << endl;
+	temp << "Salary: $" << salary << endl;
+	temp << "Rentals Processed: " << rentalsProcessed << endl;
 }

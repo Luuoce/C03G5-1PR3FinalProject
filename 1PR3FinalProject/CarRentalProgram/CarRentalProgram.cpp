@@ -2,6 +2,7 @@
 //
 
 #include <iostream>
+#include <fstream>
 #include "entry.h"
 #include "Pickup.h"
 #include "Owner.h"
@@ -11,7 +12,6 @@
 #include "Manager.h"
 #include "MoveingTruck.h"
 #include "Sedan.h"
-#include <fstream>
 
 using namespace std;
 int carInventoryChoose();
@@ -32,6 +32,7 @@ int main()
     int moTruckAmount = 0;
     vehicleSync(pickup, sedan, suv, moTruck, &pickupAmount, &sedanAmount, &suvAmount, &moTruckAmount);
     int empID;//employee ID
+    int empIN;//employee index in the array
     //int empNum;//employee index number in the array;
 
     Employee* allE = NULL;
@@ -48,14 +49,14 @@ int main()
     //input from employee file and put into array (allE)
     string type, name, bd, ss, mov;
     int id; double salary; bool move;
-    int x = 0;//temporary counter for file input;
+    int x = 0;//temporary counter for file input (also amount of employees);
     while (!empCheck.eof()) {
         getline(cin, type);
         getline(cin, name);
         getline(cin, ss);
         getline(cin, bd);
         empCheck >> id >> salary;
-       
+
         if (type == "M") {
             empCheck >> mov;
             move = (mov[0] == 't' ? 1 : 0);
@@ -64,17 +65,29 @@ int main()
         else {
             switch (type[0]) {
             case 'M':
-                *(allE + x) = Manager();
+                *(allE + x) = Manager(name, id, salary, ss, bd);
 
             case 'O':
-                *(allE + x) = Owner();
+                *(allE + x) = Owner(name, ss, bd, id, salary);
 
             case 'E':
-                *(allE + x) = entry();
+                *(allE + x) = entry(name, id, salary, ss, bd);
 
             }//switch end
         }//else end
         x++;
+    }
+
+    empCheck.close();//close the file
+
+    //check if employee is registered and set currently logged in employee
+    for (int i = 0; i < x; i++) {
+        if (empID == (allE + i)->gId()) {
+            empIN = i;
+            break;
+        }
+        else
+            continue;
     }
 
     int option = 0;
@@ -97,35 +110,8 @@ int main()
             carOption = carChoose();
             while (carOption != 3) {
                 if (carOption == 1) {
-                    carInOption = carInventoryChoose();
-                    if (carInOption == 1) {
-                        cout << "-------Vehicle Inventory-------" << endl;
-                        for (int i = 0; i++; i < pickupAmount) {
-                            cout << "*****New Vehicle*****" << endl;
-                            cout << *(pickup + i) << endl;
-                        }
-                    }
-                    else if (carInOption == 2) {
-                        cout << "-------Vehicle Inventory-------" << endl;
-                        for (int i = 0; i++; i < sedanAmount) {
-                            cout << "*****New Vehicle*****" << endl;
-                            cout << *(sedan + i) << endl;
-                        }
-                    }
-                    else if (carInOption == 3) {
-                        cout << "-------Vehicle Inventory-------" << endl;
-                        for (int i = 0; i++; i < suvAmount) {
-                            cout << "*****New Vehicle*****" << endl;
-                            cout << *(suv + i) << endl;
-                        }
-                    }
-                    else {
-                        cout << "-------Vehicle Inventory-------" << endl;
-                        for (int i = 0; i++; i < moTruckAmount) {
-                            cout << "*****New Vehicle*****" << endl;
-                            cout << *(moTruck + i) << endl;
-                        }
-                    }
+                    carInOption = carInventoryChoose();//why does this option print the cars and not call the class member functions . ?
+                    
                 }
                 else {
                     carInOption = carInventoryChoose();
@@ -239,7 +225,7 @@ int main()
             rentOption = rentChoose();
             while (rentOption != 4) {
                 if (rentOption == 1) {
-                    for (int i = 0; i++; i < numRentals) {
+                    for (int i = 0; i < numRentals; i++) {
                         cout << "--------Ongoing Rentals--------" << endl;
                         cout << *(rentals + i);
                     }
@@ -248,17 +234,19 @@ int main()
                     cout << "-------New Rental-------" << endl;
                     cout << "Enter Customer ID#: ";
                     cin >> custnum;
-                    for (int i = 0; i++; i < 5) {
-
+                    for (int i = 0; i < c; i++) {
+                        if (cust[i].gID() == custnum) {
+                            custnum = i;
+                        }
                     }
-                    Rentals temp(Customer, (numRentals+1));
+                    Rentals temp(cust[custnum], (numRentals + 1));
                     carInOption = carInventoryChoose();
                     cout << "Enter Vehicle ID#: ";
                     cin >> vnum;
                     cout << "Enter Rental Length: ";
                     cin >> rentlen;
                     if (carInOption == 1) {
-                        for (int i = 0; i++; i < pickupAmount) {
+                        for (int i = 0; i < pickupAmount; i++) {
                             if ((pickup + i)->getvehiclenum() == vnum) {
                                 vnum = i;
                             }
@@ -266,7 +254,7 @@ int main()
                         temp.setpickup(*(pickup + vnum), rentlen);
                     }
                     else if (carInOption == 2) {
-                        for (int i = 0; i++; i < sedanAmount) {
+                        for (int i = 0; i < sedanAmount; i++) {
                             if ((sedan + i)->getvehiclenum() == vnum) {
                                 vnum = i;
                             }
@@ -274,7 +262,7 @@ int main()
                         temp.setsedan(*(sedan + vnum), rentlen);
                     }
                     else if (carInOption == 3) {
-                        for (int i = 0; i++; i < suvAmount) {
+                        for (int i = 0; i < suvAmount; i++) {
                             if ((suv + i)->getvehiclenum() == vnum) {
                                 vnum = i;
                             }
@@ -282,7 +270,7 @@ int main()
                         temp.setsuv(*(suv + vnum), rentlen);
                     }
                     else {
-                        for (int i = 0; i++; i < moTruckAmount) {
+                        for (int i = 0; i < moTruckAmount; i++) {
                             if ((moTruck + i)->getvehiclenum() == vnum) {
                                 vnum = i;
                             }
@@ -300,7 +288,7 @@ int main()
                     cout << "Enter Car ID#: ";
                     cin >> vnum;
                     if (carInOption == 1) {
-                        for (int i = 0; i++; i < pickupAmount) {
+                        for (int i = 0; i < pickupAmount; i++) {
                             if ((pickup + i)->getvehiclenum() == vnum) {
                                 vnum = i;
                             }
@@ -308,7 +296,7 @@ int main()
                         *(rentals + rentnum) += *(pickup + vnum);
                     }
                     else if (carInOption == 2) {
-                        for (int i = 0; i++; i < sedanAmount) {
+                        for (int i = 0; i < sedanAmount; i++) {
                             if ((sedan + i)->getvehiclenum() == vnum) {
                                 vnum = i;
                             }
@@ -316,7 +304,7 @@ int main()
                         *(rentals + rentnum) += *(sedan + vnum);
                     }
                     else if (carInOption == 3) {
-                        for (int i = 0; i++; i < suvAmount) {
+                        for (int i = 0; i < suvAmount; i++) {
                             if ((suv + i)->getvehiclenum() == vnum) {
                                 vnum = i;
                             }
@@ -324,7 +312,7 @@ int main()
                         *(rentals + rentnum) += *(suv + vnum);
                     }
                     else {
-                        for (int i = 0; i++; i < moTruckAmount) {
+                        for (int i = 0; i < moTruckAmount; i++) {
                             if ((moTruck + i)->getvehiclenum() == vnum) {
                                 vnum = i;
                             }
@@ -334,9 +322,6 @@ int main()
                 }
                 rentOption = rentChoose();
             }
-        }
-        else if (option == 5) {
-
         }
         else {
 
@@ -414,7 +399,7 @@ int carInventoryChoose() {
     return oc;
 }
 
-int rentOption() {
+int rentChoose() {
     int oc;
     cout << "Select an Option" << endl;
     cout << "1. List Ongoing Rentals" << endl;

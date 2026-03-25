@@ -17,23 +17,57 @@ void Owner::employeeInfo() {
 	cout << "Owner Profile: Employee INfo" << endl;
 	cout << "Employee Name: " << employeeName << endl;
 	cout << "SIN: " << socialSecurity << endl;
-	//dob
-	//employee id #
-	//salary
+	cout << "Date of birth: " << doB << endl;
+	cout << "Employee ID: " << employeeId << endl;
+	cout << "Salary: " << salary << endl;
 }
 
-void Owner::customerInfo() {
+void Owner::customerInfo(customer* c, int numofCustomers) {
 	cout << endl;
 	cout << "Owner Profile: Customer Info" << endl;
-	cout << "Customer history & records" << endl;
+	for (int i = 0; i < numofCustomers; i++) {
+		cout << c[numofCustomers];
+	}
 }
-void Owner::carInventory() {
+void Owner::carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck, int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption) {
 	cout << endl;
-	cout << "Owner Profiel: Car Inventrory" << endl;
-	cout << "Vehicle info, availability, and maintenance records" << endl;
+	cout << "Owner Profile: Car Inventrory" << endl;
+	switch (carInOption) {
+	case 1:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < pickupAmount; i++) {
+			cout << "*****New Vehicle*****" << endl;
+			cout << *(pickup + i) << endl;
+		}
+		break;
+
+	case 2:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < sedanAmount; i++) {
+			cout << "*****New Vehicle*****" << endl;
+			cout << *(sedan + i) << endl;
+		}
+		break;
+
+	case 3:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < suvAmount; i++) {
+			cout << "*****New Vehicle*****" << endl;
+			cout << *(suv + i) << endl;
+		}
+		break;
+
+	case 4:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < moTruckAmount; i++) {
+			cout << "*****New Vehicle*****" << endl;
+			cout << *(moTruck + i) << endl;
+		}
+		break;
+	}
 }
 
-void Owner::ongoingRental() {
+void Owner::ongoingRental(Rentals* r) {
 	cout << endl;
 	cout << "Owner Profile: All ongoing rentals" << endl;
 	cout << "Viewing all active rentals" << endl;
@@ -43,14 +77,13 @@ void Owner::displayPay() {
 	cout << endl;
 	cout << "Owner Profile: Payroll" << endl;
 	cout << "Salary: $" << salary << endl;
-	cout << "Displays all employee salaries." << endl;
 }
 
-void Owner::print(ostream& temp) const { //temp maybe? instead of cout?
-	cout << "Role:Owner" << endl;
-	cout << "Employee Name: " << employeeName << endl;
-	cout << "SIN: " << socialSecurity << endl;
-	cout << "Date of Birth: " << doB << endl;
-	cout << "Employee ID Number: " << employeeId << endl;
-	cout << "Salary: $" << salary << endl;
+void Owner::print(ostream& temp) const { 
+	temp << "Role:Owner" << endl;
+	temp << "Employee Name: " << employeeName << endl;
+	temp << "SIN: " << socialSecurity << endl;
+	temp << "Date of Birth: " << doB << endl;
+	temp << "Employee ID Number: " << employeeId << endl;
+	temp << "Salary: $" << salary << endl;
 }

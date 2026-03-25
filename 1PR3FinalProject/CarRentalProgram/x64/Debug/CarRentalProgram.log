@@ -1,73 +1,37 @@
 ﻿  CarRentalProgram.cpp
-  customer.cpp
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(14,2): error C2535: 'Owner::Owner(std::string,std::string,std::string,int,double)': member function already defined or declared
-  (compiling source file 'CarRentalProgram.cpp')
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(12,2):
-      see declaration of 'Owner::Owner'
+C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(260,41): error C2065: 'c': undeclared identifier
+C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(261,29): error C2065: 'cust': undeclared identifier
+C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,34): error C2065: 'cust': undeclared identifier
+C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33): error C2665: 'Rentals::Rentals': no overloaded function could convert all the argument types
+      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(47,1):
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,41): error C2065: 'c': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(270,29): error C2065: 'cust': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,34): error C2065: 'cust': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,33): error C2665: 'Rentals::Rentals': no overloaded function could convert all the argument types
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(47,1):
+      could be 'Rentals::Rentals(const Rentals &)'
+          C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33):
+          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,33):
+          'Rentals::Rentals(const Rentals &)': cannot convert argument 1 from 'int' to 'const Rentals &'
+              C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,61):
+              C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,61):
+              Reason: cannot convert from 'int' to 'const Rentals'
+      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33):
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,33):
+      while trying to match the argument list '(int)'
   
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27): error C2259: 'mover': cannot instantiate abstract class
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\mover.h(3,7):
-      see declaration of 'mover'
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      due to following members:
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      'void Employee::employeeInfo(void)': is abstract
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
-      see declaration of 'Employee::employeeInfo'
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      'void Employee::customerInfo(void)': is abstract
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
-      see declaration of 'Employee::customerInfo'
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      'void Employee::carInventory(void)': is abstract
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
-      see declaration of 'Employee::carInventory'
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      'void Employee::ongoingRental(void)': is abstract
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
-      see declaration of 'Employee::ongoingRental'
+C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,44): error C2059: syntax error: '('
+C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,29): error C2365: 'temp': redefinition; previous definition was 'data variable'
+      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,29):
+      see declaration of 'temp'
   
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(103,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(110,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(117,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(124,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(242,44): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(251,44): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(254,34): error C2065: 'Customer': undeclared identifier
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(261,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(277,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(285,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(303,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(311,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(319,48): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(327,48): warning C4552: '<': result of expression not used
-  Employee.cpp
-  entry.cpp
-  Manager.cpp
-  mover.cpp
-  Owner.cpp
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(14,2): error C2535: 'Owner::Owner(std::string,std::string,std::string,int,double)': member function already defined or declared
-  (compiling source file 'Owner.cpp')
-      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(12,2):
-      see declaration of 'Owner::Owner'
-  
-  MoveingTruck.cpp
+C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,58): error C2059: syntax error: ')'
   Rentals.cpp
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(54,25): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(67,25): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(79,25): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(92,25): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(106,31): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(107,26): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(116,30): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(117,26): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(126,28): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(127,26): warning C4552: '<': result of expression not used
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(136,32): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
-C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(137,26): warning C4552: '<': result of expression not used
-  Sedan.cpp
-  Pickup.cpp
-  SUV.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(278,44): error C2059: syntax error: '('
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(278,29): error C2365: 'temp': redefinition; previous definition was 'data variable'
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,29):
+      see declaration of 'temp'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(278,58): error C2059: syntax error: ')'
   Vehicle.cpp
   Generating Code...

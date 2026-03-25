@@ -17,6 +17,12 @@ public:
 	
 	Employee() { employeeName = socialSecurity = doB = ""; employeeId = 0; salary = 0; }
 	Employee(string, string, string, int, double);
+	
+	string gName() const { return employeeName; } 
+	string gSocial() const { return socialSecurity; }
+	string gDoB() const { return doB; }
+	int gId() const { return employeeId; }
+	double gSalary() const { return salary; }
 
 	//virtual void menu() = 0; 
 	virtual void employeeInfo() = 0;
