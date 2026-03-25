@@ -217,14 +217,8 @@ int main()
         }
         else if (option == 4) {
             rentOption = rentChoose();
-            while (rentOption != 4) {
+            while (rentOption != 3) {
                 if (rentOption == 1) {
-                    for (int i = 0; i < numRentals; i++) {
-                        cout << "--------Ongoing Rentals--------" << endl;
-                        cout << *(rentals + i);
-                    }
-                }
-                else if (rentOption == 2) {
                     cout << "-------New Rental-------" << endl;
                     cout << "Enter Customer ID#: ";
                     cin >> custnum;
@@ -394,18 +388,16 @@ int carInventoryChoose() {
 int rentChoose() {
     int oc;
     cout << "Select an Option" << endl;
-    cout << "1. List Ongoing Rentals" << endl;
-    cout << "2. Create New Rental" << endl;
-    cout << "3. Add Vehicle to ongoing Rental" << endl;
-    cout << "Return to Home" << endl;
+    cout << "1. Create New Rental" << endl;
+    cout << "2. Add Vehicle to ongoing Rental" << endl;
+    cout << "3. Return to Home" << endl;
     cin >> oc;
     cout << endl;
     while (oc < 1 || oc > 4) {
         cout << "Select an Option" << endl;
-        cout << "1. List Ongoing Rentals" << endl;
-        cout << "2. Create New Rental" << endl;
-        cout << "3. Add Vehicle to ongoing Rental" << endl;
-        cout << "Return to Home" << endl;
+        cout << "1. Create New Rental" << endl;
+        cout << "2. Add Vehicle to ongoing Rental" << endl;
+        cout << "3. Return to Home" << endl;
         cin >> oc;
         cout << endl;
     }

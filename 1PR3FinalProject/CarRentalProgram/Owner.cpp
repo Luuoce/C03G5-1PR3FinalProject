@@ -71,6 +71,10 @@ void Owner::ongoingRental(Rentals* rentals, int numRentals) {
 	cout << endl;
 	cout << "Owner Profile: All ongoing rentals" << endl;
 	cout << "Viewing all active rentals" << endl;
+	for (int i = 0; i < numRentals; i++) {
+		cout << "--------Ongoing Rentals--------" << endl;
+		cout << *(rentals + i);
+	}
 }
 
 void Owner::displayPay() {
