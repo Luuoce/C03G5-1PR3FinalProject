@@ -48,7 +48,7 @@ int main()
     //input from employee file and put into array (allE)
     string type, name, bd, ss, mov;
     int id; double salary; bool move;
-    int x = 0;//temporary counter for file input;
+    int x = 0;//temporary counter for file input (also amount of employees);
     while (!empCheck.eof()) {
         getline(cin, type);
         getline(cin, name);
@@ -75,6 +75,15 @@ int main()
             }//switch end
         }//else end
         x++;
+    }
+
+    empCheck.close();//close the file
+
+    //check if employee is registered and set currently logged in employee
+    for (int i = 0; i < x; i++) {
+        if (empID == (allE + i)->gId()) {
+
+        }
     }
 
     int option = 0;
