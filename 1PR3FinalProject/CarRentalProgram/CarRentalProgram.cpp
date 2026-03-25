@@ -346,9 +346,6 @@ int main()
                 rentOption = rentChoose();
             }
         }
-        else if (option == 5) {
-
-        }
         else {
 
         }
