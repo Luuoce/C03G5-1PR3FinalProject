@@ -10,7 +10,7 @@ private:
 
 public:
 
-	SUV(string, string, int, int, int, double, double);
+	SUV(string, string, int, int, int, double, double, int);
 
 	SUV() : Vehicle(){
 		

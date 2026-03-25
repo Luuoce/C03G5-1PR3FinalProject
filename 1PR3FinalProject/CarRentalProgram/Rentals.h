@@ -30,13 +30,10 @@ public:
 	MoveingTruck getmoTruck() const;
 	customer getCustomer() const;
 
-	Pickup& operator+=(Pickup&);
-	Sedan& operator+=(Sedan&);
-	SUV& operator+=(SUV&);
-	Pickup& operator+=(Pickup&);
-	Sedan& operator+=(Sedan&);
-	SUV& operator+=(SUV&);
-	MoveingTruck& operator+=(MoveingTruck&);
+	Rentals& operator+=(const Pickup&);
+	Rentals& operator+=(const Sedan&);
+	Rentals& operator+=(const SUV&);
+	Rentals& operator+=(const MoveingTruck&);
 	friend ostream& operator<<(ostream&, const Rentals&);
 	~Rentals();
 };

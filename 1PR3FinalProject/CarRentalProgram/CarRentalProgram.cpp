@@ -122,50 +122,50 @@ int optionChoose(){// function for when the user is prompted to choose an action
 
 void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) {
     string type, make, model;
-    int year, mile, bed, seats;
+    int year, mile, bed, seats, vnum;
     double price, bed, weightCap, cablen, cabwid, cabheight;
     bool hatch;
     int count = 0;
     ifstream inFile;
     inFile.open("Vehicles.txt");
     inFile >> type;
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap;
+    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
     while (type == "Pickups") {
-        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap;
-        Pickup temp(make, model, year, mile, seats, price, bed, weightCap);
+        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
+        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, vnum);
         *(pickup + count) = temp;
         delete[] &temp;
         count++;
         inFile >> type;
         make = type;
     }
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap;
+    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
     while (type == "Sedans") {
         count = 0;
-        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap;
-        Sedan temp(hatch, make, model, year, mile, seats, price);
+        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
+        Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
         *(sedan + count) = temp;
         delete[] &temp;
         count++;
         inFile >> type;
         make = type;
     }
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap;
+    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
     while (type == "SUVs") {
         count = 0;
-        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap;
-        SUV temp(make, model, year, mile, seats, price, bed);
+        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
+        SUV temp(make, model, year, mile, seats, price, bed, vnum);
         *(suv + count) = temp;
         delete[] &temp;
         count++;
         inFile >> type;
         make = type;
     }
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap, cablen, cabwid, cabheight;
+    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
     while (type == "MovingTrucks") {
         count = 0;
-        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap, cablen, cabwid, cabheight;
-        MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price);
+        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
+        MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, vnum);
         *(moTruck + count) = temp;
         delete[] &temp;
         count++;

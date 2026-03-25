@@ -17,6 +17,8 @@ public:
 	int gSIN() const{ return SIN; }
 	int gID() const{ return ID; }
 
+	friend ostream& operator<<(ostream&, const customer&);
+
 	~customer(){}
 };
 

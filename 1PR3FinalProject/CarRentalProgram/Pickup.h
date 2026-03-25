@@ -8,7 +8,7 @@ private:
 	double towCap;
 public:
 
-	Pickup(string, string, int, int, int, double, double, double);
+	Pickup(string, string, int, int, int, double, double, double, int);
 
 	Pickup() : Vehicle() {
 		
