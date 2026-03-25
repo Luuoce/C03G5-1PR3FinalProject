@@ -1,11 +1,16 @@
 #include "Rentals.h"
+Rentals::Rentals() {
+	//Pickup();
+	//Sedan();
+	//SUV();
+	//MoveingTruck();
+	//customer();
+	idNum = 0;
+	numRentals = 0;
+}
 Rentals::Rentals(customer c, int i) {
 	Customer = c;
 	idNum = i;
-	numRentals = 0;
-}
-Rentals::Rentals() {
-	Customer = customer();
 	numRentals = 0;
 }
 void Rentals::setpickup(Pickup p, int r) {
@@ -49,10 +54,10 @@ Rentals::~Rentals() {
 Rentals& Rentals::operator+=(const Pickup& rent) {
 	numRentals += 1;
 	Pickup temp = pickup;
-	size_t size = (&pickup + 1) - &pickup;
+	size_t size = get_size(pickup);
 	Pickup* pickup = new Pickup [numRentals];
 	for (int i = 0; i < size; i++) {
-		pickup[i] = temp;
+		*(pickup + 1) = temp;
 	}
 	pickup[(numRentals - 1)] = rent;
 	pickup[(numRentals - 1)].setrtime(temp.getrtime());
@@ -62,10 +67,10 @@ Rentals& Rentals::operator+=(const Pickup& rent) {
 Rentals& Rentals::operator+=(const Sedan& rent) {
 	numRentals += 1;
 	Sedan temp = sedan;
-	size_t size = (&sedan + 1) - &sedan;
+	size_t size = get_size(sedan);
 	Sedan* sedan = new Sedan [numRentals];
 	for (int i = 0; i < size; i++) {
-		sedan[i] = temp;
+		*(sedan + 1) = temp;
 	}
 	sedan[(numRentals - 1)].setrtime(temp.getrtime());
 	delete[] &temp;
@@ -74,10 +79,10 @@ Rentals& Rentals::operator+=(const Sedan& rent) {
 Rentals& Rentals::operator+=(const SUV& rent) {
 	numRentals += 1;
 	SUV temp = suv;
-	size_t size = (&suv + 1) - &suv;
+	size_t size = get_size(suv);
 	SUV* suv = new SUV [numRentals];
 	for (int i = 0; i < size; i++) {
-		suv[i] = temp;
+		*(suv + 1) = temp;
 	}
 	suv[(numRentals - 1)] = rent;
 	suv[(numRentals - 1)].setrtime(temp.getrtime());
@@ -87,10 +92,10 @@ Rentals& Rentals::operator+=(const SUV& rent) {
 Rentals& Rentals::operator+=(const MoveingTruck& rent) {
 	numRentals += 1;
 	MoveingTruck temp = moTruck;
-	size_t size = (&moTruck + 1) - &moTruck;
+	size_t size = get_size(moTruck);
 	MoveingTruck* moTruck = new MoveingTruck [numRentals];
 	for (int i = 0; i < size; i++) {
-		moTruck[i] = temp;
+		*(moTruck + 1) = temp;
 	}
 	moTruck[(numRentals - 1)] = rent;
 	moTruck[(numRentals - 1)].setrtime(temp.getrtime());
@@ -99,11 +104,11 @@ Rentals& Rentals::operator+=(const MoveingTruck& rent) {
 }
 ostream& operator<<(ostream& out, const Rentals& rental) {
 	int vnum = 1;
-	int size;
+	size_t size;
 	out << "****Rental Info****" << endl;
 	out << rental.Customer << endl;
 	if (rental.pickup.getmodel() != " ") {
-		size = (&rental.pickup + 1) - &rental.pickup;
+		size = get_size(rental.pickup);
 		for (int i = 0; i < size; i++) {
 			out << "**Vehicle #" << vnum << "**" << endl;
 			out << rental.pickup << endl;
@@ -113,7 +118,7 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 		}
 	}
 	if (rental.sedan.getmodel() != " ") {
-		size = (&rental.sedan + 1) - &rental.sedan;
+		size = get_size(rental.sedan);
 		for (int i = 0; i < size; i++) {
 			out << "**Vehicle #" << vnum << "**" << endl;
 			out << rental.sedan << endl;
@@ -123,7 +128,7 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 		}
 	}
 	if (rental.suv.getmodel() != " ") {
-		size = (&rental.suv + 1) - &rental.suv;
+		size = get_size(rental.suv);
 		for (int i = 0; i < size; i++) {
 			out << "**Vehicle #" << vnum << "**" << endl;
 			out << rental.suv << endl;
@@ -133,7 +138,7 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 		}
 	}
 	if (rental.moTruck.getmodel() != " ") {
-		size = (&rental.moTruck + 1) - &rental.moTruck;
+		size = get_size(rental.moTruck);
 		for (int i = 0; i < size; i++) {
 			out << "**Vehicle #" << vnum << "**" << endl;
 			out << rental.moTruck << endl;

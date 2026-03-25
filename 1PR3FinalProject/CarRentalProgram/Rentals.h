@@ -8,6 +8,12 @@
 #include <iostream>
 using namespace std;
 
+template <typename T, size_t N>
+constexpr size_t get_size(T(&)[N]) { return N; }
+
+template <typename T>
+constexpr size_t get_size(const T&) { return 1; }
+
 class Rentals 
 {
 protected:
@@ -19,8 +25,8 @@ protected:
 	int numRentals;
 	int idNum;
 public:
-	Rentals(customer, int);
 	Rentals();
+	Rentals(customer, int);
 	void setpickup(Pickup, int);
 	void setsedan(Sedan, int);
 	void setsuv(SUV, int);
