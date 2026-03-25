@@ -16,6 +16,7 @@ void entry::customerInfo() {
 	cout << endl;
 	cout << "Entry Profile: Customer Info" << endl;
 	cout << "No access." << endl;
+
 }
 
 void entry::carInventory() {
@@ -27,7 +28,7 @@ void entry::carInventory() {
 void entry::ongoingRental() {
 	cout << endl;
 	cout << "Entry Profile: Rentals" << endl;
-	cout << "Limited access" << endl;
+	// shows rental vehicles
 }
 void entry::displayPay() {
 	cout << endl;

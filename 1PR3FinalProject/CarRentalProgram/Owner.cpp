@@ -22,18 +22,21 @@ void Owner::employeeInfo() {
 	cout << "Salary: " << salary << endl;
 }
 
-void Owner::customerInfo() {
+void Owner::customerInfo(customer* c, int numofCustomers) {
 	cout << endl;
 	cout << "Owner Profile: Customer Info" << endl;
-	cout << "Customer history & records" << endl;
+	for (int i = 0; i < numofCustomers; i++) {
+		cout << c[numofCustomers];
+	}
 }
-void Owner::carInventory() {
+void Owner::carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck, int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption) {
 	cout << endl;
-	cout << "Owner Profiel: Car Inventrory" << endl;
-	cout << "Vehicle info, availability, and maintenance records" << endl;
+	cout << "Owner Profile: Car Inventrory" << endl;
+
+	
 }
 
-void Owner::ongoingRental() {
+void Owner::ongoingRental(Rentals* r) {
 	cout << endl;
 	cout << "Owner Profile: All ongoing rentals" << endl;
 	cout << "Viewing all active rentals" << endl;
@@ -43,7 +46,6 @@ void Owner::displayPay() {
 	cout << endl;
 	cout << "Owner Profile: Payroll" << endl;
 	cout << "Salary: $" << salary << endl;
-	cout << "Displays all employee salaries." << endl;
 }
 
 void Owner::print(ostream& temp) const { 

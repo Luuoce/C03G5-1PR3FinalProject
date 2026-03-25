@@ -40,7 +40,8 @@ void Manager::customerInfo() {
 }
 
 void Manager::carInventory() {
-	cout << "\n[Manager Access] Car Inventory" << endl;
+	cout << endl;
+	cout << "Manager Profile: Car Inventory" << endl;
 	cout << "Managers can view available vehicles and status." << endl;
 }
 
