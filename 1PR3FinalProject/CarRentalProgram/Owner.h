@@ -11,19 +11,23 @@ public:
 
 	Owner(string, string, string, int, double);
 
-	/*Owner(string a, string b, string c, int d, double e) {
-		a = employeeName;
-		b = socialSecurity;
-		c = doB;
-		d = employeeId;
-		e = salary;
-	}*/
+	Owner(string a, string b, string c, int d, double e) {
+		employeeName = a;
+		socialSecurity = b;
+		doB = c;
+		employeeId = d;
+		salary = e;
+	}
 
-	void displayEmployeeInfo();
+	//Owner has access to all functions and everything within them.
+
+	virtual void employeeInfo(); //all virtual functions //inheritance and polymorphism.
+	virtual void customerInfo();
+	virtual void carInventory();
+	virtual void ongoingRental();
+	virtual void displayPay();
 
 	virtual void print(ostream& temp) const;
 
 	~Owner() {};
 };
-
-	//function that displays menu, change what consists within the virtual function per different class level
