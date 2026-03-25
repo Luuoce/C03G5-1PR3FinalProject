@@ -11,13 +11,6 @@ public:
 
 	Owner(string, string, string, int, double);
 
-	Owner(string a, string b, string c, int d, double e) {
-		employeeName = a;
-		socialSecurity = b;
-		doB = c;
-		employeeId = d;
-		salary = e;
-	}
 
 	//Owner has access to all functions and everything within them.
 

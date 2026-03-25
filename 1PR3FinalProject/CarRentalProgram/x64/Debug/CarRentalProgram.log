@@ -1,142 +1,73 @@
 ﻿  CarRentalProgram.cpp
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
+  customer.cpp
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(14,2): error C2535: 'Owner::Owner(std::string,std::string,std::string,int,double)': member function already defined or declared
   (compiling source file 'CarRentalProgram.cpp')
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
-      see declaration of 'entry::entry'
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(12,2):
+      see declaration of 'Owner::Owner'
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
-  (compiling source file 'CarRentalProgram.cpp')
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
-  (compiling source file 'CarRentalProgram.cpp')
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
-  (compiling source file 'CarRentalProgram.cpp')
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
-  (compiling source file 'CarRentalProgram.cpp')
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(60,27): error C2259: 'mover': cannot instantiate abstract class
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\mover.h(3,7):
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27): error C2259: 'mover': cannot instantiate abstract class
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\mover.h(3,7):
       see declaration of 'mover'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(60,27):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
       due to following members:
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(60,27):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
       'void Employee::employeeInfo(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
       see declaration of 'Employee::employeeInfo'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(60,27):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
       'void Employee::customerInfo(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
       see declaration of 'Employee::customerInfo'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(60,27):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
       'void Employee::carInventory(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
       see declaration of 'Employee::carInventory'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(60,27):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
       'void Employee::ongoingRental(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
       see declaration of 'Employee::ongoingRental'
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(65,31): error C2259: 'Manager': cannot instantiate abstract class
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Manager.h(4,7):
-      see declaration of 'Manager'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(65,31):
-      due to following members:
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(65,31):
-      'void Employee::employeeInfo(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
-      see declaration of 'Employee::employeeInfo'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(65,31):
-      'void Employee::customerInfo(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
-      see declaration of 'Employee::customerInfo'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(65,31):
-      'void Employee::carInventory(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
-      see declaration of 'Employee::carInventory'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(65,31):
-      'void Employee::ongoingRental(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
-      see declaration of 'Employee::ongoingRental'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(65,31):
-      'void Employee::displayPay(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(26,15):
-      see declaration of 'Employee::displayPay'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(68,31): error C2259: 'Owner': cannot instantiate abstract class
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Owner.h(4,7):
-      see declaration of 'Owner'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(68,31):
-      due to following members:
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(68,31):
-      'void Employee::employeeInfo(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
-      see declaration of 'Employee::employeeInfo'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(68,31):
-      'void Employee::customerInfo(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
-      see declaration of 'Employee::customerInfo'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(68,31):
-      'void Employee::carInventory(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
-      see declaration of 'Employee::carInventory'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(68,31):
-      'void Employee::ongoingRental(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
-      see declaration of 'Employee::ongoingRental'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(68,31):
-      'void Employee::displayPay(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(26,15):
-      see declaration of 'Employee::displayPay'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31): error C2259: 'entry': cannot instantiate abstract class
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(3,7):
-      see declaration of 'entry'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      due to following members:
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      'void Employee::employeeInfo(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
-      see declaration of 'Employee::employeeInfo'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      'void Employee::customerInfo(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
-      see declaration of 'Employee::customerInfo'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      'void Employee::carInventory(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
-      see declaration of 'Employee::carInventory'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      'void Employee::ongoingRental(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
-      see declaration of 'Employee::ongoingRental'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      'void Employee::displayPay(void)': is abstract
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(26,15):
-      see declaration of 'Employee::displayPay'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(100,48): warning C4552: '<': result of expression not used
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(107,48): warning C4552: '<': result of expression not used
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(114,48): warning C4552: '<': result of expression not used
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(121,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(103,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(110,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(117,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(124,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(242,44): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(251,44): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(254,34): error C2065: 'Customer': undeclared identifier
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(261,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(277,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(285,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(303,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(311,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(319,48): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(327,48): warning C4552: '<': result of expression not used
+  Employee.cpp
   entry.cpp
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
-  (compiling source file 'entry.cpp')
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(8,2):
-      see declaration of 'entry::entry'
+  Manager.cpp
+  mover.cpp
+  Owner.cpp
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(14,2): error C2535: 'Owner::Owner(std::string,std::string,std::string,int,double)': member function already defined or declared
+  (compiling source file 'Owner.cpp')
+      C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Owner.h(12,2):
+      see declaration of 'Owner::Owner'
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(11,7): error C2065: 'employeename': undeclared identifier
-  (compiling source file 'entry.cpp')
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(12,7): error C2065: 'employeeid': undeclared identifier
-  (compiling source file 'entry.cpp')
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(14,7): error C2065: 'socialsecurity': undeclared identifier
-  (compiling source file 'entry.cpp')
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
-  (compiling source file 'entry.cpp')
-  
+  MoveingTruck.cpp
+  Rentals.cpp
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(54,25): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(67,25): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(79,25): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(92,25): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(106,31): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(107,26): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(116,30): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(117,26): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(126,28): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(127,26): warning C4552: '<': result of expression not used
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(136,32): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\dylan\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.cpp(137,26): warning C4552: '<': result of expression not used
+  Sedan.cpp
+  Pickup.cpp
+  SUV.cpp
   Vehicle.cpp
   Generating Code...
