@@ -99,7 +99,7 @@ int main()
     bool hatch;
     int numRentals = 0;
     option = optionChoose();
-    while(option != 6){// while loop to keep user in the program infinitly untill they choose to exit
+    while(option != 6){// while loop to keep user in the program infinitely untill they choose to exit
         if (option == 1) {
 
         }
@@ -108,12 +108,7 @@ int main()
         }
         else if (option == 3) {
             carOption = carChoose();
-            while (carOption != 3) {
-                if (carOption == 1) {
-                    carInOption = carInventoryChoose();//why does this option print the cars and not call the class member functions . ?
-                    
-                }
-                else {
+            while (carOption != 2) {
                     carInOption = carInventoryChoose();
                     if (carInOption == 1) {
                         cout << "Enter Vehicle Information" << endl;
@@ -217,7 +212,6 @@ int main()
                         *(moTruck + moTruckAmount) = temp;
                         delete[] & temp;
                     }
-                }
                 carOption = carChoose();
             }
         }
@@ -363,15 +357,13 @@ int carChoose() {
     int oc;
     cout << "Select an option" << endl;
     cout << "1. List Vehicle Inventory" << endl;
-    cout << "2. Add Vehcicle to Inventory" << endl;
-    cout << "3. Return to Home" << endl;
+    cout << "2. Return to Home" << endl;
     cin >> oc;
     cout << endl;
     while (oc < 1 || oc > 3) {
         cout << "Select an option" << endl;
         cout << "1. List Vehicle Inventory" << endl;
-        cout << "2. Add Vehcicle to Inventory" << endl;
-        cout << "3. Return to Home" << endl;
+        cout << "2. Return to Home" << endl;
         cin >> oc;
         cout << endl;
     }
