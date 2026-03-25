@@ -1,23 +1,31 @@
 #include "Rentals.h"
-Rentals::Rentals(customer c) {
+Rentals::Rentals(customer c, int i) {
 	Customer = c;
-
+	idNum = i;
+	numRentals = 0;
+}
+Rentals::Rentals() {
+	Customer = customer();
 	numRentals = 0;
 }
 void Rentals::setpickup(Pickup p, int r) {
 	pickup = p;
+	pickup.setrtime(r);
 	numRentals++;
 }
 void Rentals::setsedan(Sedan s, int r) {
 	sedan = s;
+	pickup.setrtime(r);
 	numRentals++;
 }
 void Rentals::setsuv(SUV s, int r) {
 	suv = s;
+	pickup.setrtime(r);
 	numRentals++;
 }
 void Rentals::setmoTruck(MoveingTruck m, int r) {
 	moTruck = m;
+	pickup.setrtime(r);
 	numRentals++;
 }
 Pickup Rentals::getpickup() const {
@@ -92,7 +100,7 @@ Rentals& Rentals::operator+=(const MoveingTruck& rent) {
 ostream& operator<<(ostream& out, const Rentals& rental) {
 	int vnum = 1;
 	int size;
-	out << "-------Rental Info-------" << endl;
+	out << "****Rental Info****" << endl;
 	out << rental.Customer << endl;
 	if (rental.pickup.getmodel() != " ") {
 		size = (&rental.pickup + 1) - &rental.pickup;
@@ -134,5 +142,6 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 			vnum++;
 		}
 	}
+	out << "Rental ID#: " << rental.idNum  << endl;
 	return out;
 }	

@@ -25,6 +25,7 @@ int main()
     Sedan* sedan;
     SUV* suv;
     MoveingTruck* moTruck;
+    Rentals* rentals;
     int pickupAmount = 0;
     int sedanAmount = 0;
     int suvAmount = 0;
@@ -78,11 +79,12 @@ int main()
 
     int option = 0;
     int carOption, carInOption, rentOption;
-    int carcount = 0;
+    int carcount = (pickupAmount + sedanAmount + suvAmount + moTruckAmount);
     string make, model;
-    int year, mile, seats, vnum, hnum;
+    int year, mile, seats, vnum, hnum, custnum, rentlen, rentnum;
     double price, bed, weightCap, cablen, cabwid, cabheight;
     bool hatch;
+    int numRentals = 0;
     option = optionChoose();
     while(option != 6){// while loop to keep user in the program infinitly untill they choose to exit
         if (option == 1) {
@@ -146,6 +148,7 @@ int main()
                         cout << "Max Tow Weight(kg): ";
                         cin >> weightCap;
                         pickupAmount++;
+                        carcount++;
                         Pickup temp(make, model, year, mile, seats, price, bed, weightCap, pickupAmount);
                         *(pickup + pickupAmount) = temp;
                         delete[] & temp;
@@ -172,7 +175,8 @@ int main()
                         else {
                             hatch = true;
                         }
-                        pickupAmount++;
+                        pickupAmount++; 
+                        carcount++;
                         Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
                         *(sedan + sedanAmount) = temp;
                         delete[] & temp;
@@ -194,6 +198,7 @@ int main()
                         cout << "Max Tow Weight(kg): ";
                         cin >> weightCap;
                         suvAmount++;
+                        carcount++;
                         SUV temp(make, model, year, mile, seats, price, bed, suvAmount);
                         *(suv + suvAmount) = temp;
                         delete[] & temp;
@@ -221,6 +226,7 @@ int main()
                         cout << "Cargo Area Height(m): ";
                         cin >> cabheight;
                         moTruckAmount++;
+                        carcount++;
                         MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, moTruckAmount);
                         *(moTruck + moTruckAmount) = temp;
                         delete[] & temp;
@@ -232,14 +238,99 @@ int main()
         else if (option == 4) {
             rentOption = rentChoose();
             while (rentOption != 4) {
-                if (carInOption == 1) {
-
+                if (rentOption == 1) {
+                    for (int i = 0; i++; i < numRentals) {
+                        cout << "--------Ongoing Rentals--------" << endl;
+                        cout << *(rentals + i);
+                    }
                 }
-                else if (carInOption == 2) {
+                else if (rentOption == 2) {
+                    cout << "-------New Rental-------" << endl;
+                    cout << "Enter Customer ID#: ";
+                    cin >> custnum;
+                    for (int i = 0; i++; i < 5) {
 
+                    }
+                    Rentals temp(Customer, (numRentals+1));
+                    carInOption = carInventoryChoose();
+                    cout << "Enter Vehicle ID#: ";
+                    cin >> vnum;
+                    cout << "Enter Rental Length: ";
+                    cin >> rentlen;
+                    if (carInOption == 1) {
+                        for (int i = 0; i++; i < pickupAmount) {
+                            if ((pickup + i)->getvehiclenum() == vnum) {
+                                vnum = i;
+                            }
+                        }
+                        temp.setpickup(*(pickup + vnum), rentlen);
+                    }
+                    else if (carInOption == 2) {
+                        for (int i = 0; i++; i < sedanAmount) {
+                            if ((sedan + i)->getvehiclenum() == vnum) {
+                                vnum = i;
+                            }
+                        }
+                        temp.setsedan(*(sedan + vnum), rentlen);
+                    }
+                    else if (carInOption == 3) {
+                        for (int i = 0; i++; i < suvAmount) {
+                            if ((suv + i)->getvehiclenum() == vnum) {
+                                vnum = i;
+                            }
+                        }
+                        temp.setsuv(*(suv + vnum), rentlen);
+                    }
+                    else {
+                        for (int i = 0; i++; i < moTruckAmount) {
+                            if ((moTruck + i)->getvehiclenum() == vnum) {
+                                vnum = i;
+                            }
+                        }
+                        temp.setmoTruck(*(moTruck + vnum), rentlen);
+                    }
+                    *(rentals + numRentals) = temp;
+                    delete[] & temp;
+                    numRentals++;
                 }
                 else {
-
+                    cout << "Enter Rental ID#: ";
+                    cin >> rentnum;
+                    carInOption = carInventoryChoose();
+                    cout << "Enter Car ID#: ";
+                    cin >> vnum;
+                    if (carInOption == 1) {
+                        for (int i = 0; i++; i < pickupAmount) {
+                            if ((pickup + i)->getvehiclenum() == vnum) {
+                                vnum = i;
+                            }
+                        }
+                        *(rentals + rentnum) += *(pickup + vnum);
+                    }
+                    else if (carInOption == 2) {
+                        for (int i = 0; i++; i < sedanAmount) {
+                            if ((sedan + i)->getvehiclenum() == vnum) {
+                                vnum = i;
+                            }
+                        }
+                        *(rentals + rentnum) += *(sedan + vnum);
+                    }
+                    else if (carInOption == 3) {
+                        for (int i = 0; i++; i < suvAmount) {
+                            if ((suv + i)->getvehiclenum() == vnum) {
+                                vnum = i;
+                            }
+                        }
+                        *(rentals + rentnum) += *(suv + vnum);
+                    }
+                    else {
+                        for (int i = 0; i++; i < moTruckAmount) {
+                            if ((moTruck + i)->getvehiclenum() == vnum) {
+                                vnum = i;
+                            }
+                        }
+                        *(rentals + rentnum) += *(moTruck + vnum);
+                    }
                 }
                 rentOption = rentChoose();
             }
