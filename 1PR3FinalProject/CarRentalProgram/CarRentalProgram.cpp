@@ -86,7 +86,7 @@ int main()
     bool hatch;
     int numRentals = 0;
     option = optionChoose();
-    while(option != 6){// while loop to keep user in the program infinitly untill they choose to exit
+    while(option != 6){// while loop to keep user in the program infinitely untill they choose to exit
         if (option == 1) {
 
         }
