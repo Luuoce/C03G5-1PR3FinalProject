@@ -3,30 +3,49 @@ mover::mover(bool status, string employeeName, string socialSecurity, string doB
 	this->status = status;
 }
 
-//*****PUT UPSTAT IN EMPLOYEE INFO***
 void mover::upStat() {
 	status = !status;
 }
 
 // lots of restricted access compared to manager/owner classes
 void mover::employeeInfo() {
-
+	string choi;
+	cout << endl << *this;
+	cout << endl << "Update status? (y/n): ";
+	cin >> choi;
+	if (tolower(choi[0]) == 'y') {
+		upStat();
+		cout << endl << "New status: " << "status: " << (status == true ? " Out on Delivery" : "Idle") << endl;
+	}
+	else {
+		cout << "Status unchanged." << endl;
+		return;
+	}
 }
 
 void mover::customerInfo() {
-
+	cout << endl;
+	cout << "Entry Profile: Customer Info" << endl;
+	cout << "No access." << endl;
 }
 
 void mover::carInventory() {
-
+	cout << endl;
+	cout << "Entry Profile: Car Inventory" << endl;
+	cout << "Can view basic vehicle availability" << endl;
 }
 
 void mover::ongoingRental() {
-
+	cout << endl;
+	cout << "Entry Profile: Rentals" << endl;
+	cout << "Limited access" << endl;
 }
 
 void mover::displayPay() {
-	cout << "Your salary is " << salary << endl;
+	cout << endl;
+	cout << "Entry Profile: Pay Info" << endl;
+	cout << "Salary: $" << salary << endl;
+	cout << "Entry employees can only view their own salary" << endl;
 }
 
 //old menu
