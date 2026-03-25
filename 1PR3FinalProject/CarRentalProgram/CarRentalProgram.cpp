@@ -48,14 +48,14 @@ int main()
     //input from employee file and put into array (allE)
     string type, name, bd, ss, mov;
     int id; double salary; bool move;
-    int x = 0;//temporary counter for file input;
+    int x = 0;//temporary counter for file input (also amount of employees);
     while (!empCheck.eof()) {
         getline(cin, type);
         getline(cin, name);
         getline(cin, ss);
         getline(cin, bd);
         empCheck >> id >> salary;
-       
+
         if (type == "M") {
             empCheck >> mov;
             move = (mov[0] == 't' ? 1 : 0);
@@ -64,17 +64,26 @@ int main()
         else {
             switch (type[0]) {
             case 'M':
-                *(allE + x) = Manager();
+                *(allE + x) = Manager(name, id, salary, ss, bd);
 
             case 'O':
-                *(allE + x) = Owner();
+                *(allE + x) = Owner(name, ss, bd, id, salary);
 
             case 'E':
-                *(allE + x) = entry();
+                *(allE + x) = entry(name, id, salary, ss, bd);
 
             }//switch end
         }//else end
         x++;
+    }
+
+    empCheck.close();//close the file
+
+    //check if employee is registered and set currently logged in employee
+    for (int i = 0; i < x; i++) {
+        if (empID == (allE + i)->gId()) {
+
+        }
     }
 
     int option = 0;
@@ -254,6 +263,10 @@ int main()
                         }
                     }
                     Rentals temp(cust[custnum], (numRentals + 1));
+                    for (int i = 0; i < 5; i++) {
+
+                    }
+                    Rentals temp(customer, (numRentals+1));
                     carInOption = carInventoryChoose();
                     cout << "Enter Vehicle ID#: ";
                     cin >> vnum;

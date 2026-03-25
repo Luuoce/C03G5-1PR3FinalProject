@@ -1,4 +1,5 @@
 ﻿  CarRentalProgram.cpp
+<<<<<<< HEAD
 C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27): error C2259: 'mover': cannot instantiate abstract class
       C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\mover.h(3,7):
       see declaration of 'mover'
@@ -36,4 +37,32 @@ C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalP
   
   Rentals.cpp
   Vehicle.cpp
+=======
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(254,44): error C2059: syntax error: '('
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(254,29): error C2059: syntax error: ')'
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,21): error C2679: binary '=': no operator found which takes a right-hand operand of type 'overloaded-function' (or there is no acceptable conversion)
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(41,1):
+      could be 'Rentals &Rentals::operator =(const Rentals &)'
+          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,21):
+          'Rentals &Rentals::operator =(const Rentals &)': cannot convert argument 2 from 'Rentals (__cdecl *)(customer)' to 'const Rentals &'
+              C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
+              Reason: cannot convert from 'overloaded-function' to 'const Rentals'
+              C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
+              'Rentals::Rentals': no overloaded function could convert all the argument types
+                  C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(41,1):
+                  could be 'Rentals::Rentals(const Rentals &)'
+                      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
+                      'Rentals::Rentals(const Rentals &)': cannot convert argument 1 from 'Rentals (__cdecl *)(customer)' to 'const Rentals &'
+                          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
+                          Reason: cannot convert from 'overloaded-function' to 'const Rentals'
+                          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
+                          Conversion requires a second user-defined-conversion operator or constructor
+                  C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
+                  while trying to match the argument list '(overloaded-function)'
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,21):
+      while trying to match the argument list '(Rentals, overloaded-function)'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(293,21): error C2541: 'delete': cannot delete objects that are not pointers
+  mover.cpp
+>>>>>>> 663f22cd84d66a9a35827028b74dab9555f077d1
   Generating Code...

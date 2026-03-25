@@ -17,9 +17,9 @@ void Owner::employeeInfo() {
 	cout << "Owner Profile: Employee INfo" << endl;
 	cout << "Employee Name: " << employeeName << endl;
 	cout << "SIN: " << socialSecurity << endl;
-	//dob
-	//employee id #
-	//salary
+	cout << "Date of birth: " << doB << endl;
+	cout << "Employee ID: " << employeeId << endl;
+	cout << "Salary: " << salary << endl;
 }
 
 void Owner::customerInfo() {
@@ -46,11 +46,11 @@ void Owner::displayPay() {
 	cout << "Displays all employee salaries." << endl;
 }
 
-void Owner::print(ostream& temp) const { //temp maybe? instead of cout?
-	cout << "Role:Owner" << endl;
-	cout << "Employee Name: " << employeeName << endl;
-	cout << "SIN: " << socialSecurity << endl;
-	cout << "Date of Birth: " << doB << endl;
-	cout << "Employee ID Number: " << employeeId << endl;
-	cout << "Salary: $" << salary << endl;
+void Owner::print(ostream& temp) const { 
+	temp << "Role:Owner" << endl;
+	temp << "Employee Name: " << employeeName << endl;
+	temp << "SIN: " << socialSecurity << endl;
+	temp << "Date of Birth: " << doB << endl;
+	temp << "Employee ID Number: " << employeeId << endl;
+	temp << "Salary: $" << salary << endl;
 }
