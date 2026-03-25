@@ -1,10 +1,10 @@
 #include "Rentals.h"
 Rentals::Rentals() {
-	Pickup();
-	Sedan();
-	SUV();
-	MoveingTruck();
-	customer();
+	//Pickup();
+	//Sedan();
+	//SUV();
+	//MoveingTruck();
+	//customer();
 	idNum = 0;
 	numRentals = 0;
 }

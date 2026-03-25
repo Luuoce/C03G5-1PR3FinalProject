@@ -1,68 +1,28 @@
 ﻿  CarRentalProgram.cpp
-<<<<<<< HEAD
-C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27): error C2259: 'mover': cannot instantiate abstract class
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\mover.h(3,7):
-      see declaration of 'mover'
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      due to following members:
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      'void Employee::employeeInfo(void)': is abstract
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(22,15):
-      see declaration of 'Employee::employeeInfo'
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      'void Employee::customerInfo(void)': is abstract
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(23,15):
-      see declaration of 'Employee::customerInfo'
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      'void Employee::carInventory(void)': is abstract
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(24,15):
-      see declaration of 'Employee::carInventory'
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(62,27):
-      'void Employee::ongoingRental(void)': is abstract
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Employee.h(25,15):
-      see declaration of 'Employee::ongoingRental'
-  
-C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(251,41): error C2065: 'c': undeclared identifier
-C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(252,29): error C2065: 'cust': undeclared identifier
-C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(256,34): error C2065: 'cust': undeclared identifier
-C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(256,33): error C2665: 'Rentals::Rentals': no overloaded function could convert all the argument types
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(47,1):
+  entry.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(260,41): error C2065: 'c': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(261,29): error C2065: 'cust': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,34): error C2065: 'cust': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33): error C2665: 'Rentals::Rentals': no overloaded function could convert all the argument types
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(47,1):
       could be 'Rentals::Rentals(const Rentals &)'
-          C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(256,33):
+          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33):
           'Rentals::Rentals(const Rentals &)': cannot convert argument 1 from 'int' to 'const Rentals &'
-              C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(256,61):
+              C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,61):
               Reason: cannot convert from 'int' to 'const Rentals'
-      C:\Users\hannesj\source\repos\C03G5-1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(256,33):
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33):
       while trying to match the argument list '(int)'
   
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,44): error C2059: syntax error: '('
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,29): error C2365: 'temp': redefinition; previous definition was 'data variable'
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,29):
+      see declaration of 'temp'
+  
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,58): error C2059: syntax error: ')'
+  Manager.cpp
+  mover.cpp
+  Owner.cpp
+  MoveingTruck.cpp
   Rentals.cpp
   Vehicle.cpp
-=======
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(254,44): error C2059: syntax error: '('
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(254,29): error C2059: syntax error: ')'
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,21): error C2679: binary '=': no operator found which takes a right-hand operand of type 'overloaded-function' (or there is no acceptable conversion)
-      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(41,1):
-      could be 'Rentals &Rentals::operator =(const Rentals &)'
-          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,21):
-          'Rentals &Rentals::operator =(const Rentals &)': cannot convert argument 2 from 'Rentals (__cdecl *)(customer)' to 'const Rentals &'
-              C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
-              Reason: cannot convert from 'overloaded-function' to 'const Rentals'
-              C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
-              'Rentals::Rentals': no overloaded function could convert all the argument types
-                  C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(41,1):
-                  could be 'Rentals::Rentals(const Rentals &)'
-                      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
-                      'Rentals::Rentals(const Rentals &)': cannot convert argument 1 from 'Rentals (__cdecl *)(customer)' to 'const Rentals &'
-                          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
-                          Reason: cannot convert from 'overloaded-function' to 'const Rentals'
-                          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
-                          Conversion requires a second user-defined-conversion operator or constructor
-                  C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,47):
-                  while trying to match the argument list '(overloaded-function)'
-      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(292,21):
-      while trying to match the argument list '(Rentals, overloaded-function)'
-  
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(293,21): error C2541: 'delete': cannot delete objects that are not pointers
-  mover.cpp
->>>>>>> 663f22cd84d66a9a35827028b74dab9555f077d1
   Generating Code...
