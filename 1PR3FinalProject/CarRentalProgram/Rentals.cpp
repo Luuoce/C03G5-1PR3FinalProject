@@ -51,7 +51,7 @@ Rentals& Rentals::operator+=(const Pickup& rent) {
 	Pickup temp = pickup;
 	size_t size = (&pickup + 1) - &pickup;
 	Pickup* pickup = new Pickup [numRentals];
-	for (int i = 0; i++; i < size) {
+	for (int i = 0; i < size; i++) {
 		pickup[i] = temp;
 	}
 	pickup[(numRentals - 1)] = rent;
@@ -64,7 +64,7 @@ Rentals& Rentals::operator+=(const Sedan& rent) {
 	Sedan temp = sedan;
 	size_t size = (&sedan + 1) - &sedan;
 	Sedan* sedan = new Sedan [numRentals];
-	for (int i = 0; i++; i < size) {
+	for (int i = 0; i < size; i++) {
 		sedan[i] = temp;
 	}
 	sedan[(numRentals - 1)].setrtime(temp.getrtime());
@@ -76,7 +76,7 @@ Rentals& Rentals::operator+=(const SUV& rent) {
 	SUV temp = suv;
 	size_t size = (&suv + 1) - &suv;
 	SUV* suv = new SUV [numRentals];
-	for (int i = 0; i++; i < size) {
+	for (int i = 0; i < size; i++) {
 		suv[i] = temp;
 	}
 	suv[(numRentals - 1)] = rent;
@@ -89,7 +89,7 @@ Rentals& Rentals::operator+=(const MoveingTruck& rent) {
 	MoveingTruck temp = moTruck;
 	size_t size = (&moTruck + 1) - &moTruck;
 	MoveingTruck* moTruck = new MoveingTruck [numRentals];
-	for (int i = 0; i++; i < size) {
+	for (int i = 0; i < size; i++) {
 		moTruck[i] = temp;
 	}
 	moTruck[(numRentals - 1)] = rent;
@@ -104,7 +104,7 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 	out << rental.Customer << endl;
 	if (rental.pickup.getmodel() != " ") {
 		size = (&rental.pickup + 1) - &rental.pickup;
-		for (int i = 0; i++; i < size) {
+		for (int i = 0; i < size; i++) {
 			out << "**Vehicle #" << vnum << "**" << endl;
 			out << rental.pickup << endl;
 			out << "Rental Time: " << rental.pickup.getrtime() << " days" << endl;
@@ -114,7 +114,7 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 	}
 	if (rental.sedan.getmodel() != " ") {
 		size = (&rental.sedan + 1) - &rental.sedan;
-		for (int i = 0; i++; i < size) {
+		for (int i = 0; i < size; i++) {
 			out << "**Vehicle #" << vnum << "**" << endl;
 			out << rental.sedan << endl;
 			out << "Rental Time: " << rental.sedan.getrtime() << " days" << endl;
@@ -124,7 +124,7 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 	}
 	if (rental.suv.getmodel() != " ") {
 		size = (&rental.suv + 1) - &rental.suv;
-		for (int i = 0; i++; i < size) {
+		for (int i = 0; i < size; i++) {
 			out << "**Vehicle #" << vnum << "**" << endl;
 			out << rental.suv << endl;
 			out << "Rental Time: " << rental.suv.getrtime() << " days" << endl;
@@ -134,7 +134,7 @@ ostream& operator<<(ostream& out, const Rentals& rental) {
 	}
 	if (rental.moTruck.getmodel() != " ") {
 		size = (&rental.moTruck + 1) - &rental.moTruck;
-		for (int i = 0; i++; i < size) {
+		for (int i = 0; i < size; i++) {
 			out << "**Vehicle #" << vnum << "**" << endl;
 			out << rental.moTruck << endl;
 			out << "Rental Time: " << rental.moTruck.getrtime() << " days" << endl;
