@@ -14,9 +14,10 @@
 #include <fstream>
 
 using namespace std;
-
-
-void vehicleSync(Pickup*, Sedan*, SUV*, MoveingTruck*);
+int carInventoryChoose();
+int carChoose();
+int rentChoose();
+void vehicleSync(Pickup*, Sedan*, SUV*, MoveingTruck*, int*, int*, int*, int*);
 int optionChoose();
 int main()
 {
@@ -24,7 +25,11 @@ int main()
     Sedan* sedan;
     SUV* suv;
     MoveingTruck* moTruck;
-    vehicleSync(pickup, sedan, suv, moTruck);
+    int pickupAmount = 0;
+    int sedanAmount = 0;
+    int suvAmount = 0;
+    int moTruckAmount = 0;
+    vehicleSync(pickup, sedan, suv, moTruck, &pickupAmount, &sedanAmount, &suvAmount, &moTruckAmount);
     int empID;//employee ID
     //int empNum;//employee index number in the array;
 
@@ -71,9 +76,15 @@ int main()
         x++;
     }
 
-    int option;
+    int option = 0;
+    int carOption, carInOption, rentOption;
+    int carcount = 0;
+    string make, model;
+    int year, mile, seats, vnum, hnum;
+    double price, bed, weightCap, cablen, cabwid, cabheight;
+    bool hatch;
     option = optionChoose();
-    while(option != 5){// while loop to keep user in the program infinitly untill they choose to exit
+    while(option != 6){// while loop to keep user in the program infinitly untill they choose to exit
         if (option == 1) {
 
         }
@@ -81,10 +92,160 @@ int main()
 
         }
         else if (option == 3) {
-
+            carOption = carChoose();
+            while (carOption != 3) {
+                if (carOption == 1) {
+                    carInOption = carInventoryChoose();
+                    if (carInOption == 1) {
+                        cout << "-------Vehicle Inventory-------" << endl;
+                        for (int i = 0; i++; i < pickupAmount) {
+                            cout << "*****New Vehicle*****" << endl;
+                            cout << *(pickup + i) << endl;
+                        }
+                    }
+                    else if (carInOption == 2) {
+                        cout << "-------Vehicle Inventory-------" << endl;
+                        for (int i = 0; i++; i < sedanAmount) {
+                            cout << "*****New Vehicle*****" << endl;
+                            cout << *(sedan + i) << endl;
+                        }
+                    }
+                    else if (carInOption == 3) {
+                        cout << "-------Vehicle Inventory-------" << endl;
+                        for (int i = 0; i++; i < suvAmount) {
+                            cout << "*****New Vehicle*****" << endl;
+                            cout << *(suv + i) << endl;
+                        }
+                    }
+                    else {
+                        cout << "-------Vehicle Inventory-------" << endl;
+                        for (int i = 0; i++; i < moTruckAmount) {
+                            cout << "*****New Vehicle*****" << endl;
+                            cout << *(moTruck + i) << endl;
+                        }
+                    }
+                }
+                else {
+                    carInOption = carInventoryChoose();
+                    if (carInOption == 1) {
+                        cout << "Enter Vehicle Information" << endl;
+                        cout << "Make: ";
+                        cin >> make;
+                        cout << "Model: ";
+                        cin >> model;
+                        cout << "Year: ";
+                        cin >> year;
+                        cout << "Milage(km): ";
+                        cin >> mile;
+                        cout << "Amount of Seats: ";
+                        cin >> seats;
+                        cout << "Day Rate($): ";
+                        cin >> price;
+                        cout << "Bed Length('): ";
+                        cin >> bed;
+                        cout << "Max Tow Weight(kg): ";
+                        cin >> weightCap;
+                        pickupAmount++;
+                        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, pickupAmount);
+                        *(pickup + pickupAmount) = temp;
+                        delete[] & temp;
+                    }
+                    else if (carInOption == 2) {
+                        cout << "Enter Vehicle Information" << endl;
+                        cout << "Make: ";
+                        cin >> make;
+                        cout << "Model: ";
+                        cin >> model;
+                        cout << "Year: ";
+                        cin >> year;
+                        cout << "Milage(km): ";
+                        cin >> mile;
+                        cout << "Amount of Seats: ";
+                        cin >> seats;
+                        cout << "Day Rate($): ";
+                        cin >> price;
+                        cout << "Is the Vehicle a Hatchback(0 for no, 1 for yes): ";
+                        cin >> vnum;
+                        if (vnum == 0) {
+                            hatch = false;
+                        }
+                        else {
+                            hatch = true;
+                        }
+                        pickupAmount++;
+                        Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
+                        *(sedan + sedanAmount) = temp;
+                        delete[] & temp;
+                    }
+                    else if (carInOption == 3) {
+                        cout << "Enter Vehicle Information" << endl;
+                        cout << "Make: ";
+                        cin >> make;
+                        cout << "Model: ";
+                        cin >> model;
+                        cout << "Year: ";
+                        cin >> year;
+                        cout << "Milage(km): ";
+                        cin >> mile;
+                        cout << "Amount of Seats: ";
+                        cin >> seats;
+                        cout << "Day Rate($): ";
+                        cin >> price;
+                        cout << "Max Tow Weight(kg): ";
+                        cin >> weightCap;
+                        suvAmount++;
+                        SUV temp(make, model, year, mile, seats, price, bed, suvAmount);
+                        *(suv + suvAmount) = temp;
+                        delete[] & temp;
+                    }
+                    else {
+                        cout << "Enter Vehicle Information" << endl;
+                        cout << "Make: ";
+                        cin >> make;
+                        cout << "Model: ";
+                        cin >> model;
+                        cout << "Year: ";
+                        cin >> year;
+                        cout << "Milage(km): ";
+                        cin >> mile;
+                        cout << "Amount of Seats: ";
+                        cin >> seats;
+                        cout << "Day Rate($): ";
+                        cin >> price;
+                        cout << "Max Load Weight(kg): ";
+                        cin >> weightCap;
+                        cout << "Cargo Area Length(m): ";
+                        cin >> cablen;
+                        cout << "Cargo Area Width(m): ";
+                        cin >> cabwid;
+                        cout << "Cargo Area Height(m): ";
+                        cin >> cabheight;
+                        moTruckAmount++;
+                        MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, moTruckAmount);
+                        *(moTruck + moTruckAmount) = temp;
+                        delete[] & temp;
+                    }
+                }
+                carOption = carChoose();
+            }
         }
         else if (option == 4) {
-           
+            rentOption = rentChoose();
+            while (rentOption != 4) {
+                if (carInOption == 1) {
+
+                }
+                else if (carInOption == 2) {
+
+                }
+                else {
+
+                }
+                rentOption = rentChoose();
+            }
+        }
+        else if (option == 5) {
+
         }
         else {
 
@@ -102,27 +263,90 @@ int optionChoose(){// function for when the user is prompted to choose an action
     cout << "1. Access Employee Information" << endl;
     cout << "2. Access Customer Information" << endl;
     cout << "3. Access Car Inventory Information" << endl;
-    cout << "4. Access ongoing Rental Information" << endl;
-    cout << "5. Close the program" << endl;
+    cout << "4. Access Rental Information" << endl;
+    cout << "5. Access Moving Service" << endl;
+    cout << "6. Close the program" << endl;
     cin >> oc;
     cout << endl;
-    while (oc < 1 || oc > 5) {
+    while (oc < 1 || oc > 6) {
         cout << "ERROR, Choose a valid option" << endl;
         
         cout << "1. Access Employee Information" << endl;
         cout << "2. Access Customer Information" << endl;
         cout << "3. Access Car Inventory Information" << endl;
-        cout << "4. Access ongoing Rental Information" << endl;
-        cout << "5. Close the program" << endl;
+        cout << "4. Access Rental Information" << endl;
+        cout << "5. Access Moving Service" << endl;
+        cout << "6. Close the program" << endl;
         cin >> oc;
         cout << endl;
     }
     return oc;
 }
 
-void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) {
+int carChoose() {
+    int oc;
+    cout << "Select an option" << endl;
+    cout << "1. List Vehicle Inventory" << endl;
+    cout << "2. Add Vehcicle to Inventory" << endl;
+    cout << "3. Return to Home" << endl;
+    cin >> oc;
+    cout << endl;
+    while (oc < 1 || oc > 3) {
+        cout << "Select an option" << endl;
+        cout << "1. List Vehicle Inventory" << endl;
+        cout << "2. Add Vehcicle to Inventory" << endl;
+        cout << "3. Return to Home" << endl;
+        cin >> oc;
+        cout << endl;
+    }
+    return oc;
+}
+
+int carInventoryChoose() {
+    int oc;
+    cout << "Select a Vehicle Type" << endl;
+    cout << "1. Pickup Truck" << endl;
+    cout << "2. Sedan/Hatchback" << endl;
+    cout << "3. SUV" << endl;
+    cout << "4. Moving Truck" << endl;
+    cin >> oc;
+    cout << endl;
+    while (oc < 1 || oc > 4) {
+        cout << "Select a Vehicle Type" << endl;
+        cout << "1. Pickup Truck" << endl;
+        cout << "2. Sedan/Hatchback" << endl;
+        cout << "3. SUV" << endl;
+        cout << "4. Moving Truck" << endl;
+        cin >> oc;
+        cout << endl;
+    }
+    return oc;
+}
+
+int rentOption() {
+    int oc;
+    cout << "Select an Option" << endl;
+    cout << "1. List Ongoing Rentals" << endl;
+    cout << "2. Create New Rental" << endl;
+    cout << "3. Add Vehicle to ongoing Rental" << endl;
+    cout << "Return to Home" << endl;
+    cin >> oc;
+    cout << endl;
+    while (oc < 1 || oc > 4) {
+        cout << "Select an Option" << endl;
+        cout << "1. List Ongoing Rentals" << endl;
+        cout << "2. Create New Rental" << endl;
+        cout << "3. Add Vehicle to ongoing Rental" << endl;
+        cout << "Return to Home" << endl;
+        cin >> oc;
+        cout << endl;
+    }
+    return oc;
+}
+
+void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, int* pAmount, int* sAmount, int* suvAmount, int* mAmount) {
     string type, make, model;
-    int year, mile, bed, seats, vnum;
+    int year, mile, seats, vnum;
     double price, bed, weightCap, cablen, cabwid, cabheight;
     bool hatch;
     int count = 0;
@@ -138,6 +362,7 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) 
         count++;
         inFile >> type;
         make = type;
+        *pAmount++;
     }
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
     while (type == "Sedans") {
@@ -149,6 +374,7 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) 
         count++;
         inFile >> type;
         make = type;
+        *sAmount++;
     }
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
     while (type == "SUVs") {
@@ -160,6 +386,7 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) 
         count++;
         inFile >> type;
         make = type;
+        *suvAmount++;
     }
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
     while (type == "MovingTrucks") {
@@ -171,6 +398,7 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck) 
         count++;
         inFile >> type;
         make = type;
+        *mAmount++;
     }
 
 }

@@ -56,5 +56,6 @@ ostream& operator<<(ostream& out, const MoveingTruck& moTruck) {
 	out << "Cargo Width: " << moTruck.cargoWidth << " m" << endl;
 	out << "Cargo Height: " << moTruck.cargoHeight << " m" << endl;
 	out << "Cargo Area: " << moTruck.cargoArea << " m" << endl;
+	out << "ID#: " << moTruck.getvehiclenum() << endl;
 	return out;
 }

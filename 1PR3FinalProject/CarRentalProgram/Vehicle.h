@@ -49,6 +49,8 @@ public:
 
 	void setmake(bool r) { rent = r; }
 
+	void setvehiclenum(int n) { vehiclenum = n; }
+
 
 	string getmake() const { return make; }
 
@@ -66,7 +68,9 @@ public:
 
 	bool getrent() const { return rent; }
 
-	double getcharge() const { return charge; };
+	double getcharge() const { return charge; }
+
+	int getvehiclenum() const { return vehiclenum; }
 	double calccharge();
 
 };

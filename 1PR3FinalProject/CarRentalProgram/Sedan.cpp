@@ -18,5 +18,6 @@ ostream& operator<<(ostream& out, const Sedan& sedan) {
 	else {
 		out << "Doesn't have Hatchback style Boot" << endl;
 	}
+	out << "ID#: " << sedan.getvehiclenum() << endl;
 	return out;
 }

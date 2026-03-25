@@ -15,5 +15,6 @@ ostream& operator<<(ostream& out, const SUV& suv) {
 	out << "Mileage: " << suv.getkilo() << " (km)" << endl;
 	out << "Day Rate: $" << suv.getdayr() << endl;
 	out << "Towing Capacity: " << suv.towCap << " kg" << endl;
+	out << "ID#: " << suv.getvehiclenum() << endl;
 	return out;
 }

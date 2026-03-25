@@ -23,5 +23,6 @@ ostream& operator<<(ostream& out, const Pickup& pickup) {
 
 	out << "Bed Size: " << pickup.getbed() << " Cubic Inches" << endl;
 
+	out << "ID#: " << pickup.getvehiclenum() << endl;
 	return out;
 }
