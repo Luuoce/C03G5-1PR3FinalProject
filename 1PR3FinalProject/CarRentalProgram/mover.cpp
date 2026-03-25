@@ -8,6 +8,23 @@ void mover::upStat() {
 	status = !status;
 }
 
+// lots of restricted access compared to manager/owner classes
+void mover::employeeInfo() {
+
+}
+
+void mover::customerInfo() {
+
+}
+
+void mover::carInventory() {
+
+}
+
+void mover::ongoingRental() {
+
+}
+
 void mover::displayPay() {
 	cout << "Your salary is " << salary << endl;
 }
