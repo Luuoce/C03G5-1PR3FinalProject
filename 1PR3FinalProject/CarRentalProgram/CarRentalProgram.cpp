@@ -111,39 +111,7 @@ int main()
             while (carOption != 3) {
                 if (carOption == 1) {
                     carInOption = carInventoryChoose();//why does this option print the cars and not call the class member functions . ?
-                    switch (carInOption) {
-                    case 1:
-                        cout << "-------Vehicle Inventory-------" << endl;
-                        for (int i = 0; i < pickupAmount; i++) {
-                            cout << "*****New Vehicle*****" << endl;
-                            cout << *(pickup + i) << endl;
-                        }
-                        break;
-
-                    case 2:
-                        cout << "-------Vehicle Inventory-------" << endl;
-                        for (int i = 0; i < sedanAmount; i++) {
-                            cout << "*****New Vehicle*****" << endl;
-                            cout << *(sedan + i) << endl;
-                        }
-                        break;
-
-                    case 3:
-                        cout << "-------Vehicle Inventory-------" << endl;
-                        for (int i = 0; i < suvAmount; i++) {
-                            cout << "*****New Vehicle*****" << endl;
-                            cout << *(suv + i) << endl;
-                        }
-                        break;
-
-                    case 4:
-                        cout << "-------Vehicle Inventory-------" << endl;
-                        for (int i = 0; i < moTruckAmount; i++) {
-                            cout << "*****New Vehicle*****" << endl;
-                            cout << *(moTruck + i) << endl;
-                        }
-                        break;
-                    }
+                    
                 }
                 else {
                     carInOption = carInventoryChoose();

@@ -32,8 +32,39 @@ void Owner::customerInfo(customer* c, int numofCustomers) {
 void Owner::carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck, int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption) {
 	cout << endl;
 	cout << "Owner Profile: Car Inventrory" << endl;
+	switch (carInOption) {
+	case 1:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < pickupAmount; i++) {
+			cout << "*****New Vehicle*****" << endl;
+			cout << *(pickup + i) << endl;
+		}
+		break;
 
-	
+	case 2:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < sedanAmount; i++) {
+			cout << "*****New Vehicle*****" << endl;
+			cout << *(sedan + i) << endl;
+		}
+		break;
+
+	case 3:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < suvAmount; i++) {
+			cout << "*****New Vehicle*****" << endl;
+			cout << *(suv + i) << endl;
+		}
+		break;
+
+	case 4:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < moTruckAmount; i++) {
+			cout << "*****New Vehicle*****" << endl;
+			cout << *(moTruck + i) << endl;
+		}
+		break;
+	}
 }
 
 void Owner::ongoingRental(Rentals* r) {
