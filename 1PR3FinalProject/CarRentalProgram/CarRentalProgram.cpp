@@ -2,6 +2,7 @@
 //
 
 #include <iostream>
+#include <fstream>
 #include "entry.h"
 #include "Pickup.h"
 #include "Owner.h"
@@ -11,7 +12,6 @@
 #include "Manager.h"
 #include "MoveingTruck.h"
 #include "Sedan.h"
-#include <fstream>
 
 using namespace std;
 int carInventoryChoose();
@@ -32,6 +32,7 @@ int main()
     int moTruckAmount = 0;
     vehicleSync(pickup, sedan, suv, moTruck, &pickupAmount, &sedanAmount, &suvAmount, &moTruckAmount);
     int empID;//employee ID
+    int empIN;//employee index in the array
     //int empNum;//employee index number in the array;
 
     Employee* allE = NULL;
@@ -82,8 +83,11 @@ int main()
     //check if employee is registered and set currently logged in employee
     for (int i = 0; i < x; i++) {
         if (empID == (allE + i)->gId()) {
-
+            empIN = i;
+            break;
         }
+        else
+            continue;
     }
 
     int option = 0;

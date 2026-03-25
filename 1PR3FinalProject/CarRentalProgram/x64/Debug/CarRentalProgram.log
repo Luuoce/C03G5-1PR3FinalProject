@@ -1,28 +1,22 @@
 ﻿  CarRentalProgram.cpp
-  entry.cpp
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(260,41): error C2065: 'c': undeclared identifier
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(261,29): error C2065: 'cust': undeclared identifier
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,34): error C2065: 'cust': undeclared identifier
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33): error C2665: 'Rentals::Rentals': no overloaded function could convert all the argument types
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,41): error C2065: 'c': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(270,29): error C2065: 'cust': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,34): error C2065: 'cust': undeclared identifier
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,33): error C2665: 'Rentals::Rentals': no overloaded function could convert all the argument types
       C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\Rentals.h(47,1):
       could be 'Rentals::Rentals(const Rentals &)'
-          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33):
+          C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,33):
           'Rentals::Rentals(const Rentals &)': cannot convert argument 1 from 'int' to 'const Rentals &'
-              C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,61):
+              C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,61):
               Reason: cannot convert from 'int' to 'const Rentals'
-      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,33):
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,33):
       while trying to match the argument list '(int)'
   
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,44): error C2059: syntax error: '('
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,29): error C2365: 'temp': redefinition; previous definition was 'data variable'
-      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(265,29):
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(278,44): error C2059: syntax error: '('
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(278,29): error C2365: 'temp': redefinition; previous definition was 'data variable'
+      C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(274,29):
       see declaration of 'temp'
   
-C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(269,58): error C2059: syntax error: ')'
-  Manager.cpp
-  mover.cpp
-  Owner.cpp
-  MoveingTruck.cpp
-  Rentals.cpp
+C:\Users\yu514\OneDrive - McMaster University\cppoop\1PR3FinalProject\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(278,58): error C2059: syntax error: ')'
   Vehicle.cpp
   Generating Code...
