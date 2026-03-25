@@ -6,11 +6,10 @@ class SUV : public Vehicle
 
 private:
 
-	double towCap; //cubic inches
+	double towCap; 
 
 public:
 
-//<<<<<<< HEAD
 	SUV(string, string, int, int, int, double, double);
 
 	SUV() : Vehicle(){
@@ -20,7 +19,7 @@ public:
 
 	void settowCap(double t) { towCap = t; }
 
-	double gettowCap() { return towCap; }
+	double gettowCap() const { return towCap; }
 
 	friend ostream& operator<<(ostream&, const SUV&);
 

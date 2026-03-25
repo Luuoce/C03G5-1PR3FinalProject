@@ -19,6 +19,9 @@ public:
 	void setbed(double b) { bed = b; }
 	void settowCap(double t) { towCap = t; }
 
-	double getbed() { return bed; }
-	double gettowCap() { return towCap; }
+	double getbed() const { return bed; }
+	double gettowCap() const { return towCap; }
+
+	friend ostream& operator<<(ostream&, const Pickup&);
+
 };
