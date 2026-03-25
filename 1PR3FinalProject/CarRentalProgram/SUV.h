@@ -13,8 +13,8 @@ public:
 //<<<<<<< HEAD
 	SUV(string, string, int, int, int, double, double);
 
-	SUV() {
-		Vehicle();
+	SUV() : Vehicle(){
+		
 		towCap = 0;
 	}
 

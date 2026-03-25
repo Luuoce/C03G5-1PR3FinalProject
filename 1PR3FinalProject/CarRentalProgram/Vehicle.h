@@ -66,7 +66,8 @@ public:
 
 	bool getrent() const { return rent; }
 
-	virtual double getcharge();
+	double getcharge() const { return charge; };
+	double calccharge();
 
 };
 

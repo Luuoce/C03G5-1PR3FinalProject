@@ -1,5 +1,5 @@
 Pickups
-Ford Ranger 2020 85000 5 30
+Ford Ranger 2020 85000 5 30 7 2500
 Sedans
 Nissan Altima 2018 105000 5 20 false
 Volkswagon Golf 2022 40300 5 25 true

@@ -10,8 +10,8 @@ public:
 
 	Pickup(string, string, int, int, int, double, double, double);
 
-	Pickup() {
-		Vehicle();
+	Pickup() : Vehicle() {
+		
 		bed = 0;
 		towCap = 0;
 	}

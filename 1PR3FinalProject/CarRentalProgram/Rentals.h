@@ -11,32 +11,32 @@ using namespace std;
 class Rentals 
 {
 protected:
-	Pickup* pickup;
-	Sedan* sedan;
-	SUV* suv;
-	MoveingTruck* moTruck;
-	customer* Customer;
+	Pickup pickup;
+	Sedan sedan;
+	SUV suv;
+	MoveingTruck moTruck;
+	customer Customer;
 	int numRentals;
 public:
-	Rentals(customer*);
-	void setpickup(Pickup*, int);
-	void setsedan(Sedan*, int);
-	void setsuv(SUV*, int);
-	void setmoTruck(MoveingTruck*, int);
+	Rentals(customer);
+	void setpickup(Pickup, int);
+	void setsedan(Sedan, int);
+	void setsuv(SUV, int);
+	void setmoTruck(MoveingTruck, int);
 
-	Pickup* getpickup() const;
-	Sedan* getsedan() const;
-	SUV* getsuv() const;
-	MoveingTruck* getmoTruck() const;
-	customer* getCustomer() const;
+	Pickup getpickup() const;
+	Sedan getsedan() const;
+	SUV getsuv() const;
+	MoveingTruck getmoTruck() const;
+	customer getCustomer() const;
 
-	Pickup& operator+=(Pickup*&);
-	Sedan& operator+=(Sedan*&);
-	SUV& operator+=(SUV*&);
-	Pickup& operator+=(Pickup*&);
-	Sedan& operator+=(Sedan*&);
-	SUV& operator+=(SUV*&);
-	MoveingTruck& operator+=(MoveingTruck*&);
+	Pickup& operator+=(Pickup&);
+	Sedan& operator+=(Sedan&);
+	SUV& operator+=(SUV&);
+	Pickup& operator+=(Pickup&);
+	Sedan& operator+=(Sedan&);
+	SUV& operator+=(SUV&);
+	MoveingTruck& operator+=(MoveingTruck&);
 	friend ostream& operator<<(ostream&, const Rentals&);
 	~Rentals();
 };

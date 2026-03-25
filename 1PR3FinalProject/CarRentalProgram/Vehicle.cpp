@@ -22,7 +22,7 @@ Vehicle::Vehicle(string ma, string mo, int y, int k, int s, double d) {
 
 }
 
-double Vehicle::getcharge() {
+double Vehicle::calccharge() {
 
 	if (rent = true) {
 

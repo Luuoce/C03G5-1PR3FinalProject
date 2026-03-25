@@ -16,23 +16,20 @@ C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(14,7
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
   (compiling source file 'CarRentalProgram.cpp')
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(36,10): error C2535: 'Pickup &Rentals::operator +=(Pickup *&)': member function already defined or declared
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(36,10): error C2535: 'Pickup &Rentals::operator +=(Pickup &)': member function already defined or declared
   (compiling source file 'CarRentalProgram.cpp')
       C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(33,10):
       see declaration of 'Rentals::operator +='
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(37,9): error C2535: 'Sedan &Rentals::operator +=(Sedan *&)': member function already defined or declared
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(37,9): error C2535: 'Sedan &Rentals::operator +=(Sedan &)': member function already defined or declared
   (compiling source file 'CarRentalProgram.cpp')
       C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(34,9):
       see declaration of 'Rentals::operator +='
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(38,7): error C2535: 'SUV &Rentals::operator +=(SUV *&)': member function already defined or declared
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(38,7): error C2535: 'SUV &Rentals::operator +=(SUV &)': member function already defined or declared
   (compiling source file 'CarRentalProgram.cpp')
       C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(35,7):
       see declaration of 'Rentals::operator +='
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(40,39): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
-  (compiling source file 'CarRentalProgram.cpp')
   
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(56,27): error C2259: 'mover': cannot instantiate abstract class
       C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\mover.h(3,7):
@@ -134,22 +131,18 @@ C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalPro
       C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Employee.h(26,15):
       see declaration of 'Employee::displayPay'
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(132,22): error C2440: 'initializing': cannot convert from 'initializer list' to 'Pickup *'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(132,22):
-      The initializer contains too many elements
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(126,19): error C2371: 'bed': redefinition; different basic types
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(125,21):
+      see declaration of 'bed'
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(141,20): error C2440: 'initializing': cannot convert from 'initializer list' to 'Sedan *'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(141,20):
-      The initializer contains too many elements
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(150,18): error C2440: 'initializing': cannot convert from 'initializer list' to 'SUV *'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(150,18):
-      The initializer contains too many elements
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(159,27): error C2440: 'initializing': cannot convert from 'initializer list' to 'MoveingTruck *'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(159,27):
-      The initializer contains too many elements
-  
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(132,63): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(134,59): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(142,63): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(145,59): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(153,63): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(156,59): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(164,63): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(167,59): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
   entry.cpp
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
   (compiling source file 'entry.cpp')
@@ -168,73 +161,446 @@ C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(14,7
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(15,7): error C2065: 'dateofbirth': undeclared identifier
   (compiling source file 'entry.cpp')
   
-  Manager.cpp
   MoveingTruck.cpp
   Rentals.cpp
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(36,10): error C2535: 'Pickup &Rentals::operator +=(Pickup *&)': member function already defined or declared
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(36,10): error C2535: 'Pickup &Rentals::operator +=(Pickup &)': member function already defined or declared
   (compiling source file 'Rentals.cpp')
       C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(33,10):
       see declaration of 'Rentals::operator +='
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(37,9): error C2535: 'Sedan &Rentals::operator +=(Sedan *&)': member function already defined or declared
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(37,9): error C2535: 'Sedan &Rentals::operator +=(Sedan &)': member function already defined or declared
   (compiling source file 'Rentals.cpp')
       C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(34,9):
       see declaration of 'Rentals::operator +='
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(38,7): error C2535: 'SUV &Rentals::operator +=(SUV *&)': member function already defined or declared
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(38,7): error C2535: 'SUV &Rentals::operator +=(SUV &)': member function already defined or declared
   (compiling source file 'Rentals.cpp')
       C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(35,7):
       see declaration of 'Rentals::operator +='
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(40,39): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
-  (compiling source file 'Rentals.cpp')
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(46,25): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(58,25): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(69,25): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(81,25): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(98,31): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(99,26): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8): error C2679: binary '<<': no operator found which takes a right-hand operand of type 'const Pickup' (or there is no acceptable conversion)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(480,39):
+      could be 'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)': cannot convert argument 2 from 'const Pickup' to 'std::basic_streambuf<char,std::char_traits<char>> *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(448,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)': cannot convert argument 2 from 'const Pickup' to 'const void *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(430,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)': cannot convert argument 2 from 'const Pickup' to 'long double'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(412,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)': cannot convert argument 2 from 'const Pickup' to 'double'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(394,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)': cannot convert argument 2 from 'const Pickup' to 'float'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(376,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)': cannot convert argument 2 from 'const Pickup' to 'unsigned __int64'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(358,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)': cannot convert argument 2 from 'const Pickup' to '__int64'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(340,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)': cannot convert argument 2 from 'const Pickup' to 'unsigned long'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(322,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)': cannot convert argument 2 from 'const Pickup' to 'long'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(303,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)': cannot convert argument 2 from 'const Pickup' to 'unsigned int'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(277,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)': cannot convert argument 2 from 'const Pickup' to 'int'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(258,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)': cannot convert argument 2 from 'const Pickup' to 'unsigned short'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(224,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)': cannot convert argument 2 from 'const Pickup' to 'short'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(206,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)': cannot convert argument 2 from 'const Pickup' to 'bool'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(200,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))': cannot convert argument 2 from 'const Pickup' to 'std::ios_base &(__cdecl *)(std::ios_base &)'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(194,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))': cannot convert argument 2 from 'const Pickup' to 'std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &)'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(189,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))': cannot convert argument 2 from 'const Pickup' to 'std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &)'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(88,10):
+      or       'std::ostream &operator <<(std::ostream &,const Rentals &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::ostream &operator <<(std::ostream &,const Rentals &)': cannot convert argument 2 from 'const Pickup' to 'const Rentals &'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              Reason: cannot convert from 'const Pickup' to 'const Rentals'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(1031,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::error_code &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'const std::error_code &'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              Reason: cannot convert from 'const Pickup' to 'const std::error_code'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(1005,9):
+      or       '_Ostr &&std::operator <<(_Ostr &&,const _Ty &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          '_Ostr &&std::operator <<(_Ostr &&,const _Ty &)': could not deduce template argument for '__formal'
+              C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(1004,103):
+              '<template-parameter>': you cannot create a pointer to a reference
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(947,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,unsigned char)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'unsigned char'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(941,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,const unsigned char *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'const unsigned char *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(936,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,signed char)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'signed char'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(930,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,const signed char *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'const signed char *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(894,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,_Elem)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,_Elem)': template parameter '_Elem' is ambiguous
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+              could be 'Pickup'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+              or       'char'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,_Elem)': could not deduce template argument for '_Elem' from 'const Pickup'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(851,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const _Elem *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const _Elem *)': could not deduce template argument for 'const _Elem *' from 'const Pickup'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(813,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,char)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'char'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(768,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,const char *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'const char *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(732,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,char)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'char'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(688,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const char *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+          'initializing': cannot convert from 'const Pickup' to 'const char *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(3792,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::unique_ptr<_Ty2,_Dx2> &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::unique_ptr<_Ty2,_Dx2> &)': could not deduce template argument for 'const std::unique_ptr<_Ty2,_Dx2> &' from 'const Pickup'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(1984,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::shared_ptr<_Ty> &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::shared_ptr<_Ty> &)': could not deduce template argument for 'const std::shared_ptr<_Ty> &' from 'const Pickup'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\xstring(3444,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::basic_string<_Elem,_Traits,_Alloc> &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::basic_string<_Elem,_Traits,_Alloc> &)': could not deduce template argument for 'const std::basic_string<_Elem,_Traits,_Alloc> &' from 'const Pickup'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(101,8):
+      while trying to match the argument list '(std::basic_ostream<char,std::char_traits<char>>, const Pickup)'
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(36,19): error C2511: 'Rentals &Rentals::operator +=(Vehicle *&)': overloaded member function not found in 'Rentals'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(11,7):
-      see declaration of 'Rentals'
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(108,30): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(109,26): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8): error C2679: binary '<<': no operator found which takes a right-hand operand of type 'const Sedan' (or there is no acceptable conversion)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(480,39):
+      could be 'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)': cannot convert argument 2 from 'const Sedan' to 'std::basic_streambuf<char,std::char_traits<char>> *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(448,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)': cannot convert argument 2 from 'const Sedan' to 'const void *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(430,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)': cannot convert argument 2 from 'const Sedan' to 'long double'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(412,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)': cannot convert argument 2 from 'const Sedan' to 'double'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(394,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)': cannot convert argument 2 from 'const Sedan' to 'float'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(376,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)': cannot convert argument 2 from 'const Sedan' to 'unsigned __int64'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(358,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)': cannot convert argument 2 from 'const Sedan' to '__int64'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(340,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)': cannot convert argument 2 from 'const Sedan' to 'unsigned long'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(322,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)': cannot convert argument 2 from 'const Sedan' to 'long'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(303,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)': cannot convert argument 2 from 'const Sedan' to 'unsigned int'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(277,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)': cannot convert argument 2 from 'const Sedan' to 'int'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(258,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)': cannot convert argument 2 from 'const Sedan' to 'unsigned short'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(224,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)': cannot convert argument 2 from 'const Sedan' to 'short'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(206,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)': cannot convert argument 2 from 'const Sedan' to 'bool'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(200,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))': cannot convert argument 2 from 'const Sedan' to 'std::ios_base &(__cdecl *)(std::ios_base &)'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(194,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))': cannot convert argument 2 from 'const Sedan' to 'std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &)'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(189,39):
+      or       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))': cannot convert argument 2 from 'const Sedan' to 'std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &)'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(88,10):
+      or       'std::ostream &operator <<(std::ostream &,const Rentals &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::ostream &operator <<(std::ostream &,const Rentals &)': cannot convert argument 2 from 'const Sedan' to 'const Rentals &'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              Reason: cannot convert from 'const Sedan' to 'const Rentals'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Sedan.h(13,18):
+      or       'std::ostream &operator <<(std::ostream &,Sedan &)' [found using argument-dependent lookup]
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::ostream &operator <<(std::ostream &,Sedan &)': cannot convert argument 2 from 'const Sedan' to 'Sedan &'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              Conversion loses qualifiers
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(1031,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::error_code &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'const std::error_code &'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              Reason: cannot convert from 'const Sedan' to 'const std::error_code'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(1005,9):
+      or       '_Ostr &&std::operator <<(_Ostr &&,const _Ty &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          '_Ostr &&std::operator <<(_Ostr &&,const _Ty &)': could not deduce template argument for '__formal'
+              C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(1004,103):
+              '<template-parameter>': you cannot create a pointer to a reference
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(947,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,unsigned char)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'unsigned char'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(941,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,const unsigned char *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'const unsigned char *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(936,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,signed char)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'signed char'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(930,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,const signed char *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'const signed char *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(894,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,_Elem)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,_Elem)': template parameter '_Elem' is ambiguous
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+              could be 'Sedan'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+              or       'char'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,_Elem)': could not deduce template argument for '_Elem' from 'const Sedan'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(851,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const _Elem *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const _Elem *)': could not deduce template argument for 'const _Elem *' from 'const Sedan'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(813,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,char)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'char'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(768,31):
+      or       'std::basic_ostream<char,_Traits> &std::operator <<(std::basic_ostream<char,_Traits> &,const char *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'const char *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(732,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,char)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'char'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp(688,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const char *)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+          'initializing': cannot convert from 'const Sedan' to 'const char *'
+              C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,31):
+              No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(3792,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::unique_ptr<_Ty2,_Dx2> &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::unique_ptr<_Ty2,_Dx2> &)': could not deduce template argument for 'const std::unique_ptr<_Ty2,_Dx2> &' from 'const Sedan'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(1984,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::shared_ptr<_Ty> &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::shared_ptr<_Ty> &)': could not deduce template argument for 'const std::shared_ptr<_Ty> &' from 'const Sedan'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\xstring(3444,32):
+      or       'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::basic_string<_Elem,_Traits,_Alloc> &)'
+          C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+          'std::basic_ostream<_Elem,_Traits> &std::operator <<(std::basic_ostream<_Elem,_Traits> &,const std::basic_string<_Elem,_Traits,_Alloc> &)': could not deduce template argument for 'const std::basic_string<_Elem,_Traits,_Alloc> &' from 'const Sedan'
+      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(111,8):
+      while trying to match the argument list '(std::basic_ostream<char,std::char_traits<char>>, const Sedan)'
   
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(37,2): error C2597: illegal reference to non-static member 'Rentals::numRentals'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(19,6):
-      see declaration of 'Rentals::numRentals'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(38,18): error C2065: 'vehicle': undeclared identifier
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(39,37): error C2597: illegal reference to non-static member 'Rentals::numRentals'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(19,6):
-      see declaration of 'Rentals::numRentals'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,11): error C2597: illegal reference to non-static member 'Rentals::numRentals'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,11):
-      see declaration of 'Rentals::numRentals'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,11): error C3867: 'Rentals::numRentals': non-standard syntax; use '&' to create a pointer to member
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,11): error C2568: '-': unable to resolve function overload
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(41,26): error C7732: expected an expression before ']'
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(44,19): error C2511: 'Rentals &Rentals::operator +=(Vehicle *&)': overloaded member function not found in 'Rentals'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(11,7):
-      see declaration of 'Rentals'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(45,2): error C2597: illegal reference to non-static member 'Rentals::numRentals'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(19,6):
-      see declaration of 'Rentals::numRentals'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(46,18): error C2065: 'vehicle': undeclared identifier
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(47,37): error C2597: illegal reference to non-static member 'Rentals::numRentals'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.h(19,6):
-      see declaration of 'Rentals::numRentals'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,11): error C2597: illegal reference to non-static member 'Rentals::numRentals'
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,11):
-      see declaration of 'Rentals::numRentals'
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,11): error C3867: 'Rentals::numRentals': non-standard syntax; use '&' to create a pointer to member
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,11): error C2568: '-': unable to resolve function overload
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(49,26): error C7732: expected an expression before ']'
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(52,10): error C2601: 'operator <<': local function definitions are illegal
-      C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(44,46):
-      this line contains a '{' which has not yet been matched
-  
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(44,46): error C1075: '{': no matching token found
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(118,28): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(119,26): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(128,32): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(129,26): warning C4552: '<': result of expression not used
   Sedan.cpp
+  SUV.cpp
   Vehicle.cpp
   Generating Code...
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\MoveingTruck.cpp(49,1): error C4716: 'operator<<': must return a value
