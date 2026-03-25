@@ -67,7 +67,7 @@ void Owner::carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* m
 	}
 }
 
-void Owner::ongoingRental(Rentals* r) {
+void Owner::ongoingRental(Rentals* rentals, int numRentals) {
 	cout << endl;
 	cout << "Owner Profile: All ongoing rentals" << endl;
 	cout << "Viewing all active rentals" << endl;

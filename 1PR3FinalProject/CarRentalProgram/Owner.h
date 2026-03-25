@@ -20,7 +20,7 @@ public:
 	virtual void employeeInfo(); //all virtual functions //inheritance and polymorphism.
 	virtual void customerInfo(customer* c, int numofCustomers);
 	virtual void carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck, int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption);
-	virtual void ongoingRental(Rentals*);
+	virtual void ongoingRental(Rentals*, int);
 	virtual void displayPay();
 
 	virtual void print(ostream& temp) const;
