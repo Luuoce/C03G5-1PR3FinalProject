@@ -17,8 +17,10 @@ protected:
 	MoveingTruck moTruck;
 	customer Customer;
 	int numRentals;
+	int idNum;
 public:
-	Rentals(customer);
+	Rentals(customer, int);
+	Rentals();
 	void setpickup(Pickup, int);
 	void setsedan(Sedan, int);
 	void setsuv(SUV, int);
