@@ -57,10 +57,10 @@ void Manager::displayPay() {
 	cout << "Managers can only view their own salary." << endl;
 }
 
-void Manager::print(ostream& temp) const { //temp?
-	cout << "Role: Manager" << endl;
-	cout << "Employee Name: " << employeeName << endl;
-	cout << "Employee ID: " << employeeId << endl;
-	cout << "Salary: $" << salary << endl;
-	cout << "Number of supervised employees: " << employeecount << endl;
+void Manager::print(ostream& temp) const {
+	temp << "Role: Manager" << endl;
+	temp << "Employee Name: " << employeeName << endl;
+	temp << "Employee ID: " << employeeId << endl;
+	temp << "Salary: $" << salary << endl;
+	temp << "Number of supervised employees: " << employeecount << endl;
 }
