@@ -128,6 +128,7 @@ C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalPro
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(156,59): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(164,63): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(167,59): error C2088: built-in operator '>>' cannot be applied to an operand of type 'std::basic_istream<char,std::char_traits<char>>'
+  customer.cpp
   entry.cpp
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\entry.h(10,2): error C2535: 'entry::entry(std::string,int,double,std::string,std::string)': member function already defined or declared
   (compiling source file 'entry.cpp')
@@ -151,13 +152,13 @@ C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(59,25): warning C4552: '<': result of expression not used
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(71,25): warning C4552: '<': result of expression not used
 C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(84,25): warning C4552: '<': result of expression not used
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(102,31): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(103,26): warning C4552: '<': result of expression not used
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(112,30): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(113,26): warning C4552: '<': result of expression not used
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(122,28): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(123,26): warning C4552: '<': result of expression not used
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(132,32): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
-C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(133,26): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(98,31): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(99,26): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(108,30): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(109,26): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(118,28): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(119,26): warning C4552: '<': result of expression not used
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(128,32): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+C:\Users\jhann\source\repos\Final\1PR3FinalProject\CarRentalProgram\Rentals.cpp(129,26): warning C4552: '<': result of expression not used
   Vehicle.cpp
   Generating Code...
