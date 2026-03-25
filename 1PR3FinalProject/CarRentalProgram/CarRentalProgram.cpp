@@ -263,10 +263,6 @@ int main()
                         }
                     }
                     Rentals temp(cust[custnum], (numRentals + 1));
-                    for (int i = 0; i < 5; i++) {
-
-                    }
-                    Rentals temp(customer, (numRentals+1));
                     carInOption = carInventoryChoose();
                     cout << "Enter Vehicle ID#: ";
                     cin >> vnum;
