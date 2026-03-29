@@ -17,13 +17,13 @@ public:
 
 	//Owner has access to all functions and everything within them.
 
-	virtual void employeeInfo(); //all virtual functions //inheritance and polymorphism.
-	virtual void customerInfo(customer* c, int numofCustomers);
-	virtual void carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck, int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption);
-	virtual void ongoingRental(Rentals*, int);
-	virtual void displayPay();
+	void employeeInfo(); //all virtual functions //inheritance and polymorphism.
+	void customerInfo(customer* c, int numofCustomers);
+	void carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck, int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption);
+	void ongoingRental(Rentals*, int);
+	void displayPay();
 
-	virtual void print(ostream& temp) const;
+	void print(ostream& temp) const;
 
 	~Owner() {};
 };
