@@ -1,20 +1,21 @@
 ﻿  CarRentalProgram.cpp
-X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31): error C2259: 'Owner': cannot instantiate abstract class
-      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\Owner.h(7,7):
-      see declaration of 'Owner'
-      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
+  Employee.cpp
+X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(63,27): error C2259: 'mover': cannot instantiate abstract class
+      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\mover.h(3,7):
+      see declaration of 'mover'
+      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(63,27):
       due to following members:
-      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      'void Employee::customerInfo(void)': is abstract
-      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\Employee.h(29,15):
+      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(63,27):
+      'void Employee::customerInfo(customer *,int)': is abstract
+      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\Employee.h(32,15):
       see declaration of 'Employee::customerInfo'
-      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      'void Employee::carInventory(void)': is abstract
-      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\Employee.h(30,15):
+      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(63,27):
+      'void Employee::carInventory(Sedan *,SUV *,Pickup *,MoveingTruck *,int,int,int,int,int)': is abstract
+      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\Employee.h(33,15):
       see declaration of 'Employee::carInventory'
-      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(71,31):
-      'void Employee::ongoingRental(void)': is abstract
-      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\Employee.h(31,15):
+      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(63,27):
+      'void Employee::ongoingRental(Rentals *,int)': is abstract
+      X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\Employee.h(34,15):
       see declaration of 'Employee::ongoingRental'
   
 X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(225,41): error C2065: 'c': undeclared identifier
@@ -30,5 +31,8 @@ X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(230,33):
       X:\1pr3finalproj\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(230,33):
       while trying to match the argument list '(int)'
   
-  Vehicle.cpp
+  entry.cpp
+  Manager.cpp
+  mover.cpp
+  Owner.cpp
   Generating Code...
