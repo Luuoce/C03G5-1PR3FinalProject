@@ -2,7 +2,7 @@
 
 void entry::processRental() {
 	rentalsProcessed++;
-	cout << "Rental process succesfully" << endl;
+	cout << "Rental processed succesfully" << endl;
 }
 
 void entry::employeeInfo() {
@@ -10,26 +10,71 @@ void entry::employeeInfo() {
 	cout << "Entry Profile: Employee Info" << endl;
 	cout << "Name: " << employeeName << endl;
 	cout << "ID: " << employeeId << endl;
-	cout << "Limited access for entry level employees" << endl;
+	cout << "Entry employees cannot view SIN, DOB, or other employees pay" << endl;
 }
-void entry::customerInfo() {
+
+void entry::customerInfo(customer* c, int numofCustomers) {
 	cout << endl;
 	cout << "Entry Profile: Customer Info" << endl;
-	cout << "No access." << endl;
+	cout << "Basic customer information: " << endl;
 
+	for (int i = 0; i < numofCustomers; i++) {
+		cout << c[i] << endl;
+	}
 }
 
-void entry::carInventory() {
+void entry::carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck,
+	int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption) {
 	cout << endl;
 	cout << "Entry Profile: Car Inventory" << endl;
-	cout << "Can view basic vehicle availability" << endl;
+
+	switch (carInOption) {
+	case 1:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < pickupAmount; i++) {
+			cout << "*****Vehicle*****" << endl;
+			cout << *(pickup + i) << endl;
+		}
+		break;
+
+	case 2:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < sedanAmount; i++) {
+			cout << "*****Vehicle*****" << endl;
+			cout << *(sedan + i) << endl;
+		}
+		break;
+
+	case 3:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < suvAmount; i++) {
+			cout << "*****Vehicle*****" << endl;
+			cout << *(suv + i) << endl;
+		}
+		break;
+
+	case 4:
+		cout << "-------Vehicle Inventory-------" << endl;
+		for (int i = 0; i < moTruckAmount; i++) {
+			cout << "*****Vehicle*****" << endl;
+			cout << *(moTruck + i) << endl;
+		}
+		break;
+	
+		cout << endl;
+	}
 }
 
-void entry::ongoingRental() {
+void entry::ongoingRental(Rentals* rentals, int numRentals) {
 	cout << endl;
 	cout << "Entry Profile: Rentals" << endl;
-	// shows rental vehicles
+
+	for (int i = 0; i < numRentals; i++) {
+		cout << "--------Ongoing Rentals--------" << endl;
+		cout << *(rentals + i) << endl;
+	}
 }
+
 void entry::displayPay() {
 	cout << endl;
 	cout << "Entry Profile: Pay Info" << endl;

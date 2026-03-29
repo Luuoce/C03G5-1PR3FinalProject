@@ -1,5 +1,8 @@
 #pragma once
 #include "Employee.h"
+#include "customer.h"
+#include "Vehicle.h"
+#include "Rentals.h"
 
 class Manager: public Employee 
 {
@@ -40,11 +43,13 @@ public:
 
 	void addEmployeeSupervision(string);
 	void showEmployeeSupervision() const;
-	virtual void employeeInfo(); //inheritance and polymorphism.
-	virtual void customerInfo();
-	virtual void carInventory();
-	virtual void ongoingRental();
-	virtual void displayPay();
 
-	virtual void print(ostream& temp) const;
+	void employeeInfo(); //inheritance and polymorphism
+	void customerInfo(customer* c, int numofCustomers);
+	void carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck,
+		int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption);
+	void ongoingRental(Rentals* rentals, int numRentals);
+	void displayPay();
+
+	void print(ostream& temp) const;
 };

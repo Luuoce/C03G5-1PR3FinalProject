@@ -14,7 +14,7 @@ Owner::Owner(string employeeName, string socialSecurity, string doB, int employe
 
 void Owner::employeeInfo() {
 	cout << endl;
-	cout << "Owner Profile: Employee INfo" << endl;
+	cout << "Owner Profile: Employee Info" << endl;
 	cout << "Employee Name: " << employeeName << endl;
 	cout << "SIN: " << socialSecurity << endl;
 	cout << "Date of birth: " << doB << endl;
@@ -26,7 +26,7 @@ void Owner::customerInfo(customer* c, int numofCustomers) {
 	cout << endl;
 	cout << "Owner Profile: Customer Info" << endl;
 	for (int i = 0; i < numofCustomers; i++) {
-		cout << c[numofCustomers];
+		cout << c[i];
 	}
 }
 void Owner::carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck, int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption) {
@@ -64,6 +64,7 @@ void Owner::carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* m
 			cout << *(moTruck + i) << endl;
 		}
 		break;
+		cout << endl;
 	}
 }
 
@@ -74,6 +75,7 @@ void Owner::ongoingRental(Rentals* rentals, int numRentals) {
 	for (int i = 0; i < numRentals; i++) {
 		cout << "--------Ongoing Rentals--------" << endl;
 		cout << *(rentals + i);
+		cout << endl;
 	}
 }
 
@@ -84,7 +86,7 @@ void Owner::displayPay() {
 }
 
 void Owner::print(ostream& temp) const { 
-	temp << "Role:Owner" << endl;
+	temp << "Role: Owner" << endl;
 	temp << "Employee Name: " << employeeName << endl;
 	temp << "SIN: " << socialSecurity << endl;
 	temp << "Date of Birth: " << doB << endl;

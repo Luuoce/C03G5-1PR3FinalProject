@@ -1,5 +1,8 @@
 #pragma once
 #include "Employee.h"
+#include "customer.h"
+#include "Vehicle.h"
+#include "Rentals.h"
 
 class entry : public Employee
 {
@@ -27,11 +30,12 @@ public:
 
 	void processRental();
 
-	virtual void employeeInfo(); // lots of restricted access compared to manager/owner classes
-	virtual void customerInfo();
-	virtual void carInventory();
-	virtual void ongoingRental();
-	virtual void displayPay();
+	void employeeInfo(); // lots of restricted access compared to manager/owner classes
+	void customerInfo(customer* c, int numofCustomers);
+	void carInventory(Sedan* sedan, SUV* suv, Pickup* pickup, MoveingTruck* moTruck,
+	int sedanAmount, int suvAmount, int pickupAmount, int moTruckAmount, int carInOption);
+	void ongoingRental(Rentals* rentals, int numRentals);
+	void displayPay();
 
-	virtual void print(ostream& temp) const;
+	void print(ostream& temp) const;
 };

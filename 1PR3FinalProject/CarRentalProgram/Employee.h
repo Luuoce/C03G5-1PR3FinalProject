@@ -1,6 +1,9 @@
 #pragma once
 #include <string>
 #include <iostream>
+#include "customer.h"
+#include "Vehicle.h"
+#include "Rentals.h"
 
 using namespace std;
 
@@ -25,11 +28,11 @@ public:
 	double gSalary() const { return salary; }
 
 	//virtual void menu() = 0; 
-	virtual void employeeInfo() = 0;
-	virtual void customerInfo() = 0;
-	virtual void carInventory() = 0;
-	virtual void ongoingRental() = 0;
-	virtual void displayPay() = 0; //restrict what information employees can see of employees under them
+	virtual void employeeInfo() = 0;	//restrict what information employees can see of employees under them
+	virtual void customerInfo(customer*, int) = 0;
+	virtual void carInventory(Sedan*, SUV*, Pickup*, MoveingTruck*, int, int, int, int, int) = 0;
+	virtual void ongoingRental(Rentals*, int) = 0;
+	virtual void displayPay() = 0; 
 
 	virtual void print(ostream& temp) const = 0;
 
