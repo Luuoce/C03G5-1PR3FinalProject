@@ -35,7 +35,7 @@ public:
 	virtual void displayPay() = 0; 
 
 	virtual void print(ostream& temp) const = 0;
-
+	 
 	friend ostream& operator<<(ostream& out, Employee& temp);
 
 };
