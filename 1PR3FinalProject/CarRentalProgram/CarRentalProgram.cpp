@@ -22,11 +22,11 @@ void vehicleSync(Pickup*, Sedan*, SUV*, MoveingTruck*, int*, int*, int*, int*);
 int optionChoose();
 int main()
 {
-    Pickup* pickup = new Pickup[1];
-    Sedan* sedan = new Sedan[1];
-    SUV* suv = new SUV[1];
-    MoveingTruck* moTruck = new MoveingTruck[1];
-    Rentals* rentals = new Rentals[1];
+    Pickup* pickup = new Pickup[100];
+    Sedan* sedan = new Sedan[100];
+    SUV* suv = new SUV[100];
+    MoveingTruck* moTruck = new MoveingTruck[100];
+    Rentals* rentals = new Rentals[100];
     int pickupAmount = 0;
     int sedanAmount = 0;
     int suvAmount = 0;
@@ -154,11 +154,11 @@ int main()
                         cin >> bed;
                         cout << "Max Tow Weight(kg): ";
                         cin >> weightCap;
-                        pickupAmount++;
                         carcount++;
                         Pickup temp(make, model, year, mile, seats, price, bed, weightCap, pickupAmount);
-                        *(pickup + pickupAmount) = temp;
-                        delete[] & temp;
+                        pickup[pickupAmount] = temp;
+                        pickupAmount++;
+                        //delete[] & temp;
                     }
                     else if (carInOption == 2) {
                         cout << "Enter Vehicle Information" << endl;
@@ -182,11 +182,11 @@ int main()
                         else {
                             hatch = true;
                         }
-                        pickupAmount++;
                         carcount++;
                         Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
-                        *(sedan + sedanAmount) = temp;
-                        delete[] & temp;
+                        sedan[sedanAmount] = temp;
+                        sedanAmount++;
+                        //delete[] & temp;
                     }
                     else if (carInOption == 3) {
                         cout << "Enter Vehicle Information" << endl;
@@ -204,11 +204,12 @@ int main()
                         cin >> price;
                         cout << "Max Tow Weight(kg): ";
                         cin >> weightCap;
-                        suvAmount++;
+                        
                         carcount++;
                         SUV temp(make, model, year, mile, seats, price, bed, suvAmount);
-                        *(suv + suvAmount) = temp;
-                        delete[] & temp;
+                        suv[suvAmount] = temp;
+                        suvAmount++;
+                        //delete[] & temp;
                     }
                     else {
                         cout << "Enter Vehicle Information" << endl;
@@ -232,11 +233,11 @@ int main()
                         cin >> cabwid;
                         cout << "Cargo Area Height(m): ";
                         cin >> cabheight;
-                        moTruckAmount++;
                         carcount++;
                         MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, moTruckAmount);
-                        *(moTruck + moTruckAmount) = temp;
-                        delete[] & temp;
+                        moTruck[moTruckAmount] = temp;
+                        moTruckAmount++;
+                        //delete[] & temp;
                     }
                     break;
 
@@ -297,7 +298,7 @@ int main()
                         temp.setmoTruck(*(moTruck + vnum), rentlen);
                     }
                     *(rentals + numRentals) = temp;
-                    delete[] & temp;
+                    //delete[] & temp;
                     numRentals++;
                 }
                 else {
