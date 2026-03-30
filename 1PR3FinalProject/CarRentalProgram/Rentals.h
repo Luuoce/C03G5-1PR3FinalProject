@@ -1,5 +1,6 @@
 #ifndef RENTALS_H
 #define RENTALS_H
+//Aggregation classes
 #include "Sedan.h"
 #include "Pickup.h"
 #include "MoveingTruck.h"
@@ -12,6 +13,7 @@ using namespace std;
 class Rentals 
 {
 protected:
+	//various aggregation and regular members 
 	Pickup pickup[10];
 	Sedan sedan[10];
 	SUV suv[10];
@@ -22,6 +24,7 @@ protected:
 public:
 	Rentals();
 	Rentals(customer, int);
+	//for setting the initial vehicle 
 	void setpickup(Pickup, int);
 	void setsedan(Sedan, int);
 	void setsuv(SUV, int);
@@ -33,10 +36,12 @@ public:
 	MoveingTruck getmoTruck() const;
 	customer getCustomer() const;
 
+	//overload operator to add additional vehciles
 	Rentals& operator+=(const Pickup&);
 	Rentals& operator+=(const Sedan&);
 	Rentals& operator+=(const SUV&);
 	Rentals& operator+=(const MoveingTruck&);
+	//for outputting ongoing rentals
 	friend ostream& operator<<(ostream&, const Rentals&);
 	~Rentals();
 };
