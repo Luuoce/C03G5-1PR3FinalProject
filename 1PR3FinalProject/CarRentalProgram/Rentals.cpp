@@ -98,7 +98,7 @@ Rentals& Rentals::operator+=(const SUV& rent) {
 		suv[numSUV] = rent;
 		suv[numSUV].setrtime(pickup[0].getrtime());
 		suv[numSUV].calccharge();
-		numMoTruck++;
+		numSUV++;
 	}
 	return *this;
 }

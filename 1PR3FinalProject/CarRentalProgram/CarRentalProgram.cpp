@@ -192,7 +192,7 @@ int main()
                         cout << "Max Tow Weight(kg): ";
                         cin >> weightCap;
                         carcount++;
-                        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, pickupAmount);
+                        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, carcount);
                         pickup[pickupAmount] = temp;
                         pickupAmount++;
                     }
@@ -219,7 +219,7 @@ int main()
                             hatch = true;
                         }
                         carcount++;
-                        Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
+                        Sedan temp(hatch, make, model, year, mile, seats, price, carcount);
                         sedan[sedanAmount] = temp;
                         sedanAmount++;
                     }
@@ -241,7 +241,7 @@ int main()
                         cin >> weightCap;
                         
                         carcount++;
-                        SUV temp(make, model, year, mile, seats, price, bed, suvAmount);
+                        SUV temp(make, model, year, mile, seats, price, bed, carcount);
                         suv[suvAmount] = temp;
                         suvAmount++;
                     }
@@ -268,7 +268,7 @@ int main()
                         cout << "Cargo Area Height(m): ";
                         cin >> cabheight;
                         carcount++;
-                        MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, moTruckAmount);
+                        MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, carcount);
                         moTruck[moTruckAmount] = temp;
                         moTruckAmount++;
                     }
@@ -345,7 +345,7 @@ int main()
                                 vnum = i;
                             }
                         }
-                        *(rentals + rentnum) += *(pickup + vnum);
+                        rentals[rentnum-1] += pickup[vnum];
                     }
                     else if (carInOption == 2) {//if vehicle type is sedan
                         for (int i = 0; i < sedanAmount; i++) {
@@ -353,7 +353,7 @@ int main()
                                 vnum = i;
                             }
                         }
-                        *(rentals + rentnum) += *(sedan + vnum);
+                        rentals[rentnum - 1] += sedan[vnum];
                     }
                     else if (carInOption == 3) {// if vehicle type is suv
                         for (int i = 0; i < suvAmount; i++) {
@@ -361,7 +361,7 @@ int main()
                                 vnum = i;
                             }
                         }
-                        *(rentals + rentnum) += *(suv + vnum);
+                        rentals[rentnum - 1] += suv[vnum];
                     }
                     else {//if vehicle type is moving truck
                         for (int i = 0; i < moTruckAmount; i++) {
@@ -369,7 +369,7 @@ int main()
                                 vnum = i;
                             }
                         }
-                        *(rentals + rentnum) += *(moTruck + vnum);
+                        rentals[rentnum - 1] += moTruck[vnum];
                     }
                 }
                 else {
