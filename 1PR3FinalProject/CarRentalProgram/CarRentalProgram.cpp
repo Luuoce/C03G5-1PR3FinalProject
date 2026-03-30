@@ -3,6 +3,7 @@
 
 #include <iostream>
 #include <fstream>
+#include <vector>
 #include "entry.h"
 #include "Pickup.h"
 #include "Owner.h"
@@ -21,13 +22,11 @@ void vehicleSync(Pickup*, Sedan*, SUV*, MoveingTruck*, int*, int*, int*, int*);
 int optionChoose();
 int main()
 {
-    //these are the main objects and all objects for these types will be created in refrence to these object addresss
-    Pickup* pickup; 
-    Sedan* sedan;
-    SUV* suv;
-    MoveingTruck* moTruck;
-    Rentals* rentals;
-    //vehicle amount tracking variables
+    Pickup* pickup = new Pickup[1];
+    Sedan* sedan = new Sedan[1];
+    SUV* suv = new SUV[1];
+    MoveingTruck* moTruck = new MoveingTruck[1];
+    Rentals* rentals = new Rentals[1];
     int pickupAmount = 0;
     int sedanAmount = 0;
     int suvAmount = 0;
@@ -37,7 +36,7 @@ int main()
     int empIN;//employee index in the array
     //int empNum;//employee index number in the array;
 
-    Employee* allE = NULL;
+    vector<Employee*> allE;
 
     cout << "MAIN MENU_________________" << endl
         << "Enter Employee ID: ";
@@ -50,6 +49,7 @@ int main()
 
     //input from employee file and put into array (allE)
     string type, name, bd, ss, mov;
+    mover temp; Manager temp2; Owner temp3; entry temp4;
     int id; double salary; bool move;
     int x = 0;//temporary counter for file input (also amount of employees);
     while (!empCheck.eof()) {
@@ -62,18 +62,22 @@ int main()
         if (type == "M") {
             empCheck >> mov;
             move = (mov[0] == 't' ? 1 : 0);
-            *(allE + x) = mover(move, name, ss, bd, id, salary);
+            temp = mover(move, name, ss, bd, id, salary);
+            allE.push_back(&(temp));
         }//if end
         else {
             switch (type[0]) {
             case 'M':
-                *(allE + x) = Manager(name, id, salary, ss, bd);
+                temp2 = Manager(name, id, salary, ss, bd);
+                allE.push_back(&(temp2));
 
             case 'O':
-                *(allE + x) = Owner(name, ss, bd, id, salary);
+                temp3 = Owner(name, ss, bd, id, salary);
+                allE.push_back(&(temp3));
 
             case 'E':
-                *(allE + x) = entry(name, id, salary, ss, bd);
+                temp4 = entry(name, id, salary, ss, bd);
+                allE.push_back(&(temp4));
 
             }//switch end
         }//else end
@@ -84,7 +88,7 @@ int main()
 
     //check if employee is registered and set currently logged in employee
     for (int i = 0; i < x; i++) {
-        if (empID == (allE + i)->gId()) {
+        if (empID ==(allE[i])->gId()) {
             empIN = i;
             break;
         }
@@ -92,26 +96,46 @@ int main()
             continue;
     }
 
+    ifstream getCust("customers.txt");
+    customer* cust = new customer[4];
+    int c = 0;//
+    string nam, addy;
+    int ph, idee;
+
+    while (!getCust.eof()) {
+        getline(cin, nam);
+        getline(cin, addy);
+        cin >> ph;
+        cin >> idee;
+        *(cust + c) = customer(nam, addy, ph, idee);
+        c++;
+    }
+
+
     int option = 0;
     int carOption, carInOption, rentOption;
     int carcount = (pickupAmount + sedanAmount + suvAmount + moTruckAmount);
     string make, model;
-    int year, mile, seats, vnum, hnum, custnum, rentlen, rentnum;
+    int year, mile, seats, vnum, /*hnum*/ custnum, rentlen, rentnum;
     double price, bed, weightCap, cablen, cabwid, cabheight;
     bool hatch;
     int numRentals = 0;
     option = optionChoose();
     while(option != 6){// while loop to keep user in the program infinitely untill they choose to exit
         if (option == 1) {
-
+            allE[empIN]->employeeInfo();
         }
         else if (option == 2) {
-
+            allE[empIN]->customerInfo(cust, c);
         }
         else if (option == 3) {
-            carOption = carChoose();
-            while (carOption != 2) {
-                    carInOption = carInventoryChoose();
+            do {
+                carOption = carChoose();
+                switch (carOption) {
+                case 1:
+                    allE[empID]->carInventory(sedan, suv, pickup, moTruck, pickupAmount, sedanAmount, suvAmount, moTruckAmount, carOption); 
+
+                case 2: carInOption = carInventoryChoose();
                     if (carInOption == 1) {
                         cout << "Enter Vehicle Information" << endl;
                         cout << "Make: ";
@@ -158,7 +182,7 @@ int main()
                         else {
                             hatch = true;
                         }
-                        pickupAmount++; 
+                        pickupAmount++;
                         carcount++;
                         Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
                         *(sedan + sedanAmount) = temp;
@@ -214,8 +238,13 @@ int main()
                         *(moTruck + moTruckAmount) = temp;
                         delete[] & temp;
                     }
-                carOption = carChoose();
-            }
+                    break;
+
+                case 3:
+                    break;
+                }
+                if (carOption == 3)break;
+            } while (true);
         }
         else if (option == 4) {
             rentOption = rentChoose();
@@ -318,6 +347,7 @@ int main()
         }
         option = optionChoose();
     }
+    
     cout << "Thank you for using the Car Rental Program" << endl;
     return 0;
 }
@@ -353,16 +383,16 @@ int optionChoose(){// function for when the user is prompted to choose an action
 int carChoose() {//function for when the user is using car inventory information
     int oc;
     cout << "Select an option" << endl;
-    cout << "1. List Vehicle Inventory" << endl;
-    cout << "2. Return to Home" << endl;
-    cin >> oc;
-    cout << endl;
-    while (oc < 1 || oc > 3) { //input validation
-        cout << "Select an option" << endl;
+    while (true) {
         cout << "1. List Vehicle Inventory" << endl;
-        cout << "2. Return to Home" << endl;
+        cout << "2. Add New Vehicle" << endl;
+        cout << "3. Return to Home" << endl;
         cin >> oc;
         cout << endl;
+        if (oc < 1 || oc > 3) {
+            cout << "Please select a valid option. " << endl;
+        }
+        else break;
     }
     return oc;
 }
@@ -421,49 +451,50 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, 
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;// reading the vehicle information
     while (type == "Pickups") {//this while loop handles pickup trucks, the code is esentially the same for all vehicels
         inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, vnum); //creating a temporary object to store the vehcile info
-        *(pickup + count) = temp;//adding a new element to the original pickup address and setting it to the temporary object
-        delete[] &temp;//deleteing the temporary object
+        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, vnum);
+        *(pickup + count) = temp;
+        //delete[] &temp;
         count++;
         inFile >> type;
         make = type;
-        *pAmount++;
+        (*pAmount)++;
     }
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-    while (type == "Sedans") {//loop for the sedans
-        count = 0;
-        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
+    inFile >> make >> model >> year >> mile >> seats >> price >> hatch >> weightCap >> vnum;
+    count = 0;
+    while (type == "Sedans") {
+        
+        inFile >> model >> year >> mile >> seats >> price >> hatch >> weightCap >> vnum;
         Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
         *(sedan + count) = temp;
-        delete[] &temp;
+       // delete[] &temp;
         count++;
         inFile >> type;
         make = type;
-        *sAmount++;
+        (*sAmount)++;
     }
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-    while (type == "SUVs") {//loop for the suvs
-        count = 0;
+    count = 0;
+    while (type == "SUVs") {
         inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
         SUV temp(make, model, year, mile, seats, price, bed, vnum);
         *(suv + count) = temp;
-        delete[] &temp;
+        //delete[] &temp;
         count++;
         inFile >> type;
         make = type;
-        *suvAmount++;
+        (*suvAmount)++;
     }
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
-    while (type == "MovingTrucks") { //loop for the moving trucks
-        count = 0;
+    count = 0;
+    while (type == "MovingTrucks") {
         inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
         MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, vnum);
         *(moTruck + count) = temp;
-        delete[] &temp;
+        //delete[] &temp;
         count++;
         inFile >> type;
         make = type;
-        *mAmount++;
+        (*mAmount)++;
     }
     inFile.close(); // closing the vehicle file
 }

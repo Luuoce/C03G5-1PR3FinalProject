@@ -23,29 +23,33 @@ void mover::employeeInfo() {
 	}
 }
 
-void mover::customerInfo() {
+void mover::customerInfo(customer*, int) {
 	cout << endl;
 	cout << "Entry Profile: Customer Info" << endl;
 	cout << "No access." << endl;
 }
 
-void mover::carInventory() {
+void mover::carInventory(Sedan*, SUV*, Pickup*, MoveingTruck*, int, int, int, int, int) {
 	cout << endl;
 	cout << "Entry Profile: Car Inventory" << endl;
-	cout << "Can view basic vehicle availability" << endl;
+	cout << "No access" << endl;
 }
 
-void mover::ongoingRental() {
+void mover::ongoingRental(Rentals* rentals, int numRentals) {
 	cout << endl;
-	cout << "Entry Profile: Rentals" << endl;
-	cout << "Limited access" << endl;
+	cout << "Mover Profile: Ongoing Rentals" << endl;
+
+	for (int i = 0; i < numRentals; i++) {
+		cout << "--------Ongoing Rentals--------" << endl;
+		cout << *(rentals + i) << endl;
+	}
 }
 
 void mover::displayPay() {
 	cout << endl;
-	cout << "Entry Profile: Pay Info" << endl;
+	cout << "Mover Profile: Pay Info" << endl;
 	cout << "Salary: $" << salary << endl;
-	cout << "Entry employees can only view their own salary" << endl;
+	cout << "Movers can only view their own salary" << endl;
 }
 
 //old menu

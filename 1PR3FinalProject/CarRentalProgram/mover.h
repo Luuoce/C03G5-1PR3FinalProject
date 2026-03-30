@@ -12,10 +12,10 @@ public:
 	void upStat();
 	//virtual void menu();
 	void employeeInfo(); // lots of restricted access compared to manager/owner classes
-	void customerInfo();
-	void carInventory();
-	void ongoingRental();
-    void displayPay();
+	void customerInfo(customer*, int);
+	void carInventory(Sedan*, SUV*, Pickup*, MoveingTruck*, int, int, int, int, int);
+	void ongoingRental(Rentals*, int);
+	void displayPay();
 	//virtual friend ostream& operator<<(ostream&, mover&);
 
 	void print(ostream& temp) const;
