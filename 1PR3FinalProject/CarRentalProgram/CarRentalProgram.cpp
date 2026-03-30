@@ -35,6 +35,7 @@ int main()
     int empID;//employee ID
     int empIN;//employee index in the array
     //int empNum;//employee index number in the array;
+    cout << "hi " << endl;
 
     vector<Employee*> allE;
 
