@@ -21,11 +21,13 @@ void vehicleSync(Pickup*, Sedan*, SUV*, MoveingTruck*, int*, int*, int*, int*);
 int optionChoose();
 int main()
 {
-    Pickup* pickup;
+    //these are the main objects and all objects for these types will be created in refrence to these object addresss
+    Pickup* pickup; 
     Sedan* sedan;
     SUV* suv;
     MoveingTruck* moTruck;
     Rentals* rentals;
+    //vehicle amount tracking variables
     int pickupAmount = 0;
     int sedanAmount = 0;
     int suvAmount = 0;
@@ -323,6 +325,7 @@ int main()
 
 int optionChoose(){// function for when the user is prompted to choose an action 
     int oc;
+    //the various options
     cout << "Select an option" << endl;
     cout << "1. Access Employee Information" << endl;
     cout << "2. Access Customer Information" << endl;
@@ -332,7 +335,7 @@ int optionChoose(){// function for when the user is prompted to choose an action
     cout << "6. Close the program" << endl;
     cin >> oc;
     cout << endl;
-    while (oc < 1 || oc > 6) {
+    while (oc < 1 || oc > 6) { // input validation 
         cout << "ERROR, Choose a valid option" << endl;
         
         cout << "1. Access Employee Information" << endl;
@@ -347,14 +350,14 @@ int optionChoose(){// function for when the user is prompted to choose an action
     return oc;
 }
 
-int carChoose() {
+int carChoose() {//function for when the user is using car inventory information
     int oc;
     cout << "Select an option" << endl;
     cout << "1. List Vehicle Inventory" << endl;
     cout << "2. Return to Home" << endl;
     cin >> oc;
     cout << endl;
-    while (oc < 1 || oc > 3) {
+    while (oc < 1 || oc > 3) { //input validation
         cout << "Select an option" << endl;
         cout << "1. List Vehicle Inventory" << endl;
         cout << "2. Return to Home" << endl;
@@ -364,8 +367,9 @@ int carChoose() {
     return oc;
 }
 
-int carInventoryChoose() {
+int carInventoryChoose() {//function to choose type af vehicle the user is trying to add or find
     int oc;
+    //types of vehicles
     cout << "Select a Vehicle Type" << endl;
     cout << "1. Pickup Truck" << endl;
     cout << "2. Sedan/Hatchback" << endl;
@@ -373,7 +377,7 @@ int carInventoryChoose() {
     cout << "4. Moving Truck" << endl;
     cin >> oc;
     cout << endl;
-    while (oc < 1 || oc > 4) {
+    while (oc < 1 || oc > 4) {//input validation
         cout << "Select a Vehicle Type" << endl;
         cout << "1. Pickup Truck" << endl;
         cout << "2. Sedan/Hatchback" << endl;
@@ -385,15 +389,16 @@ int carInventoryChoose() {
     return oc;
 }
 
-int rentChoose() {
+int rentChoose() {//function to choose what to do in rental services
     int oc;
+    //various options
     cout << "Select an Option" << endl;
     cout << "1. Create New Rental" << endl;
     cout << "2. Add Vehicle to ongoing Rental" << endl;
     cout << "3. Return to Home" << endl;
     cin >> oc;
     cout << endl;
-    while (oc < 1 || oc > 4) {
+    while (oc < 1 || oc > 4) {//input validation
         cout << "Select an Option" << endl;
         cout << "1. Create New Rental" << endl;
         cout << "2. Add Vehicle to ongoing Rental" << endl;
@@ -404,28 +409,28 @@ int rentChoose() {
     return oc;
 }
 
-void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, int* pAmount, int* sAmount, int* suvAmount, int* mAmount) {
+void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, int* pAmount, int* sAmount, int* suvAmount, int* mAmount) {//inputing vehicles from vehicles txt file into objects
     string type, make, model;
     int year, mile, seats, vnum;
     double price, bed, weightCap, cablen, cabwid, cabheight;
     bool hatch;
     int count = 0;
     ifstream inFile;
-    inFile.open("Vehicles.txt");
-    inFile >> type;
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-    while (type == "Pickups") {
+    inFile.open("Vehicles.txt");//opening the file
+    inFile >> type;//reading which type of vehicle it is reading
+    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;// reading the vehicle information
+    while (type == "Pickups") {//this while loop handles pickup trucks, the code is esentially the same for all vehicels
         inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, vnum);
-        *(pickup + count) = temp;
-        delete[] &temp;
+        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, vnum); //creating a temporary object to store the vehcile info
+        *(pickup + count) = temp;//adding a new element to the original pickup address and setting it to the temporary object
+        delete[] &temp;//deleteing the temporary object
         count++;
         inFile >> type;
         make = type;
         *pAmount++;
     }
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-    while (type == "Sedans") {
+    while (type == "Sedans") {//loop for the sedans
         count = 0;
         inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
         Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
@@ -437,7 +442,7 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, 
         *sAmount++;
     }
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-    while (type == "SUVs") {
+    while (type == "SUVs") {//loop for the suvs
         count = 0;
         inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
         SUV temp(make, model, year, mile, seats, price, bed, vnum);
@@ -449,7 +454,7 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, 
         *suvAmount++;
     }
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
-    while (type == "MovingTrucks") {
+    while (type == "MovingTrucks") { //loop for the moving trucks
         count = 0;
         inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
         MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, vnum);
@@ -460,9 +465,7 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, 
         make = type;
         *mAmount++;
     }
-
+    inFile.close(); // closing the vehicle file
 }
 
 
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu

@@ -13,34 +13,6 @@ MoveingTruck::MoveingTruck(double w, double cl, double cw, double ch,string ma, 
 	cargoHeight = ch;
 	cargoArea = cl * cw * ch;
 }
-void MoveingTruck::setweightCap(double w) {
-	weightCap = w;
-}
-void MoveingTruck::setcargoLength(double cl) {
-	cargoLength = cl;
-}
-void MoveingTruck::setcargoWidth(double cw) {
-	cargoWidth = cw;
-}
-void MoveingTruck::setcargoHeight(double ch) {
-	cargoHeight = ch;
-}
-
-double MoveingTruck::getweightCap() const {
-	return weightCap;
-}
-double MoveingTruck::getcargoLength() const {
-	return cargoLength;
-}
-double MoveingTruck::getcargoWidth() const {
-	return cargoWidth;
-}
-double MoveingTruck::getcargoHeight() const {
-	return cargoHeight;
-}
-double MoveingTruck::getcargoArea() const {
-	return cargoArea;
-}
 void MoveingTruck::CargoAreaCalc() {
 	cargoArea = cargoHeight * cargoWidth * cargoLength;
 }
