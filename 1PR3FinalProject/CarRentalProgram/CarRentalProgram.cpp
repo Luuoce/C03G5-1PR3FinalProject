@@ -55,7 +55,7 @@ int main()
         
         empCheck >> id >> salary;
         cout << type << endl;
-        if (type == "M") {
+        if (type[0] == 'M') {
             empCheck >> mov;
             move = (mov[0] == 't' ? 1 : 0);
             temp = mover(move, name, ss, bd, id, salary);
