@@ -71,7 +71,6 @@ int main()
         else {
             switch (type[0]) {
             case 'N':
-                //cout << "check" << endl;
                 temp2 = Manager(name, stoi(id), stod(salary), ss, bd);
                 allE.push_back(&(temp2));
                
@@ -100,6 +99,7 @@ int main()
     
     empCheck.close();//close the file
 
+    //display main menu
     cout << "MAIN MENU_________________" << endl
         << "Enter Employee ID: ";
 
@@ -125,7 +125,7 @@ int main()
 
     } while (true);
     
-    
+    //get customers from txt file into array
     ifstream getCust("customers.txt");
     customer* cust = new customer[4];
     int c = 0;//
@@ -143,7 +143,6 @@ int main()
         c++;
         
     }
-    cout << "check" << endl;
     c -= 1;
     getCust.close();
 
