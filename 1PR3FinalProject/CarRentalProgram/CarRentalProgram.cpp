@@ -442,63 +442,46 @@ int rentChoose() {//function to choose what to do in rental services
 }
 
 void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, int* pAmount, int* sAmount, int* suvAmount, int* mAmount) {//inputing vehicles from vehicles txt file into objects
-    string type, make, model;
-    int year, mile, seats, vnum;
-    double price, bed, weightCap, cablen, cabwid, cabheight;
-    bool hatch;
-    int count = 0;
-    ifstream inFile;
-    inFile.open("Vehicles.txt");//opening the file
-    inFile >> type;//reading which type of vehicle it is reading
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;// reading the vehicle information
-    while (type == "Pickups") {//this while loop handles pickup trucks, the code is esentially the same for all vehicels
-        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-        Pickup temp(make, model, year, mile, seats, price, bed, weightCap, vnum);
-        *(pickup + count) = temp;
-        //delete[] &temp;
-        count++;
-        inFile >> type;
-        make = type;
-        (*pAmount)++;
+    string type;
+    ifstream inFile("Vehicles.txt");
+    int pCount = 0, sCount = 0, suvCount = 0, mtCount = 0;
+
+    while (inFile >> type) {
+        if (type == "Pickups") {
+            string make, model;
+            int year, mile, seats, vnum;
+            double price, bed, weightCap;
+            inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
+            pickup[pCount++] = Pickup(make, model, year, mile, seats, price, bed, weightCap, vnum);
+            (*pAmount)++;
+        }
+        else if (type == "Sedans") {
+            string make, model, hatchStr;
+            int year, mile, seats, vnum;
+            double price;
+            bool hatch;
+            inFile >> make >> model >> year >> mile >> seats >> price >> hatchStr >> vnum;
+            hatch = (hatchStr == "true");
+            sedan[sCount++] = Sedan(hatch, make, model, year, mile, seats, price, vnum);
+            (*sAmount)++;
+        }
+        else if (type == "SUVs") {
+            string make, model;
+            int year, mile, seats, vnum;
+            double price, bed, weightCap;
+            inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
+            suv[suvCount++] = SUV(make, model, year, mile, seats, price, bed, vnum);
+            (*suvAmount)++;
+        }
+        else if (type == "MovingTrucks") {
+            string make, model;
+            int year, mile, seats, vnum;
+            double price, bed, weightCap, cablen, cabwid, cabheight;
+            inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
+            moTruck[mtCount++] = MoveingTruck(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, vnum);
+            (*mAmount)++;
+        }
     }
-    inFile >> make >> model >> year >> mile >> seats >> price >> hatch >> weightCap >> vnum;
-    count = 0;
-    while (type == "Sedans") {
-        
-        inFile >> model >> year >> mile >> seats >> price >> hatch >> weightCap >> vnum;
-        Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
-        *(sedan + count) = temp;
-       // delete[] &temp;
-        count++;
-        inFile >> type;
-        make = type;
-        (*sAmount)++;
-    }
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-    count = 0;
-    while (type == "SUVs") {
-        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-        SUV temp(make, model, year, mile, seats, price, bed, vnum);
-        *(suv + count) = temp;
-        //delete[] &temp;
-        count++;
-        inFile >> type;
-        make = type;
-        (*suvAmount)++;
-    }
-    inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
-    count = 0;
-    while (type == "MovingTrucks") {
-        inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
-        MoveingTruck temp(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, vnum);
-        *(moTruck + count) = temp;
-        //delete[] &temp;
-        count++;
-        inFile >> type;
-        make = type;
-        (*mAmount)++;
-    }
-    inFile.close(); // closing the vehicle file
 }
 
 
