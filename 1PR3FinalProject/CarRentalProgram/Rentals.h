@@ -47,7 +47,6 @@ public:
 	Rentals& operator+=(const MoveingTruck&);
 	//for outputting ongoing rentals
 	friend ostream& operator<<(ostream&, const Rentals&);
-	//~Rentals();
 };
 
 #endif
