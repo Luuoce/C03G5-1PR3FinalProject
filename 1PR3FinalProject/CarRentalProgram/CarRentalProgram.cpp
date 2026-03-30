@@ -131,7 +131,7 @@ int main()
     int carOption, carInOption, rentOption;
     int carcount = (pickupAmount + sedanAmount + suvAmount + moTruckAmount);
     string make, model;
-    int year, mile, seats, vnum, /*hnum*/ custnum, rentlen, rentnum;
+    int year, mile, seats, vnum, custnum, rentlen, rentnum;
     double price, bed, weightCap, cablen, cabwid, cabheight;
     bool hatch;
     int numRentals = 0;
@@ -457,7 +457,7 @@ int rentChoose() {//function to choose what to do in rental services
 
 void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, int* pAmount, int* sAmount, int* suvAmount, int* mAmount) {//inputing vehicles from vehicles txt file into objects
     string type;
-    ifstream inFile("Vehicles.txt");
+    ifstream inFile("Vehicles.txt");//open the vehicle.txt file
     int pCount = 0, sCount = 0, suvCount = 0, mtCount = 0;
 
     while (inFile >> type) {

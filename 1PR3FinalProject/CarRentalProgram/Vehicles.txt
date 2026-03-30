@@ -1,9 +1,44 @@
 Pickups
 Ford Ranger 2020 85000 5 30 7 2500 1
+Chevy Silverado 2021 60000 5 35 8 3000 2
+Toyota Tacoma 2019 72000 5 32 6 2700 3
+Ram 1500 2022 50000 6 40 8 3500 4
+Nissan Frontier 2020 65000 5 33 7 2800 5
+GMC Sierra 2021 58000 6 38 8 3200 6
+Honda Ridgeline 2019 70000 5 34 6 2600 7
+Ford F-150 2022 48000 6 42 9 3600 8
+Toyota Tundra 2021 62000 6 37 8 3400 9
+Chevy Colorado 2020 67000 5 36 7 2900 10
 Sedans
-Nissan Altima 2018 105000 5 20 false 2
-Volkswagon Golf 2022 40300 5 25 true 3
+Nissan Altima 2018 105000 5 20 false 11
+Volkswagen Golf 2022 40300 5 25 true 12
+Toyota Corolla 2021 50000 5 22 false 13
+Honda Civic 2020 60000 5 23 true 14
+Hyundai Elantra 2019 75000 5 21 false 15
+Mazda 3 2021 45000 5 24 true 16
+Ford Fusion 2020 55000 5 22 false 17
+Chevy Malibu 2019 70000 5 23 false 18
+Kia Forte 2022 40000 5 25 true 19
+Subaru Impreza 2021 48000 5 24 true 20
 SUVs
-Nissan Rogue 2024 25000 7 35 4
+Nissan Rogue 2024 25000 7 35 2000 21
+Toyota RAV4 2022 40000 5 33 1800 22
+Honda CR-V 2021 45000 5 32 1500 23
+Ford Escape 2020 60000 5 31 1400 24
+Chevy Tahoe 2019 70000 7 40 2500 25
+Jeep Grand Cherokee 2022 35000 5 38 2000 26
+Subaru Forester 2021 50000 5 30 1200 27
+Mazda CX-5 2020 55000 5 32 1300 28
+Hyundai Tucson 2021 48000 5 31 1000 29
+Kia Sportage 2022 42000 5 33 1200 30
 MovingTrucks
-Ford Transit 2020 89200 2 40 5000 10 4 4 5
+Ford Transit 2020 89200 2 40 5000 10 4 4 5 31
+Mercedes Sprinter 2021 78000 2 45 5200 12 5 5 32
+Ram ProMaster 2019 85000 3 42 5100 11 5 5 33
+Chevy Express 2022 60000 3 50 5300 12 6 6 34
+Nissan NV 2020 70000 2 44 5000 10 4 4 35
+Ford E-Series 2021 65000 3 48 5400 13 6 5 36
+GMC Savana 2019 72000 2 46 5100 12 5 5 37
+Mercedes Metris 2022 58000 2 43 5200 11 4 4 38
+Ram 3500 2020 67000 3 50 5500 14 6 6 39
+Ford F-350 2021 60000 3 52 5600 15 6 6 40
