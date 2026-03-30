@@ -49,17 +49,20 @@ int main()
     int x = 0;//temporary counter for file input (also amount of employees);
   
     while (!empCheck.eof()) {
-        
+        if (empCheck.eof() == true) {
+            break;
+        }
         getline(empCheck, type);
         getline(empCheck, name);
         getline(empCheck, ss);
         getline(empCheck, bd);
         getline(empCheck, id);
         getline(empCheck, salary);
-        cout << salary << endl;
+        //cout << salary << endl;
         
         if (type[0] == 'M') {
-            empCheck >> mov;
+            //cout << "chek2" << endl;
+            getline(empCheck, mov);
             move = (mov[0] == 't' ? 1 : 0);
             temp = mover(move, name, ss, bd, stoi(id), stod(salary));
             allE.push_back(&(temp));
@@ -88,11 +91,13 @@ int main()
 
             }//switch end
         }//else end
-        empCheck.ignore();
+        
         x++;
+        
         
     }
     x -= 1;
+    
     empCheck.close();//close the file
 
     cout << "MAIN MENU_________________" << endl
@@ -132,11 +137,11 @@ int main()
         getline(getCust, addy);
         getline(getCust, ph);
         getline(getCust, idee);
-        cout << idee << endl;
+        
         *(cust + c) = customer(nam, addy, ph, stoi(idee));
-        cout << *(cust + c);
+        //cout << *(cust + c);
         c++;
-        getCust.ignore();
+        
     }
     cout << "check" << endl;
     c -= 1;
@@ -163,7 +168,7 @@ int main()
                 carOption = carChoose();
                 switch (carOption) {
                 case 1:
-                    allE[empID]->carInventory(sedan, suv, pickup, moTruck, pickupAmount, sedanAmount, suvAmount, moTruckAmount, carOption); 
+                    allE[empIN]->carInventory(sedan, suv, pickup, moTruck, pickupAmount, sedanAmount, suvAmount, moTruckAmount, carOption); 
                     break;
 
                 case 2: carInOption = carInventoryChoose();

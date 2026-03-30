@@ -1,1 +1,2 @@
-﻿LINK : fatal error LNK1168: cannot open X:\1pr3finalproj\1PR3FinalProject\x64\Debug\CarRentalProgram.exe for writing
+﻿  CarRentalProgram.cpp
+  CarRentalProgram.vcxproj -> X:\1pr3finalproj\1PR3FinalProject\x64\Debug\CarRentalProgram.exe
