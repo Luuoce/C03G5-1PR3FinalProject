@@ -1,44 +1,43 @@
-Pickups
-Ford Ranger 2020 85000 5 30 7 2500 1
-Chevy Silverado 2021 60000 5 35 8 3000 2
-Toyota Tacoma 2019 72000 5 32 6 2700 3
-Ram 1500 2022 50000 6 40 8 3500 4
-Nissan Frontier 2020 65000 5 33 7 2800 5
-GMC Sierra 2021 58000 6 38 8 3200 6
-Honda Ridgeline 2019 70000 5 34 6 2600 7
-Ford F-150 2022 48000 6 42 9 3600 8
-Toyota Tundra 2021 62000 6 37 8 3400 9
-Chevy Colorado 2020 67000 5 36 7 2900 10
-Sedans
-Nissan Altima 2018 105000 5 20 false 11
-Volkswagen Golf 2022 40300 5 25 true 12
-Toyota Corolla 2021 50000 5 22 false 13
-Honda Civic 2020 60000 5 23 true 14
-Hyundai Elantra 2019 75000 5 21 false 15
-Mazda 3 2021 45000 5 24 true 16
-Ford Fusion 2020 55000 5 22 false 17
-Chevy Malibu 2019 70000 5 23 false 18
-Kia Forte 2022 40000 5 25 true 19
-Subaru Impreza 2021 48000 5 24 true 20
-SUVs
-Nissan Rogue 2024 25000 7 35 2000 21
-Toyota RAV4 2022 40000 5 33 1800 22
-Honda CR-V 2021 45000 5 32 1500 23
-Ford Escape 2020 60000 5 31 1400 24
-Chevy Tahoe 2019 70000 7 40 2500 25
-Jeep Grand Cherokee 2022 35000 5 38 2000 26
-Subaru Forester 2021 50000 5 30 1200 27
-Mazda CX-5 2020 55000 5 32 1300 28
-Hyundai Tucson 2021 48000 5 31 1000 29
-Kia Sportage 2022 42000 5 33 1200 30
-MovingTrucks
-Ford Transit 2020 89200 2 40 5000 10 4 4 5 31
-Mercedes Sprinter 2021 78000 2 45 5200 12 5 5 32
-Ram ProMaster 2019 85000 3 42 5100 11 5 5 33
-Chevy Express 2022 60000 3 50 5300 12 6 6 34
-Nissan NV 2020 70000 2 44 5000 10 4 4 35
-Ford E-Series 2021 65000 3 48 5400 13 6 5 36
-GMC Savana 2019 72000 2 46 5100 12 5 5 37
-Mercedes Metris 2022 58000 2 43 5200 11 4 4 38
-Ram 3500 2020 67000 3 50 5500 14 6 6 39
-Ford F-350 2021 60000 3 52 5600 15 6 6 40
+Pickups Ford F150 2020 50000 5 95.5 6.5 13000 1
+Pickups Chevrolet Silverado 2019 62000 5 90.0 6.6 12000 2
+Pickups RAM 1500 2021 30000 5 110.0 5.7 12750 3
+Pickups Toyota Tacoma 2018 70000 5 85.0 5.0 6800 4
+Pickups Nissan Frontier 2017 80000 5 80.0 5.0 6500 5
+Pickups GMC Sierra 2022 20000 5 120.0 6.8 14000 6
+Pickups Ford Ranger 2021 35000 5 100.0 5.0 7500 7
+Pickups Honda Ridgeline 2020 40000 5 95.0 5.3 5000 8
+Pickups Chevy Colorado 2019 55000 5 88.0 5.2 7000 9
+Pickups Toyota Tundra 2022 15000 5 130.0 6.5 12000 10
+
+Sedans Toyota Camry 2020 40000 5 70.0 true 11
+Sedans Honda Accord 2019 50000 5 68.0 false 12
+Sedans Nissan Altima 2018 60000 5 65.0 true 13
+Sedans Hyundai Elantra 2021 30000 5 60.0 false 14
+Sedans Kia Forte 2020 35000 5 58.0 true 15
+Sedans Mazda 3 2019 45000 5 62.0 false 16
+Sedans Volkswagen Jetta 2018 55000 5 64.0 true 17
+Sedans Subaru Impreza 2021 25000 5 67.0 false 18
+Sedans Chevy Malibu 2020 42000 5 66.0 true 19
+Sedans Ford Fusion 2019 48000 5 65.0 false 20
+
+SUVs Toyota RAV4 2021 30000 5 85.0 1500 21
+SUVs Honda CRV 2020 40000 5 80.0 1500 22
+SUVs Ford Escape 2019 50000 5 78.0 2000 23
+SUVs Nissan Rogue 2018 60000 5 75.0 1000 24
+SUVs Hyundai Tucson 2021 25000 5 82.0 1500 25
+SUVs Kia Sportage 2020 35000 5 79.0 2000 26
+SUVs Mazda CX5 2019 45000 5 83.0 2000 27
+SUVs Subaru Forester 2022 20000 5 88.0 1500 28
+SUVs Chevy Equinox 2021 28000 5 81.0 1500 29
+SUVs Jeep Cherokee 2020 37000 5 84.0 2000 30
+
+MovingTrucks UHaul Small 2018 80000 3 120.0 3000 10 6 6 31
+MovingTrucks UHaul Medium 2019 70000 3 140.0 5000 12 7 7 32
+MovingTrucks UHaul Large 2020 60000 3 160.0 8000 15 8 8 33
+MovingTrucks Penske Light 2021 50000 3 130.0 4000 11 6.5 6.5 34
+MovingTrucks Penske Medium 2022 40000 3 150.0 6000 13 7.5 7.5 35
+MovingTrucks Penske Heavy 2020 55000 3 170.0 9000 16 8.5 8.5 36
+MovingTrucks Budget Small 2019 75000 3 125.0 3500 10 6 6 37
+MovingTrucks Budget Medium 2018 85000 3 135.0 5500 12 7 7 38
+MovingTrucks Budget Large 2021 45000 3 155.0 8500 14 8 8 39
+MovingTrucks Ryder Heavy 2022 30000 3 180.0 10000 18 9 9 40

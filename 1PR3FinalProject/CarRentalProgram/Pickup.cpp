@@ -7,7 +7,7 @@ Pickup::Pickup(string ma, string mo, int y, int k, int s, double d, double b, do
 }
 
 ostream& operator<<(ostream& out, const Pickup& pickup) {
-	out << "Car type: SUV" << endl;
+	out << "Car type: Pickup" << endl;
 
 	out << "Make: " << pickup.getmake() << endl;
 

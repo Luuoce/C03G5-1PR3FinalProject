@@ -34,6 +34,7 @@ int main()
     vehicleSync(pickup, sedan, suv, moTruck, &pickupAmount, &sedanAmount, &suvAmount, &moTruckAmount);
     int empID;//employee ID
     int empIN;//employee index in the array
+    
    
     vector<Employee*> allE;
 
@@ -150,12 +151,13 @@ int main()
     int carOption, carInOption, rentOption;
     int carcount = (pickupAmount + sedanAmount + suvAmount + moTruckAmount);
     string make, model;
-    int year, mile, seats, vnum, custnum, rentlen, rentnum;
+    int year, mile, seats, vnum, custnum, rentlen;
+    int rentnum = 0;
     double price, bed, weightCap, cablen, cabwid, cabheight;
     bool hatch;
     int numRentals = 0;
     option = optionChoose();
-    while(option != 6){// while loop to keep user in the program infinitely untill they choose to exit
+    while(option != 5){// while loop to keep user in the program infinitely untill they choose to exit
         if (option == 1) {
             allE[empIN]->employeeInfo();
         }
@@ -167,9 +169,9 @@ int main()
                 carOption = carChoose();
                 switch (carOption) {
                 case 1:
-                    allE[empIN]->carInventory(sedan, suv, pickup, moTruck, pickupAmount, sedanAmount, suvAmount, moTruckAmount, carOption); 
+                    carInOption = carInventoryChoose();
+                    allE[empIN]->carInventory(sedan, suv, pickup, moTruck, pickupAmount, sedanAmount, suvAmount, moTruckAmount, carInOption); 
                     break;
-
                 case 2: carInOption = carInventoryChoose();
                     if (carInOption == 1) {//adding a pickup to inventory
                         cout << "Enter Vehicle Information" << endl;
@@ -280,7 +282,7 @@ int main()
         }
         else if (option == 4) {
             rentOption = rentChoose();
-            while (rentOption != 3) {
+            while (rentOption != 4) {
                 if (rentOption == 1) {//creating a new rental
                     cout << "-------New Rental-------" << endl;
                     cout << "Enter Customer ID#: ";
@@ -331,7 +333,7 @@ int main()
                     rentals[numRentals] = temp;
                     numRentals++;
                 }
-                else {//adding another vehicle to a rental
+                else if (rentOption == 2) {//adding another vehicle to a rental
                     cout << "Enter Rental ID#: ";
                     cin >> rentnum;
                     carInOption = carInventoryChoose();
@@ -370,11 +372,11 @@ int main()
                         *(rentals + rentnum) += *(moTruck + vnum);
                     }
                 }
+                else {
+                    allE[empIN]->ongoingRental(rentals, numRentals);
+                }
                 rentOption = rentChoose();
             }
-        }
-        else {
-
         }
         option = optionChoose();
     }
@@ -392,19 +394,17 @@ int optionChoose(){// function for when the user is prompted to choose an action
     cout << "2. Access Customer Information" << endl;
     cout << "3. Access Car Inventory Information" << endl;
     cout << "4. Access Rental Information" << endl;
-    cout << "5. Access Moving Service" << endl;
-    cout << "6. Close the program" << endl;
+    cout << "5. Close the program" << endl;
     cin >> oc;
     cout << endl;
-    while (oc < 1 || oc > 6) { // input validation 
+    while (oc < 1 || oc > 5) { // input validation 
         cout << "ERROR, Choose a valid option" << endl;
         
         cout << "1. Access Employee Information" << endl;
         cout << "2. Access Customer Information" << endl;
         cout << "3. Access Car Inventory Information" << endl;
         cout << "4. Access Rental Information" << endl;
-        cout << "5. Access Moving Service" << endl;
-        cout << "6. Close the program" << endl;
+        cout << "5. Close the program" << endl;
         cin >> oc;
         cout << endl;
     }
@@ -456,14 +456,16 @@ int rentChoose() {//function to choose what to do in rental services
     cout << "Select an Option" << endl;
     cout << "1. Create New Rental" << endl;
     cout << "2. Add Vehicle to ongoing Rental" << endl;
-    cout << "3. Return to Home" << endl;
+    cout << "3. Access ongoing Rentals" << endl;
+    cout << "4. Return to Home" << endl;
     cin >> oc;
     cout << endl;
     while (oc < 1 || oc > 4) {//input validation
         cout << "Select an Option" << endl;
         cout << "1. Create New Rental" << endl;
         cout << "2. Add Vehicle to ongoing Rental" << endl;
-        cout << "3. Return to Home" << endl;
+        cout << "3. Access ongoing Rentals" << endl;
+        cout << "4. Return to Home" << endl;
         cin >> oc;
         cout << endl;
     }
@@ -497,15 +499,15 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, 
             string make, model;
             int year, mile, seats, vnum;
             double price, bed, weightCap;
-            inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
-            suv[suvCount++] = SUV(make, model, year, mile, seats, price, bed, vnum);
+            inFile >> make >> model >> year >> mile >> seats >> price >> weightCap >> vnum;
+            suv[suvCount++] = SUV(make, model, year, mile, seats, price, weightCap, vnum);
             (*suvAmount)++;
         }
         else if (type == "MovingTrucks") {//for moving truck vehicles
             string make, model;
             int year, mile, seats, vnum;
             double price, bed, weightCap, cablen, cabwid, cabheight;
-            inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
+            inFile >> make >> model >> year >> mile >> seats >> price >> weightCap >> cablen >> cabwid >> cabheight >> vnum;
             moTruck[mtCount++] = MoveingTruck(weightCap, cablen, cabwid, cabheight, make, model, year, mile, seats, price, vnum);
             (*mAmount)++;
         }

@@ -20,6 +20,10 @@ protected:
 	MoveingTruck moTruck[10];
 	customer Customer;
 	int numRentals;
+	int numPickup;
+	int numSedan;
+	int numSUV;
+	int numMoTruck;
 	int idNum;
 public:
 	Rentals();
@@ -43,7 +47,7 @@ public:
 	Rentals& operator+=(const MoveingTruck&);
 	//for outputting ongoing rentals
 	friend ostream& operator<<(ostream&, const Rentals&);
-	~Rentals();
+	//~Rentals();
 };
 
 #endif
