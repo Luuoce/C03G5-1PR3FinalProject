@@ -34,16 +34,13 @@ int main()
     vehicleSync(pickup, sedan, suv, moTruck, &pickupAmount, &sedanAmount, &suvAmount, &moTruckAmount);
     int empID;//employee ID
     int empIN;//employee index in the array
-    //int empNum;//employee index number in the array;
-    cout << "hi " << endl;
-
+   
     vector<Employee*> allE;
 
     cout << "MAIN MENU_________________" << endl
         << "Enter Employee ID: ";
 
     cin >> empID;
-    
     //input stream to read from the employees txt and put infomration into allE array.
     ifstream empCheck;
     empCheck.open("allEmployees.txt");
