@@ -37,27 +37,25 @@ int main()
    
     vector<Employee*> allE;
 
-    cout << "MAIN MENU_________________" << endl
-        << "Enter Employee ID: ";
-
-    cin >> empID;
     //input stream to read from the employees txt and put infomration into allE array.
     ifstream empCheck;
     empCheck.open("allEmployees.txt");
-
+   
     //input from employee file and put into array (allE)
     string type, name, bd, ss, mov;
     mover temp; Manager temp2; Owner temp3; entry temp4;
     int id; double salary; bool move;
     int x = 0;//temporary counter for file input (also amount of employees);
     while (!empCheck.eof()) {
-        getline(cin, type);
-        getline(cin, name);
-        getline(cin, ss);
-        getline(cin, bd);
+        empCheck.ignore();
+        getline(empCheck, type);
+        getline(empCheck, name);
+        getline(empCheck, ss);
+        getline(empCheck, bd);
+        
         empCheck >> id >> salary;
-
-        if (type == "M") {
+        cout << type << endl;
+        if (type[0] == 'M') {
             empCheck >> mov;
             move = (mov[0] == 't' ? 1 : 0);
             temp = mover(move, name, ss, bd, id, salary);
@@ -65,9 +63,10 @@ int main()
         }//if end
         else {
             switch (type[0]) {
-            case 'M':
+            case 'N':
                 temp2 = Manager(name, id, salary, ss, bd);
                 allE.push_back(&(temp2));
+                cout << allE[0];
 
             case 'O':
                 temp3 = Owner(name, ss, bd, id, salary);
@@ -81,34 +80,52 @@ int main()
         }//else end
         x++;
     }
-
+    x -= 1;
     empCheck.close();//close the file
 
-    //check if employee is registered and set currently logged in employee
-    for (int i = 0; i < x; i++) {
-        if (empID ==(allE[i])->gId()) {
-            empIN = i;
+    cout << "MAIN MENU_________________" << endl
+        << "Enter Employee ID: ";
+
+    bool temps = true;
+    do {
+        cin >> empID;
+
+        //check if employee is registered and set currently logged in employee
+        for (int i = 0; i < allE.size(); i++) {
+            if (empID == (allE[i])->gId()) {
+                empIN = i;
+                temps = false;
+                break;
+            }
+            else
+                continue;
+        }
+
+        if (temps == false) {
             break;
         }
-        else
-            continue;
-    }
+        else cout << "Invalid Employee ID, try again: ";
+
+    } while (true);
+    
 
     ifstream getCust("customers.txt");
     customer* cust = new customer[4];
     int c = 0;//
     string nam, addy;
     int ph, idee;
+    
 
     while (!getCust.eof()) {
-        getline(cin, nam);
-        getline(cin, addy);
-        cin >> ph;
-        cin >> idee;
+        getCust.ignore();
+        getline(getCust, nam);
+        getline(getCust, addy);
+        getCust >> ph;
+        getCust >> idee;
         *(cust + c) = customer(nam, addy, ph, idee);
+        cout << *(cust + c);
         c++;
     }
-
 
     int option = 0;
     int carOption, carInOption, rentOption;
