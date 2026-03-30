@@ -1,3 +1,13 @@
 ﻿  CarRentalProgram.cpp
+<<<<<<< HEAD
   LINK : C:\Users\jhann\source\repos\C03G5-1PR3FinalProject\x64\1PR3FinalProject\x64\Debug\CarRentalProgram.exe not found or not built by the last incremental link; performing full link
   CarRentalProgram.vcxproj -> C:\Users\jhann\source\repos\C03G5-1PR3FinalProject\x64\1PR3FinalProject\x64\Debug\CarRentalProgram.exe
+=======
+  Employee.cpp
+  Manager.cpp
+  Owner.cpp
+  entry.cpp
+  mover.cpp
+  Generating Code...
+  CarRentalProgram.vcxproj -> X:\1pr3finalproj\1PR3FinalProject\x64\Debug\CarRentalProgram.exe
+>>>>>>> 5111c61efee970c650c9744f329659146e5cbccc
