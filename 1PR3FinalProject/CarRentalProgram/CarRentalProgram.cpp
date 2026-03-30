@@ -44,41 +44,53 @@ int main()
     //input from employee file and put into array (allE)
     string type, name, bd, ss, mov;
     mover temp; Manager temp2; Owner temp3; entry temp4;
-    int id; double salary; bool move;
+    string id, salary; bool move;
+    string buffer;
     int x = 0;//temporary counter for file input (also amount of employees);
+  
     while (!empCheck.eof()) {
-        empCheck.ignore();
+        
         getline(empCheck, type);
         getline(empCheck, name);
         getline(empCheck, ss);
         getline(empCheck, bd);
+        getline(empCheck, id);
+        getline(empCheck, salary);
+        cout << salary << endl;
         
-        empCheck >> id >> salary;
-        cout << type << endl;
         if (type[0] == 'M') {
             empCheck >> mov;
             move = (mov[0] == 't' ? 1 : 0);
-            temp = mover(move, name, ss, bd, id, salary);
+            temp = mover(move, name, ss, bd, stoi(id), stod(salary));
             allE.push_back(&(temp));
+            
         }//if end
         else {
             switch (type[0]) {
             case 'N':
-                temp2 = Manager(name, id, salary, ss, bd);
+                //cout << "check" << endl;
+                temp2 = Manager(name, stoi(id), stod(salary), ss, bd);
                 allE.push_back(&(temp2));
-                cout << allE[0];
+               
+                break;
 
             case 'O':
-                temp3 = Owner(name, ss, bd, id, salary);
+                temp3 = Owner(name, ss, bd, stoi(id), stod(salary));
                 allE.push_back(&(temp3));
+                
+                break;
 
             case 'E':
-                temp4 = entry(name, id, salary, ss, bd);
+                temp4 = entry(name, stoi(id), stod(salary), ss, bd);
                 allE.push_back(&(temp4));
+              
+                break;
 
             }//switch end
         }//else end
+        empCheck.ignore();
         x++;
+        
     }
     x -= 1;
     empCheck.close();//close the file
@@ -108,24 +120,27 @@ int main()
 
     } while (true);
     
-
+    
     ifstream getCust("customers.txt");
     customer* cust = new customer[4];
     int c = 0;//
-    string nam, addy;
-    int ph, idee;
+    string nam, addy, ph, idee;
     
 
     while (!getCust.eof()) {
-        getCust.ignore();
         getline(getCust, nam);
         getline(getCust, addy);
-        getCust >> ph;
-        getCust >> idee;
-        *(cust + c) = customer(nam, addy, ph, idee);
+        getline(getCust, ph);
+        getline(getCust, idee);
+        cout << idee << endl;
+        *(cust + c) = customer(nam, addy, ph, stoi(idee));
         cout << *(cust + c);
         c++;
+        getCust.ignore();
     }
+    cout << "check" << endl;
+    c -= 1;
+    getCust.close();
 
     int option = 0;
     int carOption, carInOption, rentOption;
@@ -149,6 +164,7 @@ int main()
                 switch (carOption) {
                 case 1:
                     allE[empID]->carInventory(sedan, suv, pickup, moTruck, pickupAmount, sedanAmount, suvAmount, moTruckAmount, carOption); 
+                    break;
 
                 case 2: carInOption = carInventoryChoose();
                     if (carInOption == 1) {

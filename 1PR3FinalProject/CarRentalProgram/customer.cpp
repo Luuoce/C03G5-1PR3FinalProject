@@ -1,6 +1,6 @@
 #include "customer.h"
 
-customer::customer(string name, string address, int phoneNum, int ID) {
+customer::customer(string name, string address, string phoneNum, int ID) {
 	this->name = name;
 	this->phoneNum = phoneNum;
 	this->ID = ID;
