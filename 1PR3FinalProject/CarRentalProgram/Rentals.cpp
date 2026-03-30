@@ -1,10 +1,5 @@
 #include "Rentals.h"
 Rentals::Rentals() {
-	//Pickup();
-	//Sedan();
-	//SUV();
-	//MoveingTruck();
-	//customer();
 	idNum = 0;
 	numRentals = 0;
 }
@@ -14,36 +9,36 @@ Rentals::Rentals(customer c, int i) {
 	numRentals = 0;
 }
 void Rentals::setpickup(Pickup p, int r) {
-	pickup = p;
-	pickup.setrtime(r);
-	numRentals++;
+	pickup[0] = p;
+	pickup[0].setrtime(r); //setting the rental length in days
+	numRentals++;//increasing the number vehciles in the rental
 }
 void Rentals::setsedan(Sedan s, int r) {
-	sedan = s;
-	pickup.setrtime(r);
+	sedan[0] = s;
+	pickup[0].setrtime(r);
 	numRentals++;
 }
 void Rentals::setsuv(SUV s, int r) {
-	suv = s;
-	pickup.setrtime(r);
+	suv[0] = s;
+	pickup[0].setrtime(r);
 	numRentals++;
 }
 void Rentals::setmoTruck(MoveingTruck m, int r) {
-	moTruck = m;
-	pickup.setrtime(r);
+	moTruck[0] = m;
+	pickup[0].setrtime(r);
 	numRentals++;
 }
 Pickup Rentals::getpickup() const {
-	return pickup;
+	return pickup[0];
 }
 Sedan Rentals::getsedan() const {
-	return sedan;
+	return sedan[0];
 }
 SUV Rentals::getsuv() const {
-	return suv;
+	return suv[0];
 }
 MoveingTruck Rentals::getmoTruck() const {
-	return moTruck;
+	return moTruck[0];
 }
 customer Rentals::getCustomer() const {
 	return Customer;
@@ -52,101 +47,120 @@ Rentals::~Rentals() {
 	cout << "The Rental for " << Customer.gName() << " has ended" << endl;
 }
 Rentals& Rentals::operator+=(const Pickup& rent) {
-	numRentals += 1;
-	Pickup temp = pickup;
-	size_t size = get_size(pickup);
-	Pickup* pickup = new Pickup [numRentals];
-	for (int i = 0; i < size; i++) {
-		*(pickup + 1) = temp;
+	int pickupNum = 0;
+	for (int i = 0; i < 10; i++) {
+		if (pickup[i].getmake() == " ") {
+			pickupNum = i;
+			break;
+		}
 	}
-	pickup[(numRentals - 1)] = rent;
-	pickup[(numRentals - 1)].setrtime(temp.getrtime());
-	delete[] &temp;
-	return *this;
+	if (pickupNum == 0) {
+		cout << "Max Number of Pickups Reached(10)" << endl;
+	}
+	else {
+		numRentals += 1;
+		pickup[pickupNum] = rent;
+		pickup[pickupNum].setrtime(pickup[0].getrtime());
+		return *this;
+	}
 }
 Rentals& Rentals::operator+=(const Sedan& rent) {
-	numRentals += 1;
-	Sedan temp = sedan;
-	size_t size = get_size(sedan);
-	Sedan* sedan = new Sedan [numRentals];
-	for (int i = 0; i < size; i++) {
-		*(sedan + 1) = temp;
+	int sedanNum = 0;
+	for (int i = 0; i < 10; i++) {
+		if (sedan[i].getmake() == " ") {
+			sedanNum = i;
+			break;
+		}
 	}
-	sedan[(numRentals - 1)].setrtime(temp.getrtime());
-	delete[] &temp;
-	return *this;
+	if (sedanNum == 0) {
+		cout << "Max Number of Sedans Reached(10)" << endl;
+	}
+	else {
+		numRentals += 1;
+		sedan[sedanNum] = rent;
+		sedan[sedanNum].setrtime(pickup[0].getrtime());
+		return *this;
+	}
 }
 Rentals& Rentals::operator+=(const SUV& rent) {
-	numRentals += 1;
-	SUV temp = suv;
-	size_t size = get_size(suv);
-	SUV* suv = new SUV [numRentals];
-	for (int i = 0; i < size; i++) {
-		*(suv + 1) = temp;
+	int suvNum = 0;
+	for (int i = 0; i < 10; i++) {
+		if (suv[i].getmake() == " ") {
+			suvNum = i;
+			break;
+		}
 	}
-	suv[(numRentals - 1)] = rent;
-	suv[(numRentals - 1)].setrtime(temp.getrtime());
-	delete[] &temp;
-	return *this;
+	if (suvNum == 0) {
+		cout << "Max Number of SUV's Reached(10)" << endl;
+	}
+	else {
+		numRentals += 1;
+		suv[suvNum] = rent;
+		suv[suvNum].setrtime(pickup[0].getrtime());
+		return *this;
+	}
 }
 Rentals& Rentals::operator+=(const MoveingTruck& rent) {
-	numRentals += 1;
-	MoveingTruck temp = moTruck;
-	size_t size = get_size(moTruck);
-	MoveingTruck* moTruck = new MoveingTruck [numRentals];
-	for (int i = 0; i < size; i++) {
-		*(moTruck + 1) = temp;
+	int moTruckNum = 0;
+	for (int i = 0; i < 10; i++) {
+		if (moTruck[i].getmake() == " ") {
+			moTruckNum = i;
+			break;
+		}
 	}
-	moTruck[(numRentals - 1)] = rent;
-	moTruck[(numRentals - 1)].setrtime(temp.getrtime());
-	delete[] &temp;
-	return *this;
+	if (moTruckNum == 0) {
+		cout << "Max Number of Moving Trucks Reached(10)" << endl;
+	}
+	else {
+		numRentals += 1;
+		moTruck[moTruckNum] = rent;
+		moTruck[moTruckNum].setrtime(pickup[0].getrtime());
+		return *this;
+	}
 }
 ostream& operator<<(ostream& out, const Rentals& rental) {
 	int vnum = 1;
-	size_t size;
 	out << "****Rental Info****" << endl;
 	out << rental.Customer << endl;
-	if (rental.pickup.getmodel() != " ") {
-		size = get_size(rental.pickup);
-		for (int i = 0; i < size; i++) {
-			out << "**Vehicle #" << vnum << "**" << endl;
-			out << rental.pickup << endl;
-			out << "Rental Time: " << rental.pickup.getrtime() << " days" << endl;
-			out << "Total Vehicle Price: $" << rental.pickup.getcharge() << endl;
-			vnum++;
+		for (int i = 0; i < 10; i++) {
+			if (rental.pickup[i].getmake() != " ") {
+				out << "**Vehicle #" << vnum << "**" << endl;
+				out << rental.pickup[i] << endl;
+				out << "Rental Time: " << rental.pickup[i].getrtime() << " days" << endl;
+				out << "Total Vehicle Price: $" << rental.pickup[i].getcharge() << endl;
+				vnum++;
+			}
 		}
-	}
-	if (rental.sedan.getmodel() != " ") {
-		size = get_size(rental.sedan);
-		for (int i = 0; i < size; i++) {
-			out << "**Vehicle #" << vnum << "**" << endl;
-			out << rental.sedan << endl;
-			out << "Rental Time: " << rental.sedan.getrtime() << " days" << endl;
-			out << "Total Vehicle Price: $" << rental.sedan.getcharge() << endl;
-			vnum++;
+		vnum = 1;
+		for (int i = 0; i < 10; i++) {
+			if (rental.sedan[i].getmake() != " ") {
+				out << "**Vehicle #" << vnum << "**" << endl;
+				out << rental.sedan[i] << endl;
+				out << "Rental Time: " << rental.sedan[i].getrtime() << " days" << endl;
+				out << "Total Vehicle Price: $" << rental.sedan[i].getcharge() << endl;
+				vnum++;
+			}
 		}
-	}
-	if (rental.suv.getmodel() != " ") {
-		size = get_size(rental.suv);
-		for (int i = 0; i < size; i++) {
-			out << "**Vehicle #" << vnum << "**" << endl;
-			out << rental.suv << endl;
-			out << "Rental Time: " << rental.suv.getrtime() << " days" << endl;
-			out << "Total Vehicle Price: $" << rental.suv.getcharge() << endl;
-			vnum++;
+		vnum = 1;
+		for (int i = 0; i < 10; i++) {
+			if (rental.suv[i].getmake() != " ") {
+				out << "**Vehicle #" << vnum << "**" << endl;
+				out << rental.suv[i] << endl;
+				out << "Rental Time: " << rental.suv[i].getrtime() << " days" << endl;
+				out << "Total Vehicle Price: $" << rental.suv[i].getcharge() << endl;
+				vnum++;
+			}
 		}
-	}
-	if (rental.moTruck.getmodel() != " ") {
-		size = get_size(rental.moTruck);
-		for (int i = 0; i < size; i++) {
-			out << "**Vehicle #" << vnum << "**" << endl;
-			out << rental.moTruck << endl;
-			out << "Rental Time: " << rental.moTruck.getrtime() << " days" << endl;
-			out << "Total Vehicle Price: $" << rental.moTruck.getcharge() << endl;
-			vnum++;
+		vnum = 1;
+		for (int i = 0; i < 10; i++) {
+			if (rental.moTruck[i].getmake() != " ") {
+				out << "**Vehicle #" << vnum << "**" << endl;
+				out << rental.moTruck[i] << endl;
+				out << "Rental Time: " << rental.moTruck[i].getrtime() << " days" << endl;
+				out << "Total Vehicle Price: $" << rental.moTruck[i].getcharge() << endl;
+				vnum++;
+			}
 		}
-	}
 	out << "Rental ID#: " << rental.idNum  << endl;
 	return out;
 }	

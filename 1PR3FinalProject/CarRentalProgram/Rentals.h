@@ -8,19 +8,14 @@
 #include <iostream>
 using namespace std;
 
-template <typename T, size_t N>
-constexpr size_t get_size(T(&)[N]) { return N; }
-
-template <typename T>
-constexpr size_t get_size(const T&) { return 1; }
 
 class Rentals 
 {
 protected:
-	Pickup pickup;
-	Sedan sedan;
-	SUV suv;
-	MoveingTruck moTruck;
+	Pickup pickup[10];
+	Sedan sedan[10];
+	SUV suv[10];
+	MoveingTruck moTruck[10];
 	customer Customer;
 	int numRentals;
 	int idNum;
