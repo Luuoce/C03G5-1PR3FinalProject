@@ -23,19 +23,19 @@ void mover::employeeInfo() {
 	}
 }
 
-void mover::customerInfo() {
+void mover::customerInfo(customer*, int) {
 	cout << endl;
 	cout << "Entry Profile: Customer Info" << endl;
 	cout << "No access." << endl;
 }
 
-void mover::carInventory() {
+void mover::carInventory(Sedan*, SUV*, Pickup*, MoveingTruck*, int, int, int, int, int) {
 	cout << endl;
 	cout << "Entry Profile: Car Inventory" << endl;
 	cout << "Can view basic vehicle availability" << endl;
 }
 
-void mover::ongoingRental() {
+void mover::ongoingRental(Rentals*, int) {
 	cout << endl;
 	cout << "Entry Profile: Rentals" << endl;
 	cout << "Limited access" << endl;
