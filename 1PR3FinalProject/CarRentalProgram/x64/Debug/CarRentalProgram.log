@@ -1,6 +1,2 @@
-﻿  CarRentalProgram.cpp
-C:\Users\jhann\source\repos\C03G5-1PR3FinalProject\x64\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(501,27): warning C4101: 'bed': unreferenced local variable
-C:\Users\jhann\source\repos\C03G5-1PR3FinalProject\x64\1PR3FinalProject\CarRentalProgram\CarRentalProgram.cpp(509,27): warning C4101: 'bed': unreferenced local variable
-  Rentals.cpp
-  Generating Code...
+﻿  Pickup.cpp
   CarRentalProgram.vcxproj -> C:\Users\jhann\source\repos\C03G5-1PR3FinalProject\x64\1PR3FinalProject\x64\Debug\CarRentalProgram.exe

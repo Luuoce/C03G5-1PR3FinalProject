@@ -15,9 +15,9 @@ ostream& operator<<(ostream& out, const Pickup& pickup) {
 
 	out << "Year: " << pickup.getyear() << endl;
 
-	out << "Seats: " << pickup.getmodel() << endl;
+	out << "Seats: " << pickup.getseat() << endl;
 
-	out << "Day Rate: " << pickup.getmodel() << "$/day " << endl;
+	out << "Day Rate: " << pickup.getdayr() << "$/day " << endl;
 
 	out << "Towing Capacity: " << pickup.gettowCap() << " lbs" << endl;
 
