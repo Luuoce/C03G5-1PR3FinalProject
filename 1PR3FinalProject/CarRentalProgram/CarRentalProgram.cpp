@@ -34,15 +34,13 @@ int main()
     vehicleSync(pickup, sedan, suv, moTruck, &pickupAmount, &sedanAmount, &suvAmount, &moTruckAmount);
     int empID;//employee ID
     int empIN;//employee index in the array
-    //int empNum;//employee index number in the array;
-
+   
     vector<Employee*> allE;
 
     cout << "MAIN MENU_________________" << endl
         << "Enter Employee ID: ";
 
     cin >> empID;
-    
     //input stream to read from the employees txt and put infomration into allE array.
     ifstream empCheck;
     empCheck.open("allEmployees.txt");
@@ -446,6 +444,7 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, 
     inFile.open("Vehicles.txt");
     inFile >> type;
     inFile >> make >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
+
     while (type == "Pickups") {
         inFile >> model >> year >> mile >> seats >> price >> bed >> weightCap >> vnum;
         Pickup temp(make, model, year, mile, seats, price, bed, weightCap, vnum);
@@ -455,7 +454,9 @@ void vehicleSync(Pickup* pickup, Sedan* sedan, SUV* suv, MoveingTruck* moTruck, 
         inFile >> type;
         make = type;
         (*pAmount)++;
+
     }
+    cout << "check" << endl;
     inFile >> make >> model >> year >> mile >> seats >> price >> hatch >> weightCap >> vnum;
     count = 0;
     while (type == "Sedans") {
