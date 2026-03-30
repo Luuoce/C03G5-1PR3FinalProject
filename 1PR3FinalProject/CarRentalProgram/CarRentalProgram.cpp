@@ -126,12 +126,16 @@ int main()
             allE[empIN]->employeeInfo();
         }
         else if (option == 2) {
-            allE[empIN]->customerInfo();
+            allE[empIN]->customerInfo(cust, c);
         }
         else if (option == 3) {
-            carOption = carChoose();
-            while (carOption != 2) {
-                    carInOption = carInventoryChoose();
+            do {
+                carOption = carChoose();
+                switch (carOption) {
+                case 1:
+                    allE[empID]->carInventory(sedan, suv, pickup, moTruck, pickupAmount, sedanAmount, suvAmount, moTruckAmount, carOption); 
+
+                case 2: carInOption = carInventoryChoose();
                     if (carInOption == 1) {
                         cout << "Enter Vehicle Information" << endl;
                         cout << "Make: ";
@@ -178,7 +182,7 @@ int main()
                         else {
                             hatch = true;
                         }
-                        pickupAmount++; 
+                        pickupAmount++;
                         carcount++;
                         Sedan temp(hatch, make, model, year, mile, seats, price, vnum);
                         *(sedan + sedanAmount) = temp;
@@ -234,8 +238,13 @@ int main()
                         *(moTruck + moTruckAmount) = temp;
                         delete[] & temp;
                     }
-                carOption = carChoose();
-            }
+                    break;
+
+                case 3:
+                    break;
+                }
+                if (carOption == 3)break;
+            } while (true);
         }
         else if (option == 4) {
             rentOption = rentChoose();
